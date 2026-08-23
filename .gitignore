@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+data/raw/
+data/processed/
+data/cache/
+models/*.pkl
+models/*.joblib
+reports/*.html
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+
+# keep the figures used by the README
+!docs/images/*.png
