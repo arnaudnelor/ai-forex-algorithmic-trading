@@ -1,0 +1,18 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm install && npm --prefix platforms/p6_terminal/frontend install",
+  "buildCommand": "npm run vercel-build",
+  "outputDirectory": "platforms/p6_terminal/frontend/dist",
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ':(exclude)data/market'",
+  "functions": { "api/*.ts": { "maxDuration": 15 } },
+  "rewrites": [{ "source": "/((?!api/|data/|assets/).*)", "destination": "/index.html" }],
+  "headers": [
+    { "source": "/(.*)", "headers": [
+      { "key": "X-Content-Type-Options", "value": "nosniff" },
+      { "key": "X-Frame-Options", "value": "DENY" },
+      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+      { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+    ]}
+  ]
+}

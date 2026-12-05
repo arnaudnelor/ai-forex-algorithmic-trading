@@ -1,0 +1,417 @@
+{
+  "run_id": "bt_536801e27d2f437d",
+  "created_at": "2026-12-05T21:36:19.746686+00:00",
+  "strategy_id": "dual_momentum",
+  "kind": "portfolio",
+  "spec": {
+    "name": "Dual Momentum (relative + absolute), FX adaptation",
+    "family": "momentum",
+    "hypothesis": "Cross-sectional winners keep outperforming (relative momentum) but only when their own trend is positive (absolute momentum filter), reducing crash exposure (Antonacci 2014).",
+    "formulation": "rank_t(s) by r_t^{(L)}(s); long top-k with r>0, short bottom-k with r<0; weights vol-targeted, rebalanced every R bars. FX has no risk-free 'cash' leg here (carry ignored - see limitations).",
+    "entry": "Enter on rebalance days for qualifying top/bottom ranked pairs.",
+    "exit": "Exit when a pair leaves the top/bottom-k or fails the absolute filter at a rebalance.",
+    "stop_loss": "None (vol targeting + portfolio risk engine).",
+    "position_sizing": "Vol targeting, equal risk across selected legs.",
+    "cost_assumptions": "Rebalance at next open at bid/ask: half measured spread (or the instrument's ASSUMED spread when the data has no bid/ask) + slippage per side + commission per the CostModel. Robustness re-runs at 2x and 3x spread. Swap/carry is NOT modelled (requires broker financing rates).",
+    "data_requirements": ">= 3 pairs, close prices.",
+    "timeframes": [
+      "D1"
+    ],
+    "references": [
+      "Antonacci (2014) Dual Momentum Investing"
+    ]
+  },
+  "params": {
+    "lookback": 250,
+    "top_k": 3,
+    "target_vol": 0.08,
+    "rebalance_every": 5
+  },
+  "symbols": [
+    "AUDUSD",
+    "EURUSD",
+    "GBPUSD",
+    "NZDUSD",
+    "USDCAD",
+    "USDCHF",
+    "USDJPY"
+  ],
+  "timeframe": "D1",
+  "data_source": "yahoo_csv_rebuilt",
+  "data_hash": "878f0ecdb8fda03cd1444b8b6099e9d6",
+  "period": {
+    "start": "2021-01-21 00:00:00+00:00",
+    "split": "2024-07-15 00:00:00+00:00",
+    "end": "2026-01-16 00:00:00+00:00"
+  },
+  "cost_model": {
+    "account_ccy": "USD",
+    "slippage_pips": 0.2,
+    "slippage_atr_fraction": 0.0,
+    "commission_per_million": 0.0,
+    "min_commission": 0.0,
+    "spread_override_pips": {},
+    "spread_multiplier": 1.0,
+    "use_session_multiplier": false
+  },
+  "assumed_spread": true,
+  "in_sample": {
+    "start": "2021-01-21 00:00:00+00:00",
+    "end": "2024-07-12 00:00:00+00:00",
+    "periods": 907,
+    "total_return": 0.03739375960057112,
+    "cagr": 0.010579281868704937,
+    "annual_volatility": 0.04921084576166622,
+    "sharpe": 0.23856381269122517,
+    "sortino": 0.33966017469561577,
+    "max_drawdown": -0.0793388590897951,
+    "max_drawdown_duration_bars": 455,
+    "calmar": 0.1333430048033762,
+    "n_trades": 60,
+    "win_rate": 0.3333333333333333,
+    "profit_factor": 1.203955588793748,
+    "expectancy": 37.8073267129454,
+    "expectancy_r": null,
+    "avg_win": 669.533145366748,
+    "avg_loss": -278.055582613956,
+    "largest_loss": -1266.0018636056734,
+    "total_costs": 475.5221534490897,
+    "turnover": 13.466035962063996,
+    "exposure": 0.7232635060639471
+  },
+  "out_of_sample": {
+    "start": "2024-07-15 00:00:00+00:00",
+    "end": "2026-01-16 00:00:00+00:00",
+    "periods": 390,
+    "total_return": -0.018023633119106375,
+    "cagr": -0.01205214222007378,
+    "annual_volatility": 0.056120960749788715,
+    "sharpe": -0.1883009859429335,
+    "sortino": -0.2640277015087561,
+    "max_drawdown": -0.053777575318476045,
+    "max_drawdown_duration_bars": 261,
+    "calmar": -0.22411092632384072,
+    "n_trades": 45,
+    "win_rate": 0.3111111111111111,
+    "profit_factor": 0.5668321170668755,
+    "expectancy": -85.5489845092767,
+    "expectancy_r": null,
+    "avg_win": 359.8301401110659,
+    "avg_loss": -286.68794401523786,
+    "largest_loss": -857.6856509253995,
+    "total_costs": 278.8718444419164,
+    "turnover": null,
+    "exposure": null
+  },
+  "walk_forward": {
+    "folds": [
+      {
+        "fold": 0,
+        "train": [
+          "2021-01-21 00:00:00+00:00",
+          "2024-06-07 00:00:00+00:00"
+        ],
+        "test": [
+          "2024-06-10 00:00:00+00:00",
+          "2024-10-30 00:00:00+00:00"
+        ],
+        "params": {
+          "lookback": 250,
+          "top_k": 3,
+          "target_vol": 0.08,
+          "rebalance_every": 5
+        },
+        "train_sharpe": 0.446,
+        "test_sharpe": -0.959,
+        "test_return": -0.02359012460488019
+      },
+      {
+        "fold": 1,
+        "train": [
+          "2021-06-15 00:00:00+00:00",
+          "2024-10-30 00:00:00+00:00"
+        ],
+        "test": [
+          "2024-10-31 00:00:00+00:00",
+          "2025-03-25 00:00:00+00:00"
+        ],
+        "params": {
+          "lookback": 250,
+          "top_k": 3,
+          "target_vol": 0.08,
+          "rebalance_every": 5
+        },
+        "train_sharpe": -0.4,
+        "test_sharpe": -0.451,
+        "test_return": -0.012552018892331485
+      },
+      {
+        "fold": 2,
+        "train": [
+          "2021-11-05 00:00:00+00:00",
+          "2025-03-25 00:00:00+00:00"
+        ],
+        "test": [
+          "2025-03-26 00:00:00+00:00",
+          "2025-08-19 00:00:00+00:00"
+        ],
+        "params": {
+          "lookback": 60,
+          "top_k": 3,
+          "target_vol": 0.08,
+          "rebalance_every": 5
+        },
+        "train_sharpe": -0.412,
+        "test_sharpe": 1.33,
+        "test_return": 0.0346532085400586
+      },
+      {
+        "fold": 3,
+        "train": [
+          "2022-03-30 00:00:00+00:00",
+          "2025-08-19 00:00:00+00:00"
+        ],
+        "test": [
+          "2025-08-20 00:00:00+00:00",
+          "2026-01-13 00:00:00+00:00"
+        ],
+        "params": {
+          "lookback": 60,
+          "top_k": 2,
+          "target_vol": 0.08,
+          "rebalance_every": 5
+        },
+        "train_sharpe": 0.065,
+        "test_sharpe": 0.031,
+        "test_return": 0.00015473414075994896
+      }
+    ],
+    "oos": {
+      "start": "2024-06-10 00:00:00+00:00",
+      "end": "2026-01-13 00:00:00+00:00",
+      "periods": 412,
+      "total_return": -0.0016527959959842242,
+      "cagr": -0.00104334484232671,
+      "annual_volatility": 0.06026212760320867,
+      "sharpe": 0.012742290668225542,
+      "sortino": 0.01821860274269649,
+      "max_drawdown": -0.059500052609998355,
+      "max_drawdown_duration_bars": 285,
+      "calmar": -0.017535191929416664,
+      "n_trades": 0,
+      "win_rate": null,
+      "profit_factor": null,
+      "expectancy": null,
+      "expectancy_r": null,
+      "avg_win": null,
+      "avg_loss": null,
+      "largest_loss": null,
+      "total_costs": 0.0,
+      "turnover": null,
+      "exposure": null
+    },
+    "pct_positive_folds": 0.5,
+    "param_stability": 0.5
+  },
+  "sensitivity": {
+    "grid": [
+      {
+        "params": {
+          "lookback": 60,
+          "top_k": 1
+        },
+        "sharpe": -0.046,
+        "total_return": -0.0197,
+        "max_dd": -0.1369,
+        "trades": 99
+      },
+      {
+        "params": {
+          "lookback": 60,
+          "top_k": 2
+        },
+        "sharpe": -0.513,
+        "total_return": -0.1093,
+        "max_dd": -0.1426,
+        "trades": 147
+      },
+      {
+        "params": {
+          "lookback": 60,
+          "top_k": 3
+        },
+        "sharpe": -0.304,
+        "total_return": -0.0625,
+        "max_dd": -0.112,
+        "trades": 163
+      },
+      {
+        "params": {
+          "lookback": 120,
+          "top_k": 1
+        },
+        "sharpe": -0.254,
+        "total_return": -0.0684,
+        "max_dd": -0.2417,
+        "trades": 86
+      },
+      {
+        "params": {
+          "lookback": 120,
+          "top_k": 2
+        },
+        "sharpe": 0.136,
+        "total_return": 0.0226,
+        "max_dd": -0.1406,
+        "trades": 107
+      },
+      {
+        "params": {
+          "lookback": 120,
+          "top_k": 3
+        },
+        "sharpe": 0.213,
+        "total_return": 0.0368,
+        "max_dd": -0.105,
+        "trades": 114
+      },
+      {
+        "params": {
+          "lookback": 250,
+          "top_k": 1
+        },
+        "sharpe": 0.06,
+        "total_return": 0.0062,
+        "max_dd": -0.149,
+        "trades": 47
+      },
+      {
+        "params": {
+          "lookback": 250,
+          "top_k": 2
+        },
+        "sharpe": 0.05,
+        "total_return": 0.0044,
+        "max_dd": -0.1112,
+        "trades": 61
+      },
+      {
+        "params": {
+          "lookback": 250,
+          "top_k": 3
+        },
+        "sharpe": 0.239,
+        "total_return": 0.0374,
+        "max_dd": -0.0793,
+        "trades": 60
+      }
+    ],
+    "n_configs": 9,
+    "best_sharpe": 0.239,
+    "stability": 0.3333333333333333
+  },
+  "overfitting": {
+    "pbo": 0.8888888888888888,
+    "pbo_detail": {
+      "pbo": 0.8888888888888888,
+      "n_combinations": 252,
+      "median_logit": -1.3862943611198906
+    },
+    "dsr": 0.2425535213490873,
+    "n_trials": 9
+  },
+  "monte_carlo": {
+    "n_sims": 1000,
+    "block": 10,
+    "final_return": {
+      "p05": -0.11426454877124315,
+      "p50": -0.018427925760084507,
+      "p95": 0.09230124722141643
+    },
+    "max_drawdown": {
+      "p05": -0.14770779334380335,
+      "p50": -0.07946393177388883,
+      "p95": -0.03983865457350194
+    },
+    "prob_loss": 0.613,
+    "prob_drawdown_worse_than_30pct": 0.0
+  },
+  "robustness": {
+    "base": {
+      "sharpe": 0.10798216203110006,
+      "total_return": 0.021149420856126477
+    },
+    "spread_x2": {
+      "sharpe": 0.08330720789994654,
+      "total_return": 0.014783564492728107
+    },
+    "spread_x3": {
+      "sharpe": 0.05799737299631601,
+      "total_return": 0.008295502394312981
+    },
+    "slippage_plus_0.5pip": {
+      "sharpe": 0.09175062985462615,
+      "total_return": 0.01695749216567899
+    },
+    "execution_delay_1bar": {
+      "sharpe": 0.03961934241652997,
+      "total_return": 0.003567608190186089
+    },
+    "by_year": {
+      "2021": 0.0,
+      "2022": 0.0637,
+      "2023": -0.01,
+      "2024": -0.0178,
+      "2025": -0.0007,
+      "2026": -0.0119
+    },
+    "pct_positive_years": 0.16666666666666666
+  },
+  "regimes": {
+    "QUIET": {
+      "bars": 261,
+      "mean_bar_return_bp": -0.59738885108607,
+      "sharpe": -0.418
+    },
+    "RANGING": {
+      "bars": 548,
+      "mean_bar_return_bp": 1.6799179265751985,
+      "sharpe": 0.898
+    },
+    "TRENDING_DOWN": {
+      "bars": 112,
+      "mean_bar_return_bp": -2.022791512176908,
+      "sharpe": -1.365
+    },
+    "TRENDING_UP": {
+      "bars": 116,
+      "mean_bar_return_bp": 0.027888840345837794,
+      "sharpe": 0.016
+    },
+    "UNKNOWN": {
+      "bars": 34,
+      "mean_bar_return_bp": 0.0,
+      "sharpe": 0.0
+    },
+    "VOLATILE": {
+      "bars": 226,
+      "mean_bar_return_bp": -1.184514557069439,
+      "sharpe": -0.407
+    }
+  },
+  "notes": [
+    "Spreads are ASSUMED (source has no bid/ask). Re-run on bid/ask data before relying on cost-sensitive results.",
+    "Carry/swap not modelled; FX momentum returns are materially affected by carry."
+  ],
+  "decision": "REJECT",
+  "decision_reasons": [
+    "FAIL: OOS Sharpe -0.19 < 0.5",
+    "PASS: 45 OOS trades",
+    "FAIL: walk-forward positive folds 0.5",
+    "FAIL: PBO 0.8888888888888888 > 0.5 (selection likely overfit)",
+    "FAIL: DSR 0.2425535213490873 < 0.9",
+    "PASS: survives 2x spread (Sharpe 0.08)",
+    "PASS: MC 5th pct drawdown -14.8%",
+    "CAVEAT: costs use ASSUMED spreads (no bid/ask in data)"
+  ]
+}

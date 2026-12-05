@@ -1,0 +1,21 @@
+{
+  "name": "quantforge",
+  "private": true,
+  "type": "module",
+  "description": "QuantForge multi-asset quantitative terminal - Vercel deployment (static React app + serverless API).",
+  "scripts": {
+    "gen:universe": "node scripts/gen_universe_ts.mjs",
+    "vercel-build": "node scripts/gen_universe_ts.mjs && npm --prefix platforms/p6_terminal/frontend run build && node scripts/bundle_data.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@vercel/functions": "^2.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "vitest": "^2.1.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": { "node": ">=20" }
+}

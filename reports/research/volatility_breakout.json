@@ -1,0 +1,424 @@
+{
+  "run_id": "bt_d1fb4a5e2bba4375",
+  "created_at": "2026-12-05T21:37:08.092836+00:00",
+  "strategy_id": "volatility_breakout",
+  "kind": "event",
+  "spec": {
+    "name": "Open-range volatility breakout (Williams-style)",
+    "family": "breakout",
+    "hypothesis": "A move of more than k times the previous bar's range away from the open signals directional order flow that tends to continue for the rest of the bar.",
+    "formulation": "Buy-stop at O_{t+1} + k*R_t, sell-stop at O_{t+1} - k*R_t (R_t = H_t - L_t). First touch wins (OCO approximated: one order per side, cancel at bar end). SL = 1 ATR, TP = R x SL, exit after 1 bar.",
+    "entry": "Stop orders placed relative to the next bar's open; valid for one bar.",
+    "exit": "TP, SL or time exit at the next bar's open.",
+    "stop_loss": "sl_atr x ATR.",
+    "position_sizing": "Fixed fractional risk at the stop.",
+    "cost_assumptions": "Fills at bid/ask (measured spread or the instrument's ASSUMED spread) + slippage; STOP entries get extra ATR-proportional slippage; stop-outs that gap fill at the worse open; SL assumed before TP inside one bar.",
+    "data_requirements": "OHLC.",
+    "timeframes": [
+      "D1",
+      "H1"
+    ],
+    "references": [
+      "Williams (1999) Long-Term Secrets to Short-Term Trading"
+    ]
+  },
+  "params": {
+    "k": 0.4,
+    "atr_n": 14,
+    "sl_atr": 1.0,
+    "tp_r": 2.0,
+    "risk": 0.005,
+    "max_bars": 1
+  },
+  "symbols": [
+    "AUDUSD",
+    "EURUSD",
+    "GBPUSD",
+    "NZDUSD",
+    "USDCAD",
+    "USDCHF",
+    "USDJPY"
+  ],
+  "timeframe": "D1",
+  "data_source": "yahoo_csv_rebuilt",
+  "data_hash": "878f0ecdb8fda03cd1444b8b6099e9d6",
+  "period": {
+    "start": "2021-01-21 00:00:00+00:00",
+    "split": "2024-07-15 00:00:00+00:00",
+    "end": "2026-01-16 00:00:00+00:00"
+  },
+  "cost_model": {
+    "account_ccy": "USD",
+    "slippage_pips": 0.2,
+    "slippage_atr_fraction": 0.0,
+    "commission_per_million": 0.0,
+    "min_commission": 0.0,
+    "spread_override_pips": {},
+    "spread_multiplier": 1.0,
+    "use_session_multiplier": false
+  },
+  "assumed_spread": true,
+  "in_sample": {
+    "start": "2021-01-21 00:00:00+00:00",
+    "end": "2024-07-12 00:00:00+00:00",
+    "periods": 907,
+    "total_return": 0.621145895614416,
+    "cagr": 0.1485435310377925,
+    "annual_volatility": 0.10918364595432048,
+    "sharpe": 1.3238617317290837,
+    "sortino": 2.2186855898293034,
+    "max_drawdown": -0.09822049648916875,
+    "max_drawdown_duration_bars": 136,
+    "calmar": 1.5123475888168934,
+    "n_trades": 2971,
+    "win_rate": 0.5351733423089868,
+    "profit_factor": 1.1691774570549933,
+    "expectancy": 20.906963837577177,
+    "expectancy_r": 0.03400745167846269,
+    "avg_win": 269.98176733363766,
+    "avg_loss": -265.86272302609854,
+    "largest_loss": -1090.2681525647138,
+    "total_costs": 38006.801612770054,
+    "turnover": 1190.9210554508568,
+    "exposure": null
+  },
+  "out_of_sample": {
+    "start": "2024-07-15 00:00:00+00:00",
+    "end": "2026-01-16 00:00:00+00:00",
+    "periods": 390,
+    "total_return": 0.09445600939054222,
+    "cagr": 0.062018805013342115,
+    "annual_volatility": 0.11599495943885371,
+    "sharpe": 0.5771577139473696,
+    "sortino": 0.9103536365744334,
+    "max_drawdown": -0.0817938464618797,
+    "max_drawdown_duration_bars": 205,
+    "calmar": 0.7582331397294806,
+    "n_trades": 1306,
+    "win_rate": 0.5153139356814701,
+    "profit_factor": 1.0589537204457113,
+    "expectancy": 7.547632217256697,
+    "expectancy_r": 0.014522315370472211,
+    "avg_win": 263.0901600320978,
+    "avg_loss": -264.1429226316976,
+    "largest_loss": -903.7620507039534,
+    "total_costs": 17838.078034547016,
+    "turnover": null,
+    "exposure": null
+  },
+  "walk_forward": {
+    "folds": [
+      {
+        "fold": 0,
+        "train": [
+          "2021-01-21 00:00:00+00:00",
+          "2024-06-07 00:00:00+00:00"
+        ],
+        "test": [
+          "2024-06-10 00:00:00+00:00",
+          "2024-10-30 00:00:00+00:00"
+        ],
+        "params": {
+          "k": 0.4,
+          "atr_n": 14,
+          "sl_atr": 1.0,
+          "tp_r": 2.0,
+          "risk": 0.005,
+          "max_bars": 1
+        },
+        "train_sharpe": 1.7,
+        "test_sharpe": 1.515,
+        "test_return": 0.05490299435666457
+      },
+      {
+        "fold": 1,
+        "train": [
+          "2021-06-15 00:00:00+00:00",
+          "2024-10-30 00:00:00+00:00"
+        ],
+        "test": [
+          "2024-10-31 00:00:00+00:00",
+          "2025-03-25 00:00:00+00:00"
+        ],
+        "params": {
+          "k": 0.4,
+          "atr_n": 14,
+          "sl_atr": 1.0,
+          "tp_r": 2.0,
+          "risk": 0.005,
+          "max_bars": 1
+        },
+        "train_sharpe": 1.606,
+        "test_sharpe": 1.389,
+        "test_return": 0.07719911032694626
+      },
+      {
+        "fold": 2,
+        "train": [
+          "2021-11-05 00:00:00+00:00",
+          "2025-03-25 00:00:00+00:00"
+        ],
+        "test": [
+          "2025-03-26 00:00:00+00:00",
+          "2025-08-19 00:00:00+00:00"
+        ],
+        "params": {
+          "k": 0.4,
+          "atr_n": 14,
+          "sl_atr": 1.0,
+          "tp_r": 2.0,
+          "risk": 0.005,
+          "max_bars": 1
+        },
+        "train_sharpe": 1.737,
+        "test_sharpe": -1.45,
+        "test_return": -0.06592874273697646
+      },
+      {
+        "fold": 3,
+        "train": [
+          "2022-03-30 00:00:00+00:00",
+          "2025-08-19 00:00:00+00:00"
+        ],
+        "test": [
+          "2025-08-20 00:00:00+00:00",
+          "2026-01-13 00:00:00+00:00"
+        ],
+        "params": {
+          "k": 0.4,
+          "atr_n": 14,
+          "sl_atr": 1.0,
+          "tp_r": 2.0,
+          "risk": 0.005,
+          "max_bars": 1
+        },
+        "train_sharpe": 1.052,
+        "test_sharpe": 1.145,
+        "test_return": 0.04553304238589262
+      }
+    ],
+    "oos": {
+      "start": "2024-06-10 00:00:00+00:00",
+      "end": "2026-01-13 00:00:00+00:00",
+      "periods": 412,
+      "total_return": 0.11296741967622315,
+      "cagr": 0.06987634593759529,
+      "annual_volatility": 0.1142142912906231,
+      "sharpe": 0.6489741019743951,
+      "sortino": 1.030259321499206,
+      "max_drawdown": -0.08179369715774376,
+      "max_drawdown_duration_bars": 205,
+      "calmar": 0.8542998833129503,
+      "n_trades": 0,
+      "win_rate": null,
+      "profit_factor": null,
+      "expectancy": null,
+      "expectancy_r": null,
+      "avg_win": null,
+      "avg_loss": null,
+      "largest_loss": null,
+      "total_costs": 0.0,
+      "turnover": null,
+      "exposure": null
+    },
+    "pct_positive_folds": 0.75,
+    "param_stability": 1.0
+  },
+  "sensitivity": {
+    "grid": [
+      {
+        "params": {
+          "k": 0.4,
+          "tp_r": 1.0
+        },
+        "sharpe": 1.034,
+        "total_return": 0.4241,
+        "max_dd": -0.1073,
+        "trades": 3045
+      },
+      {
+        "params": {
+          "k": 0.4,
+          "tp_r": 1.5
+        },
+        "sharpe": 1.316,
+        "total_return": 0.6148,
+        "max_dd": -0.0982,
+        "trades": 2979
+      },
+      {
+        "params": {
+          "k": 0.4,
+          "tp_r": 2.0
+        },
+        "sharpe": 1.324,
+        "total_return": 0.6211,
+        "max_dd": -0.0982,
+        "trades": 2971
+      },
+      {
+        "params": {
+          "k": 0.6,
+          "tp_r": 1.0
+        },
+        "sharpe": -2.632,
+        "total_return": -0.6358,
+        "max_dd": -0.6358,
+        "trades": 2631
+      },
+      {
+        "params": {
+          "k": 0.6,
+          "tp_r": 1.5
+        },
+        "sharpe": -2.17,
+        "total_return": -0.5751,
+        "max_dd": -0.5751,
+        "trades": 2610
+      },
+      {
+        "params": {
+          "k": 0.6,
+          "tp_r": 2.0
+        },
+        "sharpe": -2.064,
+        "total_return": -0.5562,
+        "max_dd": -0.5562,
+        "trades": 2604
+      },
+      {
+        "params": {
+          "k": 0.8,
+          "tp_r": 1.0
+        },
+        "sharpe": -5.405,
+        "total_return": -0.8645,
+        "max_dd": -0.8666,
+        "trades": 2196
+      },
+      {
+        "params": {
+          "k": 0.8,
+          "tp_r": 1.5
+        },
+        "sharpe": -4.97,
+        "total_return": -0.8495,
+        "max_dd": -0.8515,
+        "trades": 2192
+      },
+      {
+        "params": {
+          "k": 0.8,
+          "tp_r": 2.0
+        },
+        "sharpe": -4.884,
+        "total_return": -0.8463,
+        "max_dd": -0.8487,
+        "trades": 2192
+      }
+    ],
+    "n_configs": 9,
+    "best_sharpe": 1.324,
+    "stability": 0.3333333333333333
+  },
+  "overfitting": {
+    "pbo": 0.0,
+    "pbo_detail": {
+      "pbo": 0.0,
+      "n_combinations": 252,
+      "median_logit": 1.3862943611198908
+    },
+    "dsr": 3.713623466802972e-06,
+    "n_trials": 9
+  },
+  "monte_carlo": {
+    "n_sims": 1000,
+    "block": 10,
+    "final_return": {
+      "p05": -0.13166791004053682,
+      "p50": 0.09411467390576922,
+      "p95": 0.38279056449415677
+    },
+    "max_drawdown": {
+      "p05": -0.21145248096118263,
+      "p50": -0.1141484525223681,
+      "p95": -0.06367209259255187
+    },
+    "prob_loss": 0.26,
+    "prob_drawdown_worse_than_30pct": 0.003
+  },
+  "robustness": {
+    "base": {
+      "sharpe": 1.0854712281074188,
+      "total_return": 0.7706549611441809
+    },
+    "spread_x2": {
+      "sharpe": 0.25752042872463576,
+      "total_return": 0.11779830870063357
+    },
+    "spread_x3": {
+      "sharpe": -0.6726086890426471,
+      "total_return": -0.3267794308628036
+    },
+    "slippage_plus_0.5pip": {
+      "sharpe": 0.5283731339020544,
+      "total_return": 0.29808332955655503
+    },
+    "by_year": {
+      "2021": 0.0084,
+      "2022": 0.2537,
+      "2023": 0.2379,
+      "2024": 0.1506,
+      "2025": -0.0237,
+      "2026": 0.0072
+    },
+    "pct_positive_years": 0.8333333333333334
+  },
+  "regimes": {
+    "QUIET": {
+      "bars": 261,
+      "mean_bar_return_bp": 1.368376830399238,
+      "sharpe": 0.356
+    },
+    "RANGING": {
+      "bars": 548,
+      "mean_bar_return_bp": 8.830975883781761,
+      "sharpe": 2.161
+    },
+    "TRENDING_DOWN": {
+      "bars": 112,
+      "mean_bar_return_bp": -4.69321337640342,
+      "sharpe": -0.943
+    },
+    "TRENDING_UP": {
+      "bars": 116,
+      "mean_bar_return_bp": 2.822469863593174,
+      "sharpe": 0.879
+    },
+    "UNKNOWN": {
+      "bars": 34,
+      "mean_bar_return_bp": -1.492901138827248,
+      "sharpe": -0.534
+    },
+    "VOLATILE": {
+      "bars": 226,
+      "mean_bar_return_bp": 4.754743461071201,
+      "sharpe": 0.886
+    }
+  },
+  "notes": [
+    "Spreads are ASSUMED (source has no bid/ask). Re-run on bid/ask data before relying on cost-sensitive results.",
+    "Orders rejected by engine constraints: {'max_open_positions': 130}"
+  ],
+  "decision": "INCONCLUSIVE",
+  "decision_reasons": [
+    "PASS: OOS Sharpe 0.58 >= 0.5",
+    "PASS: 1306 OOS trades",
+    "PASS: 75% positive WF folds",
+    "PASS: PBO 0.0",
+    "FAIL: DSR 3.713623466802972e-06 < 0.9",
+    "PASS: survives 2x spread (Sharpe 0.26)",
+    "PASS: MC 5th pct drawdown -21.1%",
+    "CAVEAT: costs use ASSUMED spreads (no bid/ask in data)"
+  ]
+}

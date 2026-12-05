@@ -1,0 +1,39 @@
+# Persistent "worker" for the Vercel terminal: GitHub Actions runs the multi-asset scan on a schedule
+# and commits versioned snapshots to data/market. Vercel serves them through /api/data.
+# Free for public repositories. Each run commits data, which also keeps the schedule active
+# (GitHub disables schedules after 60 days without repository activity).
+name: market-scan
+on:
+  schedule:
+    - cron: "17 */2 * * 1-5"   # every 2 hours on weekdays (UTC)
+    - cron: "37 12 * * 0,6"    # once a day on weekends (crypto keeps trading)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: market-scan
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - name: Install engine
+        run: |
+          pip install -e packages/qcore -e platforms/p1_market_intel -e platforms/p2_research_lab -e platforms/p3_signal_engine -e platforms/p7_multiasset
+      - name: Scan markets (Yahoo -> Stooq -> Binance -> ECB -> cache failover)
+        run: qmulti scan --out data/market
+      - name: Export research & simulation summaries
+        run: qmulti export-research --out data/market
+      - name: Commit snapshot
+        run: |
+          git config user.name "quantforge-bot"
+          git config user.email "quantforge-bot@users.noreply.github.com"
+          git add data/market
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "data: market scan $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          git pull --rebase --autostash
+          git push

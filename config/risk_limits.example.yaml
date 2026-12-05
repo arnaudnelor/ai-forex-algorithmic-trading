@@ -1,0 +1,30 @@
+# Risk limits (copy to config/risk_limits.yaml to customise).
+# Any change alters the limits fingerprint and VOIDS an existing live-trading authorisation.
+max_risk_per_trade_pct: 0.5
+require_stop_loss: true
+min_reward_risk: 1.0
+max_position_notional_x_equity: 5.0
+max_units_per_order: 2000000
+max_open_positions: 4
+max_gross_exposure_x_equity: 10.0
+max_currency_exposure_x_equity: 6.0
+max_correlated_positions: 2
+correlation_threshold: 0.7
+max_daily_loss_pct: 2.0
+max_drawdown_pct: 8.0
+max_var_99_pct: 3.0
+max_spread_pips:
+  EURUSD: 1.5
+  GBPUSD: 2.0
+  USDJPY: 1.8
+  AUDUSD: 1.8
+  USDCAD: 2.5
+  EURJPY: 2.5
+  GBPJPY: 3.5
+default_max_spread_pips: 3.0
+liquidation_policy: hold
+liquidation_policy_tested: false
+strategy:
+  max_consecutive_losses: 6
+  max_strategy_drawdown_pct: 5.0
+  risk_allocation_pct: null

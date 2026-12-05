@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qexec"
+version = "0.1.0"
+description = "Platform 4 - Algorithmic Trading Execution: OMS, simulated/paper brokers, broker adapters, live guard, watchdog."
+requires-python = ">=3.11"
+dependencies = ["qcore", "qrisk", "httpx>=0.27", "pyyaml>=6"]
+
+[project.optional-dependencies]
+ibkr = ["ib_async>=2.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

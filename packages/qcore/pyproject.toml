@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qcore"
+version = "0.1.0"
+description = "QuantForge shared core: domain models, instruments, FX math, cost & fill models, metrics, database, event bus, audit trail."
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "pydantic>=2.6",
+  "pydantic-settings>=2.2",
+  "pyyaml>=6",
+  "sqlalchemy>=2.0",
+  "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+postgres = ["psycopg[binary]>=3.1"]
+redis = ["redis>=5"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

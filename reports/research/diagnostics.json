@@ -1,0 +1,689 @@
+{
+  "diagnostics": {
+    "AUDUSD": {
+      "price_stationarity": {
+        "adf_stat": -2.345789055006906,
+        "adf_p": 0.15762488244818013,
+        "kpss_stat": 4.40279088687891,
+        "kpss_p": 0.01,
+        "verdict": "non-stationary"
+      },
+      "return_stationarity": {
+        "adf_stat": -23.050755579795002,
+        "adf_p": 0.0,
+        "kpss_stat": 0.1010813148156259,
+        "kpss_p": 0.1,
+        "verdict": "stationary"
+      },
+      "autocorrelation": {
+        "acf": [
+          -0.052766342054648474,
+          -0.024861886931778057,
+          -0.0682446641456632,
+          0.03924022746541316,
+          -0.02440222840582069,
+          -0.02952384113695922,
+          -0.0018331015582908788,
+          -0.009561566880165795,
+          0.03270672160232354,
+          -0.010076519141123489
+        ],
+        "ljung_box_p": 0.09937044821401897,
+        "ljung_box_sq_p": 2.1236385883149952e-08
+      },
+      "arch": {
+        "lm_stat": 49.476404971310785,
+        "p_value": 1.7734096671412201e-09,
+        "heteroskedastic_5pct": true
+      },
+      "garch11": {
+        "omega": 0.005029190979338208,
+        "alpha": 0.04006983937941594,
+        "beta": 0.9484633761556156,
+        "persistence": 0.9885332155350315,
+        "unconditional_vol": 0.006622595646052902,
+        "next_period_vol": 0.004246962563536251,
+        "converged": true,
+        "loglik": -1230.8410082990345
+      },
+      "hurst": 0.4104340506364547,
+      "distribution": {
+        "mean": -0.00011485812229216654,
+        "std": 0.006462286215348778,
+        "skew": -0.40690440555488316,
+        "excess_kurtosis": 4.619579626959466,
+        "jarque_bera_p": 9.913722339225444e-259,
+        "normal_5pct": false,
+        "var_95_hist": 0.01081930532293493,
+        "worst": -0.05456548723596977,
+        "best": 0.029500273890451567
+      }
+    },
+    "EURUSD": {
+      "price_stationarity": {
+        "adf_stat": -2.034742361378862,
+        "adf_p": 0.2715505362120479,
+        "kpss_stat": 1.0250159305537998,
+        "kpss_p": 0.01,
+        "verdict": "non-stationary"
+      },
+      "return_stationarity": {
+        "adf_stat": -35.768964052006986,
+        "adf_p": 0.0,
+        "kpss_stat": 0.301808696847867,
+        "kpss_p": 0.1,
+        "verdict": "stationary"
+      },
+      "autocorrelation": {
+        "acf": [
+          0.005246478234697103,
+          -0.033547224088830256,
+          -0.04339841903027052,
+          0.02577773721445856,
+          0.00797715371156268,
+          -0.04512716164345575,
+          -0.028814218468756828,
+          0.05906055925287953,
+          0.00020060808311194743,
+          -0.007602990850177203
+        ],
+        "ljung_box_p": 0.21065506310457788,
+        "ljung_box_sq_p": 9.864088485105662e-18
+      },
+      "arch": {
+        "lm_stat": 45.72850180982533,
+        "p_value": 1.0314534904394072e-08,
+        "heteroskedastic_5pct": true
+      },
+      "garch11": {
+        "omega": 0.0016251507598693906,
+        "alpha": 0.0353846625412408,
+        "beta": 0.9572051622218563,
+        "persistence": 0.9925898247630971,
+        "unconditional_vol": 0.004683090908764395,
+        "next_period_vol": 0.002965380967098867,
+        "converged": true,
+        "loglik": -798.7011186426896
+      },
+      "hurst": 0.507925060785826,
+      "distribution": {
+        "mean": -3.512383116822766e-05,
+        "std": 0.004707462807334612,
+        "skew": 0.17135362197181134,
+        "excess_kurtosis": 2.0322947070975736,
+        "jarque_bera_p": 1.5560706006568254e-50,
+        "normal_5pct": false,
+        "var_95_hist": 0.007456958248553962,
+        "worst": -0.01859050383072096,
+        "best": 0.027530003042410156
+      }
+    },
+    "GBPUSD": {
+      "price_stationarity": {
+        "adf_stat": -1.9458136857643815,
+        "adf_p": 0.3108250979259199,
+        "kpss_stat": 1.0789648057126777,
+        "kpss_p": 0.01,
+        "verdict": "non-stationary"
+      },
+      "return_stationarity": {
+        "adf_stat": -26.496087724126678,
+        "adf_p": 0.0,
+        "kpss_stat": 0.17197726821996107,
+        "kpss_p": 0.1,
+        "verdict": "stationary"
+      },
+      "autocorrelation": {
+        "acf": [
+          0.0019169357740775632,
+          -0.04287029175423722,
+          -0.015550161124879223,
+          -0.035442146880666194,
+          -0.003944315745558963,
+          -0.05272693735323609,
+          0.011037774826915703,
+          0.04529284894466994,
+          0.03879898386214782,
+          0.01796618073660692
+        ],
+        "ljung_box_p": 0.21427179977892616,
+        "ljung_box_sq_p": 2.8546782944018074e-51
+      },
+      "arch": {
+        "lm_stat": 131.30377789041773,
+        "p_value": 1.2585366793289886e-26,
+        "heteroskedastic_5pct": true
+      },
+      "garch11": {
+        "omega": 0.0032231624635440013,
+        "alpha": 0.04414259386940507,
+        "beta": 0.9437161632438373,
+        "persistence": 0.9878587571132424,
+        "unconditional_vol": 0.005152399443964206,
+        "next_period_vol": 0.003840545593307921,
+        "converged": true,
+        "loglik": -909.3092989279489
+      },
+      "hurst": 0.48269918293733377,
+      "distribution": {
+        "mean": -1.8496336039744605e-05,
+        "std": 0.005278775848785656,
+        "skew": -0.24986922887891466,
+        "excess_kurtosis": 5.143203958782511,
+        "jarque_bera_p": 0.0,
+        "normal_5pct": false,
+        "var_95_hist": 0.0085471001010805,
+        "worst": -0.04232419053314507,
+        "best": 0.0303039721066789
+      }
+    },
+    "NZDUSD": {
+      "price_stationarity": {
+        "adf_stat": -1.9876363691097034,
+        "adf_p": 0.2920202930837943,
+        "kpss_stat": 4.571496854418075,
+        "kpss_p": 0.01,
+        "verdict": "non-stationary"
+      },
+      "return_stationarity": {
+        "adf_stat": -17.99854701588333,
+        "adf_p": 2.7391841308808824e-30,
+        "kpss_stat": 0.04226717624318984,
+        "kpss_p": 0.1,
+        "verdict": "stationary"
+      },
+      "autocorrelation": {
+        "acf": [
+          -0.029187840366616088,
+          -0.033009864673975674,
+          -0.03735197379145698,
+          0.05288197612142438,
+          -0.00923225393978393,
+          -0.044279486058975664,
+          0.02575896993619675,
+          0.053008042992209056,
+          0.020805618115427152,
+          -0.02583164521939132
+        ],
+        "ljung_box_p": 0.0852548212739087,
+        "ljung_box_sq_p": 1.1111198310995907e-08
+      },
+      "arch": {
+        "lm_stat": 39.980697114591145,
+        "p_value": 1.5068126091456092e-07,
+        "heteroskedastic_5pct": true
+      },
+      "garch11": {
+        "omega": 0.005890139529405493,
+        "alpha": 0.0313247107260142,
+        "beta": 0.9543612375139764,
+        "persistence": 0.9856859482399906,
+        "unconditional_vol": 0.0064147760597486145,
+        "next_period_vol": 0.004957866951334034,
+        "converged": true,
+        "loglik": -1242.7161002085418
+      },
+      "hurst": 0.45112544552568945,
+      "distribution": {
+        "mean": -0.0001734361145217179,
+        "std": 0.0064753232822628536,
+        "skew": -0.23601943963187164,
+        "excess_kurtosis": 2.186764705411754,
+        "jarque_bera_p": 2.062636082879905e-59,
+        "normal_5pct": false,
+        "var_95_hist": 0.010332048208105557,
+        "worst": -0.04329772334516557,
+        "best": 0.02209412711113945
+      }
+    },
+    "USDCAD": {
+      "price_stationarity": {
+        "adf_stat": -1.5190589012248308,
+        "adf_p": 0.5240629911345208,
+        "kpss_stat": 4.953059528614143,
+        "kpss_p": 0.01,
+        "verdict": "non-stationary"
+      },
+      "return_stationarity": {
+        "adf_stat": -22.81304789624687,
+        "adf_p": 0.0,
+        "kpss_stat": 0.03287274615387452,
+        "kpss_p": 0.1,
+        "verdict": "stationary"
+      },
+      "autocorrelation": {
+        "acf": [
+          -0.013028302226823794,
+          -0.07615955739560906,
+          -0.04006339868598216,
+          0.035445594768644964,
+          -0.004796229958885461,
+          -0.007302189625636286,
+          0.010628293519062894,
+          0.02088085234148956,
+          -0.006547947386134396,
+          -0.0023723317646374372
+        ],
+        "ljung_box_p": 0.263855693686159,
+        "ljung_box_sq_p": 3.2050216410353015e-14
+      },
+      "arch": {
+        "lm_stat": 52.21617337388026,
+        "p_value": 4.87116811034219e-10,
+        "heteroskedastic_5pct": true
+      },
+      "garch11": {
+        "omega": 0.0009639829991143619,
+        "alpha": 0.03668739907808537,
+        "beta": 0.9569832569343805,
+        "persistence": 0.9936706560124658,
+        "unconditional_vol": 0.003902611659044793,
+        "next_period_vol": 0.0026119907695038042,
+        "converged": true,
+        "loglik": -585.5733318639495
+      },
+      "hurst": 0.43144038505051374,
+      "distribution": {
+        "mean": 7.287759426036772e-05,
+        "std": 0.003956879993541046,
+        "skew": -0.1224561843168793,
+        "excess_kurtosis": 1.44139936393666,
+        "jarque_bera_p": 8.598855919911598e-26,
+        "normal_5pct": false,
+        "var_95_hist": 0.006433570277129798,
+        "worst": -0.020525862199588962,
+        "best": 0.015337513941596492
+      }
+    },
+    "USDCHF": {
+      "price_stationarity": {
+        "adf_stat": -0.9814619774791881,
+        "adf_p": 0.7599654308010952,
+        "kpss_stat": 3.7369851857255907,
+        "kpss_p": 0.01,
+        "verdict": "non-stationary"
+      },
+      "return_stationarity": {
+        "adf_stat": -21.69743917088286,
+        "adf_p": 0.0,
+        "kpss_stat": 0.1626560131811282,
+        "kpss_p": 0.1,
+        "verdict": "stationary"
+      },
+      "autocorrelation": {
+        "acf": [
+          0.018707726591783172,
+          0.007129267352115047,
+          -0.05643328546301939,
+          0.034321844422974555,
+          0.02438537269046439,
+          -0.03207294739380044,
+          0.016769667090689482,
+          -0.009717125219186046,
+          4.604588272641592e-06,
+          -0.0384015612768071
+        ],
+        "ljung_box_p": 0.38201986294614154,
+        "ljung_box_sq_p": 1.0518481488559126e-12
+      },
+      "arch": {
+        "lm_stat": 40.8678472640087,
+        "p_value": 9.977581324920992e-08,
+        "heteroskedastic_5pct": true
+      },
+      "garch11": {
+        "omega": 0.04393928251424643,
+        "alpha": 0.1225127641572907,
+        "beta": 0.699492626394307,
+        "persistence": 0.8220053905515977,
+        "unconditional_vol": 0.004968474389525366,
+        "next_period_vol": 0.00479367437606116,
+        "converged": true,
+        "loglik": -893.4425883542867
+      },
+      "hurst": 0.4797265557220937,
+      "distribution": {
+        "mean": -7.94628824502905e-05,
+        "std": 0.004993705946835726,
+        "skew": -0.7815066163459532,
+        "excess_kurtosis": 5.153671251675592,
+        "jarque_bera_p": 0.0,
+        "normal_5pct": false,
+        "var_95_hist": 0.007888032140724532,
+        "worst": -0.04139690598511073,
+        "best": 0.020818795847153487
+      }
+    },
+    "USDJPY": {
+      "price_stationarity": {
+        "adf_stat": -1.8648590107898801,
+        "adf_p": 0.34876874366643673,
+        "kpss_stat": 4.889643892921708,
+        "kpss_p": 0.01,
+        "verdict": "non-stationary"
+      },
+      "return_stationarity": {
+        "adf_stat": -36.20091041583406,
+        "adf_p": 0.0,
+        "kpss_stat": 0.1761883626514047,
+        "kpss_p": 0.1,
+        "verdict": "stationary"
+      },
+      "autocorrelation": {
+        "acf": [
+          -0.007190978312738959,
+          -0.022291225020180987,
+          -0.04980594238852555,
+          0.02211457357613149,
+          0.033150647520823834,
+          -0.019581493522862897,
+          0.03623217102297641,
+          0.047866205291185925,
+          -0.0025057571931865474,
+          0.027953447370230887
+        ],
+        "ljung_box_p": 0.2719719162870671,
+        "ljung_box_sq_p": 4.7659921476597473e-07
+      },
+      "arch": {
+        "lm_stat": 27.476378499266676,
+        "p_value": 4.6062136824992925e-05,
+        "heteroskedastic_5pct": true
+      },
+      "garch11": {
+        "omega": 0.0024711734720727144,
+        "alpha": 0.04817475589498352,
+        "beta": 0.9465877219866322,
+        "persistence": 0.9947624778816158,
+        "unconditional_vol": 0.006868923531053477,
+        "next_period_vol": 0.004757035291093611,
+        "converged": true,
+        "loglik": -1098.7513543155933
+      },
+      "hurst": 0.525178035586722,
+      "distribution": {
+        "mean": 0.0003240880198769658,
+        "std": 0.006031785912550613,
+        "skew": -0.4490032342098955,
+        "excess_kurtosis": 3.1310140488393294,
+        "jarque_bera_p": 3.9047456929384e-125,
+        "normal_5pct": false,
+        "var_95_hist": 0.009419398752982477,
+        "worst": -0.03796102293698844,
+        "best": 0.02502863098021635
+      }
+    }
+  },
+  "cointegration": {
+    "AUDUSD/NZDUSD": {
+      "eg_stat": -2.519743544503117,
+      "p_value": 0.2704316431720861,
+      "hedge_ratio": 0.795812832258926,
+      "intercept": -0.01145157532071693,
+      "half_life": 58.336315096451024,
+      "cointegrated_5pct": false
+    },
+    "EURUSD/GBPUSD": {
+      "eg_stat": -3.7662951211717712,
+      "p_value": 0.01502400982543223,
+      "hedge_ratio": 0.930671238339713,
+      "intercept": -0.13713916020675754,
+      "half_life": 34.14951416066861,
+      "cointegrated_5pct": true
+    },
+    "EURUSD/USDCHF": {
+      "eg_stat": -2.1545990821531547,
+      "p_value": 0.4478841727934845,
+      "hedge_ratio": -0.46185004268620294,
+      "intercept": 0.047000488034734486,
+      "half_life": 154.57399452196717,
+      "cointegrated_5pct": false
+    }
+  },
+  "ml": {
+    "EURUSD": [
+      {
+        "model": "baseline_momentum_rule",
+        "oos_sharpe_net": 0.465,
+        "oos_total_net": 0.09291542208584921,
+        "hit_rate": 0.492,
+        "n_oos": 736,
+        "verdict": "BASELINE"
+      },
+      {
+        "model": "baseline_long",
+        "oos_sharpe_net": 0.455,
+        "oos_total_net": 0.09088604340581391,
+        "hit_rate": 0.482,
+        "n_oos": 736,
+        "verdict": "BASELINE"
+      },
+      {
+        "model": "gradient_boosting",
+        "oos_sharpe_net": 0.427,
+        "oos_total_net": 0.08513154349761687,
+        "hit_rate": 0.518,
+        "n_oos": 736,
+        "verdict": "REJECT"
+      },
+      {
+        "model": "xgboost",
+        "oos_sharpe_net": 0.395,
+        "oos_total_net": 0.07886969914308685,
+        "hit_rate": 0.515,
+        "n_oos": 736,
+        "verdict": "REJECT"
+      },
+      {
+        "model": "svm_rbf",
+        "oos_sharpe_net": 0.364,
+        "oos_total_net": 0.07278502099125231,
+        "hit_rate": 0.523,
+        "n_oos": 736,
+        "verdict": "REJECT"
+      },
+      {
+        "model": "lightgbm",
+        "oos_sharpe_net": 0.205,
+        "oos_total_net": 0.040907359802894165,
+        "hit_rate": 0.514,
+        "n_oos": 736,
+        "verdict": "REJECT"
+      },
+      {
+        "model": "linear_regression",
+        "oos_sharpe_net": -0.066,
+        "oos_total_net": -0.013268861511248623,
+        "hit_rate": 0.5,
+        "n_oos": 736,
+        "verdict": "REJECT"
+      },
+      {
+        "model": "logistic_ridge",
+        "oos_sharpe_net": -0.303,
+        "oos_total_net": -0.06055602221551683,
+        "hit_rate": 0.512,
+        "n_oos": 736,
+        "verdict": "REJECT"
+      },
+      {
+        "model": "random_forest",
+        "oos_sharpe_net": -0.331,
+        "oos_total_net": -0.06605022347075029,
+        "hit_rate": 0.511,
+        "n_oos": 736,
+        "verdict": "REJECT"
+      }
+    ],
+    "EURUSD_qlearning": {
+      "oos_sharpe_net": 0.0,
+      "oos_total_net": 0.0,
+      "n_oos": 383,
+      "verdict": "REJECT"
+    },
+    "USDJPY": [
+      {
+        "model": "linear_regression",
+        "oos_sharpe_net": 1.345,
+        "oos_total_net": 0.373032369225371,
+        "hit_rate": 0.543,
+        "n_oos": 736,
+        "verdict": "RETAIN"
+      },
+      {
+        "model": "gradient_boosting",
+        "oos_sharpe_net": 1.025,
+        "oos_total_net": 0.284496618648,
+        "hit_rate": 0.53,
+        "n_oos": 736,
+        "verdict": "RETAIN"
+      },
+      {
+        "model": "lightgbm",
+        "oos_sharpe_net": 0.942,
+        "oos_total_net": 0.2615692157068883,
+        "hit_rate": 0.527,
+        "n_oos": 736,
+        "verdict": "RETAIN"
+      },
+      {
+        "model": "svm_rbf",
+        "oos_sharpe_net": 0.696,
+        "oos_total_net": 0.19334926579239253,
+        "hit_rate": 0.542,
+        "n_oos": 736,
+        "verdict": "REJECT"
+      },
+      {
+        "model": "xgboost",
+        "oos_sharpe_net": 0.66,
+        "oos_total_net": 0.1834884150328323,
+        "hit_rate": 0.524,
+        "n_oos": 736,
+        "verdict": "REJECT"
+      },
+      {
+        "model": "baseline_long",
+        "oos_sharpe_net": 0.599,
+        "oos_total_net": 0.1664773443801122,
+        "hit_rate": 0.541,
+        "n_oos": 736,
+        "verdict": "BASELINE"
+      },
+      {
+        "model": "random_forest",
+        "oos_sharpe_net": 0.53,
+        "oos_total_net": 0.14752595631670212,
+        "hit_rate": 0.527,
+        "n_oos": 736,
+        "verdict": "REJECT"
+      },
+      {
+        "model": "logistic_ridge",
+        "oos_sharpe_net": 0.492,
+        "oos_total_net": 0.13698815345637994,
+        "hit_rate": 0.53,
+        "n_oos": 736,
+        "verdict": "REJECT"
+      },
+      {
+        "model": "baseline_momentum_rule",
+        "oos_sharpe_net": -0.052,
+        "oos_total_net": -0.014564034085006547,
+        "hit_rate": 0.529,
+        "n_oos": 736,
+        "verdict": "BASELINE"
+      }
+    ],
+    "USDJPY_qlearning": {
+      "oos_sharpe_net": -0.5406724075485206,
+      "oos_total_net": -0.05486824211275684,
+      "n_oos": 383,
+      "verdict": "REJECT"
+    },
+    "GBPUSD": [
+      {
+        "model": "baseline_long",
+        "oos_sharpe_net": 0.507,
+        "oos_total_net": 0.10142270609905343,
+        "hit_rate": 0.516,
+        "n_oos": 736,
+        "verdict": "BASELINE"
+      },
+      {
+        "model": "baseline_momentum_rule",
+        "oos_sharpe_net": 0.257,
+        "oos_total_net": 0.051502386417748465,
+        "hit_rate": 0.495,
+        "n_oos": 736,
+        "verdict": "BASELINE"
+      },
+      {
+        "model": "svm_rbf",
+        "oos_sharpe_net": -0.363,
+        "oos_total_net": -0.07259231777781423,
+        "hit_rate": 0.484,
+        "n_oos": 736,
+        "verdict": "REJECT"
+      },
+      {
+        "model": "logistic_ridge",
+        "oos_sharpe_net": -0.492,
+        "oos_total_net": -0.0983490290223749,
+        "hit_rate": 0.48,
+        "n_oos": 736,
+        "verdict": "REJECT"
+      },
+      {
+        "model": "linear_regression",
+        "oos_sharpe_net": -0.645,
+        "oos_total_net": -0.12910832538398093,
+        "hit_rate": 0.466,
+        "n_oos": 736,
+        "verdict": "REJECT"
+      },
+      {
+        "model": "random_forest",
+        "oos_sharpe_net": -0.864,
+        "oos_total_net": -0.17284858150090096,
+        "hit_rate": 0.473,
+        "n_oos": 736,
+        "verdict": "REJECT"
+      },
+      {
+        "model": "xgboost",
+        "oos_sharpe_net": -1.004,
+        "oos_total_net": -0.2008259551739043,
+        "hit_rate": 0.463,
+        "n_oos": 736,
+        "verdict": "REJECT"
+      },
+      {
+        "model": "gradient_boosting",
+        "oos_sharpe_net": -1.171,
+        "oos_total_net": -0.2339641417200807,
+        "hit_rate": 0.457,
+        "n_oos": 736,
+        "verdict": "REJECT"
+      },
+      {
+        "model": "lightgbm",
+        "oos_sharpe_net": -1.202,
+        "oos_total_net": -0.2402347986458534,
+        "hit_rate": 0.458,
+        "n_oos": 736,
+        "verdict": "REJECT"
+      }
+    ],
+    "GBPUSD_qlearning": {
+      "oos_sharpe_net": 0.8048552651884004,
+      "oos_total_net": 0.0034239816082742777,
+      "n_oos": 383,
+      "verdict": "RETAIN"
+    }
+  },
+  "lstm": {
+    "status": "NOT_RUN",
+    "reason": "PyTorch not installed (pip install torch). Implementation present but untested here."
+  }
+}

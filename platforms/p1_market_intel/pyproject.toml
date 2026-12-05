@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qmarket"
+version = "0.1.0"
+description = "Platform 1 - Quantitative Market Intelligence: ingestion, validation, storage, analytics, real-time engine."
+requires-python = ">=3.11"
+dependencies = ["qcore", "httpx>=0.27", "numpy>=1.26", "pandas>=2.2"]
+
+[project.optional-dependencies]
+ibkr = ["ib_async>=2.0"]
+
+[project.scripts]
+qmarket = "qmarket.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

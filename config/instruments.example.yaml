@@ -1,0 +1,4 @@
+# Add or override instruments. assumed_spread_pips is ONLY used when data has no bid/ask.
+instruments:
+  EURGBP: {assumed_spread_pips: 1.5}
+  AUDJPY: {assumed_spread_pips: 2.2}

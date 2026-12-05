@@ -1,0 +1,16 @@
+# LIVE TRADING AUTHORISATION TEMPLATE - real money. Nothing in QuantForge creates this file.
+# To authorise live trading a human must copy it to config/live_authorization.yaml, fill it in
+# truthfully, AND set QF_LIVE_TRADING_ENABLED=true. Both keys are required; either alone does nothing.
+operator: ""                          # your full name
+authorized_at: "2027-01-01T00:00:00+00:00"
+expires_at: "2027-01-15T00:00:00+00:00"   # max 30 days after authorized_at
+i_authorize_live_trading: false       # must be literally true
+risk_limits_sha256: ""                # output of: python -c "from qrisk.limits import RiskLimits;print(RiskLimits.load('config/risk_limits.yaml').fingerprint())"
+checklist:
+  backtest_completed: false           # reports/research/<strategy>.md reviewed
+  out_of_sample_validated: false      # decision CANDIDATE_FOR_PAPER_TRADING on bid/ask data
+  stress_tested: false                # risk page scenarios + Monte Carlo reviewed
+  paper_trading_days: 0               # >= 20 trading days on a broker practice account
+  broker_connectivity_verified: false # practice-account integration test passed
+  emergency_shutdown_tested: false    # emergency stop exercised on the practice account
+  risk_limits_documented: false

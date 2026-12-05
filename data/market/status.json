@@ -1,0 +1,2978 @@
+{
+ "as_of": "2026-12-05T22:53:32+00:00",
+ "duration_s": 3.4,
+ "providers": [
+  {
+   "asset_id": "EURUSD",
+   "used": "local_csv",
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "ok",
+     "bars": 1297,
+     "ms": 14
+    }
+   ]
+  },
+  {
+   "asset_id": "GBPUSD",
+   "used": "local_csv",
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "ok",
+     "bars": 1297,
+     "ms": 12
+    }
+   ]
+  },
+  {
+   "asset_id": "USDJPY",
+   "used": "local_csv",
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "ok",
+     "bars": 1297,
+     "ms": 12
+    }
+   ]
+  },
+  {
+   "asset_id": "USDCAD",
+   "used": "local_csv",
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "ok",
+     "bars": 1297,
+     "ms": 12
+    }
+   ]
+  },
+  {
+   "asset_id": "AUDUSD",
+   "used": "local_csv",
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "ok",
+     "bars": 1297,
+     "ms": 13
+    }
+   ]
+  },
+  {
+   "asset_id": "NZDUSD",
+   "used": "local_csv",
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "ok",
+     "bars": 1297,
+     "ms": 13
+    }
+   ]
+  },
+  {
+   "asset_id": "EURJPY",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "GBPJPY",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "EURGBP",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "USDCHF",
+   "used": "local_csv",
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "ok",
+     "bars": 1297,
+     "ms": 13
+    }
+   ]
+  },
+  {
+   "asset_id": "EURCHF",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "AUDJPY",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "USDMXN",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "USDCNH",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "AAPL",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "MSFT",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "GOOGL",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "META",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "AMZN",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ORCL",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "CRM",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "NVDA",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "PLTR",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "SMCI",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "SNOW",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "AMD",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "AVGO",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "TSM",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ASML",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "QCOM",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "MU",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "INTC",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "JPM",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "BAC",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "GS",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "V",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "MA",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "RY_TO",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "TD_TO",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "LLY",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "UNH",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "JNJ",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ABBV",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "MRK",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "XOM",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "CVX",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "COP",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ENB_TO",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "TSLA",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "WMT",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "COST",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "KO",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "PG",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "MCD",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "NKE",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "SHOP_TO",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "CAT",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "GE",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "HON",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "BA",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "UNP",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "T",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "VZ",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "TMUS",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_GSPC",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_NDX",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_DJI",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_RUT",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_GDAXI",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_FTSE",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_FCHI",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_N225",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_STOXX50E",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_GSPTSE",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_HSI",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_AXJO",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "GC",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "SI",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "PL",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "PA",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "HG",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "CL",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "BZ",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "NG",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "RB",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ZC",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ZW",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ZS",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "KC",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "CC",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "SB",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "CT",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ES",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "NQ",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "YM",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "RTY",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ZN",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ZB",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ZF",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "6E",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "6J",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "6C",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "BTC",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ETH",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "SOL",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "XRP",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "BNB",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "failures": [
+  {
+   "asset_id": "EURJPY",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "GBPJPY",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "EURGBP",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "EURCHF",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "AUDJPY",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "USDMXN",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "USDCNH",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "AAPL",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "MSFT",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "GOOGL",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "META",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "AMZN",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ORCL",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "CRM",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "NVDA",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "PLTR",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "SMCI",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "SNOW",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "AMD",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "AVGO",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "TSM",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ASML",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "QCOM",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "MU",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "INTC",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "JPM",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "BAC",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "GS",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "V",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "MA",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "RY_TO",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "TD_TO",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "LLY",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "UNH",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "JNJ",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ABBV",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "MRK",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "XOM",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "CVX",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "COP",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ENB_TO",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "TSLA",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "WMT",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "COST",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "KO",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "PG",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "MCD",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "NKE",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "SHOP_TO",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "CAT",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "GE",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "HON",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "BA",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "UNP",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "T",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "VZ",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "TMUS",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_GSPC",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_NDX",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_DJI",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_RUT",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_GDAXI",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_FTSE",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_FCHI",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_N225",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_STOXX50E",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_GSPTSE",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_HSI",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_AXJO",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "GC",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "SI",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "PL",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "PA",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "HG",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "CL",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "BZ",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "NG",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "RB",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ZC",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ZW",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ZS",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "KC",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "CC",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "SB",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "CT",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ES",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "NQ",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "YM",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "RTY",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ZN",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ZB",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ZF",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "6E",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "6J",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "6C",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "BTC",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "ETH",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "SOL",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "XRP",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "asset_id": "BNB",
+   "used": null,
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "not_applicable"
+    },
+    {
+     "provider": "cache",
+     "status": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "fallbacks": [
+  {
+   "asset_id": "EURUSD",
+   "used": "local_csv",
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "ok",
+     "bars": 1297,
+     "ms": 14
+    }
+   ]
+  },
+  {
+   "asset_id": "GBPUSD",
+   "used": "local_csv",
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "ok",
+     "bars": 1297,
+     "ms": 12
+    }
+   ]
+  },
+  {
+   "asset_id": "USDJPY",
+   "used": "local_csv",
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "ok",
+     "bars": 1297,
+     "ms": 12
+    }
+   ]
+  },
+  {
+   "asset_id": "USDCAD",
+   "used": "local_csv",
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "ok",
+     "bars": 1297,
+     "ms": 12
+    }
+   ]
+  },
+  {
+   "asset_id": "AUDUSD",
+   "used": "local_csv",
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "ok",
+     "bars": 1297,
+     "ms": 13
+    }
+   ]
+  },
+  {
+   "asset_id": "NZDUSD",
+   "used": "local_csv",
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "ok",
+     "bars": 1297,
+     "ms": 13
+    }
+   ]
+  },
+  {
+   "asset_id": "USDCHF",
+   "used": "local_csv",
+   "attempts": [
+    {
+     "provider": "local_csv",
+     "status": "ok",
+     "bars": 1297,
+     "ms": 13
+    }
+   ]
+  }
+ ]
+}

@@ -1,17 +1,23 @@
 .env
+config/live_authorization.yaml
+data/*.db*
+data/audit.jsonl
+data/raw/dukascopy/
+reports/generated/
 __pycache__/
-*.py[cod]
-.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+node_modules/
+platforms/p6_terminal/frontend/dist/
+# your vendor data: keep out of public repositories (licensing)
 data/raw/
+
 data/processed/
 data/cache/
 models/*.pkl
 models/*.joblib
-reports/*.html
+.ipynb_checkpoints/
 .venv/
 venv/
-.pytest_cache/
 .DS_Store
-
-# keep the figures used by the README
-!docs/images/*.png
+*.py[cod]
