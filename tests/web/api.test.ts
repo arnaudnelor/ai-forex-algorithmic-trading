@@ -45,8 +45,20 @@ describe("/api/chart", () => {
     const j = await r.json();
     expect(r.status).toBe(200);
     expect(j.provider).toBe("yahoo");
-    expect(j.delay).toContain("real-time (unofficial)");
+    expect(j.delay).toContain("delayed");
+    expect(j.delay).not.toContain("real-time");
     expect(j.bars).toHaveLength(2);
+  });
+  it("asks Yahoo for explicit dates on daily charts and rejects downsampled (monthly) answers", async () => {
+    const months = Array.from({ length: 20 }, (_, i) => Date.UTC(2024, i, 1) / 1000);
+    const f = vi.fn(async (url: string) => url.includes("raw.githubusercontent")
+      ? new Response("nope", { status: 404 })
+      : new Response(JSON.stringify(yahoo(months, months.map(() => 1.1)))));
+    vi.stubGlobal("fetch", f);
+    const r = await chart.fetch(req("id=EURUSD&tf=1d"));
+    expect(String(f.mock.calls[0][0])).toContain("period1=");
+    expect(r.status).toBe(502);                       // coarse bars refused, no stored fallback in this test
+    expect((await r.json()).error ?? "").toBeTruthy();
   });
   it("falls back to stored daily bars when yahoo fails", async () => {
     vi.stubGlobal("fetch", vi.fn(async (url: string) =>

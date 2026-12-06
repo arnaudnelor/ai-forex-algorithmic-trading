@@ -8,18 +8,28 @@ const CACHE: Record<string, number> = { "1m": 30, "5m": 60, "15m": 120, "30m": 1
 
 async function yahoo(symbol: string, tf: string, from?: number, to?: number) {
   const spec = TIMEFRAMES[tf];
-  const qs = from != null && spec.maxDays > 3650
-    ? `period1=${from}&period2=${to ?? Math.floor(Date.now() / 1000)}&interval=${spec.interval}`
+  const now = Math.floor(Date.now() / 1000);
+  // Daily and longer: explicit period1/period2. With range=max (or 10y) Yahoo silently downsamples
+  // "1d" to monthly bars for long histories - verified live on 2026-12-06.
+  const daily = !/m$/.test(spec.interval) || spec.interval === "1mo";
+  const qs = daily
+    ? `period1=${from ?? Math.max(0, now - spec.maxDays * 86400)}&period2=${to ?? now}&interval=${spec.interval}`
     : `range=${spec.range}&interval=${spec.interval}`;
   const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?${qs}&includePrePost=false`;
   const r = await fetchWithTimeout(url, 8000);
   if (!r.ok) throw new Error(`yahoo HTTP ${r.status}`);
   const { bars, meta } = parseYahoo(await r.json());
+  // refuse silently-downsampled answers so the stored-bars fallback is used instead
+  const expected: Record<string, number> = { "1d": 86400 * 4, "1wk": 86400 * 10 };
+  if (expected[spec.interval] && bars.length > 10) {
+    const gaps = bars.slice(-30).map((b, i, a) => (i ? b.time - a[i - 1].time : 0)).slice(1).sort((x, y) => x - y);
+    if (gaps[Math.floor(gaps.length / 2)] > expected[spec.interval]) throw new Error(`yahoo returned coarser bars than ${spec.interval}`);
+  }
   let out: Bar[] = bars;
   if (spec.aggregate === "4h") out = aggregate(bars, fourHourKey);
   if (spec.aggregate === "year") out = aggregate(bars, yearKey);
   const delay = meta.exchangeDataDelayedBy as number | undefined;
-  return { bars: out, provider: "yahoo", delay: delay === 0 ? "near real-time (unofficial)" : delay ? `delayed ~${delay} min` : "delayed (unofficial)", meta };
+  return { bars: out, provider: "yahoo", delay: delay ? `delayed ~${delay} min (unofficial)` : "delayed (unofficial, delay not stated)", meta };
 }
 
 async function stored(id: string, tf: string) {

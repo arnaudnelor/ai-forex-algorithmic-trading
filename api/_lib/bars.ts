@@ -8,8 +8,8 @@ export const TIMEFRAMES: Record<string, { interval: string; range: string; aggre
   "30m": { interval: "30m", range: "60d", maxDays: 60 },
   "1h": { interval: "60m", range: "730d", maxDays: 730 },
   "4h": { interval: "60m", range: "730d", aggregate: "4h", maxDays: 730 },
-  "1d": { interval: "1d", range: "10y", maxDays: 3650 },  // range=max makes Yahoo downsample to monthly bars
-  "1w": { interval: "1wk", range: "max", maxDays: 36500 },
+  "1d": { interval: "1d", range: "10y", maxDays: 3650 },  // sent as period1/period2 (see chart.ts)
+  "1w": { interval: "1wk", range: "max", maxDays: 9125 },
   "1mo": { interval: "1mo", range: "max", maxDays: 36500 },
   "1y": { interval: "1mo", range: "max", aggregate: "year", maxDays: 36500 },
 };
