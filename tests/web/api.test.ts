@@ -41,7 +41,7 @@ describe("/api/chart", () => {
   });
   it("serves yahoo bars with provider and delay labels", async () => {
     vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify(yahoo([1704067200, 1704153600], [1.1, 1.2])))));
-    const r = await chart.fetch(req("id=EURUSD&tf=1d"));
+    const r = await chart.fetch(req("id=EURUSD&tf=1d&from=1704067200&to=1704240000"));
     const j = await r.json();
     expect(r.status).toBe(200);
     expect(j.provider).toBe("yahoo");
@@ -55,7 +55,7 @@ describe("/api/chart", () => {
       ? new Response("nope", { status: 404 })
       : new Response(JSON.stringify(yahoo(months, months.map(() => 1.1)))));
     vi.stubGlobal("fetch", f);
-    const r = await chart.fetch(req("id=EURUSD&tf=1d"));
+    const r = await chart.fetch(req("id=AAPL&tf=1d"));
     expect(String(f.mock.calls[0][0])).toContain("period1=");
     expect(r.status).toBe(502);                       // coarse bars refused, no stored fallback in this test
     expect((await r.json()).error ?? "").toBeTruthy();
@@ -87,5 +87,29 @@ describe("/api/data", () => {
     const r = await data.fetch(new Request("https://x.test/api/data?f=latest.json"));
     expect(r.status).toBe(200);
     expect(await r.json()).toEqual({ as_of: "x" });
+  });
+});
+
+describe("/api/chart hourly aggregation (24h markets)", () => {
+  const req = (q: string) => new Request(`https://x.test/api/chart?${q}`, { headers: { "x-forwarded-for": `9.9.9.${Math.floor(Math.random() * 250)}` } });
+  it("builds daily bars from real hourly bars when Yahoo has no daily series", async () => {
+    const t0 = Date.UTC(2026, 11, 1) / 1000;
+    const hours = Array.from({ length: 48 }, (_, k) => t0 + 3600 * k);
+    vi.stubGlobal("fetch", vi.fn(async (url: string) => {
+      if (String(url).includes("interval=60m")) return new Response(JSON.stringify(yahoo(hours, hours.map((_, k) => 7 + k / 1000))));
+      if (String(url).includes("query1")) return new Response(JSON.stringify(yahoo([t0], [7])));
+      return new Response("no", { status: 404 });
+    }));
+    const r = await chart.fetch(req("id=USDCNH&tf=1d"));
+    const j = await r.json();
+    expect(r.status).toBe(200);
+    expect(j.provider).toMatch(/aggregated from hourly/);
+    expect(j.bars).toHaveLength(2);
+    expect(j.bars[0].close).toBeCloseTo(7.023);
+  });
+  it("never aggregates exchange-traded instruments", async () => {
+    vi.stubGlobal("fetch", vi.fn(async (url: string) => (String(url).includes("query1") ? new Response(JSON.stringify(yahoo([Date.UTC(2026, 11, 1) / 1000], [100]))) : new Response("no", { status: 404 }))));
+    const r = await chart.fetch(req("id=AAPL&tf=1d"));
+    expect(r.status).toBe(502);
   });
 });

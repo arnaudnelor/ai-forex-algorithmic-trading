@@ -1,7 +1,7 @@
 // GET /api/chart?id=EURUSD&tf=1h[&from=unix&to=unix]
 // Primary: Yahoo Finance chart API (unofficial, delayed). Fallback for >= 1d: stored daily bars
 // written by the scheduled scan. Every response states provider, delay status and timestamps.
-import { aggregate, clip, fourHourKey, fromStored, parseYahoo, TIMEFRAMES, yearKey, type Bar } from "./_lib/bars.js";
+import { aggregate, clip, fourHourKey, fromStored, monthKey, parseYahoo, TIMEFRAMES, weekKey, yearKey, type Bar } from "./_lib/bars.js";
 import { BY_ID, DATA_BASE_URL, err, fetchWithTimeout, json, rateLimited } from "./_lib/core.js";
 
 const CACHE: Record<string, number> = { "1m": 30, "5m": 60, "15m": 120, "30m": 120, "1h": 300, "4h": 300, "1d": 900, "1w": 3600, "1mo": 3600, "1y": 3600 };
@@ -28,6 +28,7 @@ async function yahoo(symbol: string, tf: string, from?: number, to?: number) {
   const r = await fetchWithTimeout(url, 8000);
   if (!r.ok) throw new Error(`yahoo HTTP ${r.status}`);
   const { bars, meta } = parseYahoo(await r.json());
+  if (daily && bars.length < 3 && (from == null || (to ?? now) - from > 30 * 86400)) throw new Error(`yahoo returned only ${bars.length} ${spec.interval} bar(s)`);
   // refuse silently-downsampled answers so the stored-bars fallback is used instead
   const expected: Record<string, number> = { "1d": 86400 * 4, "1wk": 86400 * 10 };
   if (expected[spec.interval] && bars.length > 10) {
@@ -41,6 +42,19 @@ async function yahoo(symbol: string, tf: string, from?: number, to?: number) {
   return { bars: out, provider: "yahoo", delay: delay ? `delayed ~${delay} min (unofficial)` : "delayed (unofficial, delay not stated)", meta, note,
            first_available: typeof meta.firstTradeDate === "number" ? new Date((meta.firstTradeDate as number) * 1000).toISOString() : null,
            history_limit_days: spec.maxDays >= 36500 ? null : spec.maxDays };
+}
+
+// 24-hour markets only: daily+ bars BUILT from Yahoo's real hourly bars (UTC days) when Yahoo has
+// no usable daily series for the symbol (e.g. CNH=X). Labelled as aggregated.
+async function yahooFromHourly(symbol: string, tf: string) {
+  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=730d&interval=60m`;
+  const r = await fetchWithTimeout(url, 8000);
+  if (!r.ok) throw new Error(`yahoo hourly HTTP ${r.status}`);
+  const { bars, meta } = parseYahoo(await r.json());
+  const day = aggregate(bars, (t) => Math.floor(t / 86400) * 86400);
+  const out = tf === "1d" ? day : tf === "1w" ? aggregate(day, weekKey) : tf === "1mo" ? aggregate(day, monthKey) : aggregate(day, yearKey);
+  return { bars: out, provider: "yahoo (daily bars aggregated from hourly, UTC days)", delay: "delayed (unofficial, delay not stated)", meta, note: "Yahoo publishes no usable daily series for this symbol: daily bars are aggregated from its hourly bars over the last 730 days",
+           first_available: day.length ? new Date(day[0].time * 1000).toISOString() : null, history_limit_days: 730 };
 }
 
 async function stored(id: string, tf: string) {
@@ -70,7 +84,11 @@ export default {
     const from = num("from"), to = num("to");
     if (Number.isNaN(from) || Number.isNaN(to)) return err(400, "from/to must be unix seconds");
     const errors: string[] = [];
-    for (const src of [() => yahoo(inst.yahoo, tf, from, to), () => (["1d", "1w", "1mo", "1y"].includes(tf) ? stored(inst.id, tf) : Promise.reject(new Error("no intraday fallback")))]) {
+    const daily = ["1d", "1w", "1mo", "1y"].includes(tf);
+    const h24 = inst.asset_class === "forex" || inst.asset_class === "crypto";
+    for (const src of [() => yahoo(inst.yahoo, tf, from, to),
+                       () => (daily && h24 ? yahooFromHourly(inst.yahoo, tf) : Promise.reject(new Error("hourly aggregation only for 24h markets"))),
+                       () => (daily ? stored(inst.id, tf) : Promise.reject(new Error("no intraday fallback")))]) {
       try {
         const res = await src();
         const bars = clip(res.bars, from, to);

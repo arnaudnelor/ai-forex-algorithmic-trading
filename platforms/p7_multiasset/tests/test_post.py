@@ -94,3 +94,25 @@ def test_alert_dedup_and_telegram_gating(tmp_path, monkeypatch):
 
     assert send_telegram(al, "warning", T())["sent"] == 1 and "CPI" in calls[0][1]["text"]
     assert send_telegram([{**al[0], "severity": "info"}], "warning", T())["reason"] == "nothing above threshold"
+
+
+def test_hourly_aggregation_fallback_only_for_24h_markets():
+    from qmulti.providers import YahooHourlyAggProvider
+
+    t0 = int(pd.Timestamp("2026-12-01", tz="UTC").timestamp())
+    ts = [t0 + 3600 * k for k in range(48)]
+    closes = [7.0 + 0.001 * k for k in range(48)]
+    payload = {"chart": {"result": [{"meta": {"currency": "CNH"}, "timestamp": ts,
+                                     "indicators": {"quote": [{"open": closes, "high": [c + 0.002 for c in closes], "low": [c - 0.002 for c in closes], "close": closes, "volume": [0] * 48}]}}]}}
+
+    class C:
+        def get(self, url, params=None):
+            assert params["interval"] == "60m"
+            return SimpleNamespace(status_code=200, json=lambda: payload, raise_for_status=lambda: None)
+
+    p = YahooHourlyAggProvider(client=C())
+    b = p.daily(SimpleNamespace(id="USDCNH", asset_class="forex", yahoo="CNH=X"))
+    assert len(b.df) == 2 and b.df["open"].iloc[0] == 7.0 and b.df["close"].iloc[0] == closes[23]
+    assert b.df["high"].iloc[1] == max(closes[24:]) + 0.002
+    assert "aggregated" in b.delayed
+    assert p.daily(SimpleNamespace(id="AAPL", asset_class="stock", yahoo="AAPL")) is None

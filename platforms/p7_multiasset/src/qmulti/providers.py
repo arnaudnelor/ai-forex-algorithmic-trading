@@ -113,7 +113,7 @@ class YahooProvider:
     def daily(self, a: Asset, years: int = 5) -> Bars | None:
         df, meta = parse_yahoo_chart(self._get(a.yahoo, {"range": f"{years}y", "interval": "1d", "includePrePost": "false"}))
         delay = meta.get("exchangeDataDelayedBy")
-        status = "near_real_time_unofficial" if delay == 0 else f"delayed_{delay}min" if delay else "delayed"
+        status = f"delayed_{delay}min" if delay else "delayed_unofficial"  # never labelled real-time
         return Bars(df, self.name, status, _now(), {k: meta.get(k) for k in ("currency", "exchangeName", "instrumentType", "regularMarketPrice",
                                                                                "regularMarketTime", "exchangeTimezoneName")})
 
@@ -279,10 +279,29 @@ class ProviderChain:
         return None, FetchReport(a.id, None, attempts)
 
 
+class YahooHourlyAggProvider(YahooProvider):
+    """24-hour markets only (FX, crypto): when Yahoo has no usable daily series for a symbol but does
+    publish hourly bars (e.g. CNH=X), daily bars are BUILT from those real hourly bars (UTC days).
+    Labelled as aggregated; never used for exchange-traded assets with sessions."""
+    name = "yahoo_hourly_agg"
+
+    def daily(self, a: Asset, years: int = 5) -> Bars | None:
+        if a.asset_class not in ("forex", "crypto"):
+            return None
+        df, meta = parse_yahoo_chart(self._get(a.yahoo, {"range": "730d", "interval": "60m"}), intraday=True)
+        if df.empty:
+            return None
+        agg = {"open": "first", "high": "max", "low": "min", "close": "last"}
+        if "volume" in df:
+            agg["volume"] = "sum"
+        d = df.resample("1D").agg(agg).dropna(subset=["close"])
+        return Bars(d, self.name, "delayed_unofficial_aggregated_from_hourly_utc_days", _now(), {"note": "daily bars aggregated from Yahoo hourly bars (UTC days)"})
+
+
 def default_chain(cache_dir: str | Path, local_csv: str | Path | None = None, offline: bool = False) -> ProviderChain:
     ps: list = []
     if not offline:
-        ps += [YahooProvider(), StooqProvider(), BinanceProvider(), FrankfurterProvider()]
+        ps += [YahooProvider(), YahooHourlyAggProvider(), StooqProvider(), BinanceProvider(), FrankfurterProvider()]
     if local_csv:
         ps.append(LocalCSVProvider(local_csv))
     ps.append(CacheProvider(cache_dir))
