@@ -1,0 +1,23 @@
+{
+ "date": "2026-11-10",
+ "items": [
+  {
+   "title": "Exchange of letters between the Governor and the Chancellor on the Asset Purchase Facility - November 2026",
+   "link": "https://www.bankofengland.co.uk/letter/2026/asset-purchase-facility-november-2026",
+   "published": "2026-11-10T12:00:00.000Z",
+   "description": "Exchange of letters between the Governor and the Chancellor",
+   "source": "Bank of England (news)",
+   "sourceId": "boe",
+   "tier": "official"
+  },
+  {
+   "title": "SEC Announces Enforcement Annual Results for Fiscal Year 2026",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-113-sec-announces-enforcement-annual-results-fiscal-year-2026",
+   "published": "2026-11-10T16:15:35.000Z",
+   "description": "The Securities and Exchange Commission today provided its enforcement results for the past fiscal year which ended September 30. Throughout the fiscal year, the SEC’s Division of Enforcement remained focused on its fundamental responsibility: protecting…",
+   "source": "US SEC (press releases)",
+   "sourceId": "sec",
+   "tier": "official"
+  }
+ ]
+}

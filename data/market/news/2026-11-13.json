@@ -1,0 +1,41 @@
+{
+ "date": "2026-11-13",
+ "items": [
+  {
+   "title": "The Bank of England, the Monetary Authority of Singapore, and the Bank of Thailand: Project Meridian FX APAC",
+   "link": "https://www.bankofengland.co.uk/news/2026/november/the-boe-monetary-authority-of-singapore-and-bank-of-thailand-media-release",
+   "published": "2026-11-13T09:00:00.000Z",
+   "description": "Joint media release",
+   "source": "Bank of England (news)",
+   "sourceId": "boe",
+   "tier": "official"
+  },
+  {
+   "title": "Hydropower generation in the Southwest fell to record lows this summer",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68445",
+   "published": "2026-11-13T14:00:00.000Z",
+   "description": "Prolonged drought conditions affecting the Colorado River Basin led to record low hydropower generation this summer in the Southwestern electricity supply region, which includes Arizona, New Mexico, and small parts of Nevada and California. Hydropower generation from April through August 2026 was 19% lower than during the same period last year and 28% lower than the 10-year average, according to the latest data from our Form EIA-923 survey",
+   "source": "US EIA (Today in Energy)",
+   "sourceId": "eia",
+   "tier": "official"
+  },
+  {
+   "title": "SEC Proposes Executive and Director Compensation Disclosure Reforms",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-114-sec-proposes-executive-director-compensation-disclosure-reforms",
+   "published": "2026-11-13T16:57:00.000Z",
+   "description": "The Securities and Exchange Commission today proposed rule amendments to make its executive and director compensation disclosure requirements more principles-based and materiality-driven, providing investors with clearer, more concise, and less complex…",
+   "source": "US SEC (press releases)",
+   "sourceId": "sec",
+   "tier": "official"
+  },
+  {
+   "title": "Agencies extend comment period for proposed third-party risk management guidance",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+   "published": "2026-11-13T21:15:00.000Z",
+   "description": "Agencies extend comment period for proposed third-party risk management guidance",
+   "source": "Federal Reserve (press releases)",
+   "sourceId": "fed",
+   "tier": "official"
+  }
+ ]
+}

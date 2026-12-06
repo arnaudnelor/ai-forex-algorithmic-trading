@@ -1,0 +1,50 @@
+{
+ "date": "2026-11-24",
+ "items": [
+  {
+   "title": "Why France is at risk of recession — and what could keep it out of one",
+   "link": "https://www.cnbc.com/2026/11/24/france-recession-risk-pmi.html",
+   "published": "2026-11-24T11:15:30.000Z",
+   "description": "Bank of France Governor Emmanuel Moulin told CNBC he still expects growth, pointing to resilience in sectors including defense, aerospace and electricity.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "How does EIA compare different types of energy?",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
+   "published": "2026-11-24T14:00:00.000Z",
+   "description": "To compare production and consumption across different resources, we convert to a common energy metric, British thermal units (Btu), which typically measures the heat content of the fuels such as petroleum, natural gas, and coal that are burned for energy. For energy sources such as hydropower, wind, solar, and geothermal that aren't combusted to create energy, we apply a constant conversion factor based on the heat content of electricity.",
+   "source": "US EIA (Today in Energy)",
+   "sourceId": "eia",
+   "tier": "official"
+  },
+  {
+   "title": "Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee",
+   "link": "https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc",
+   "published": "2026-11-24T16:00:00.000Z",
+   "description": "Daniel E. Pinto has been appointed as an external member of the Financial Policy Committee.",
+   "source": "Bank of England (news)",
+   "sourceId": "boe",
+   "tier": "official"
+  },
+  {
+   "title": "Consumer confidence shoots up after Democrats' midterm victories — though inflation worries persist",
+   "link": "https://www.cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html",
+   "published": "2026-11-24T18:34:43.000Z",
+   "description": "The Conference Board survey released Tuesday showed improvement across the board, with the headline confidence index jumping to 103.3.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+   "published": "2026-11-24T19:00:00.000Z",
+   "description": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+   "source": "Federal Reserve (press releases)",
+   "sourceId": "fed",
+   "tier": "official"
+  }
+ ]
+}

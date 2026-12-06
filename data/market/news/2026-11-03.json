@@ -1,0 +1,23 @@
+{
+ "date": "2026-11-03",
+ "items": [
+  {
+   "title": "Regulators explore credit union reforms to support growth, innovation and better outcomes for members",
+   "link": "https://www.bankofengland.co.uk/news/2026/november/regulators-explore-credit-union-reforms-to-support-growth-innovation-and-better-outcomes-for-members",
+   "published": "2026-11-03T10:00:00.000Z",
+   "description": "Credit unions could benefit from several ideas put forward today by the Prudential Regulation Authority and Financial Conduct Authority aimed at helping the sector grow, innovate and meet the changing needs of their members.",
+   "source": "Bank of England (news)",
+   "sourceId": "boe",
+   "tier": "official"
+  },
+  {
+   "title": "Global refinery inputs fell sharply in the second quarter of 2026 before modest recovery",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68404",
+   "published": "2026-11-03T14:00:00.000Z",
+   "description": "Global crude oil refinery inputs fell by 4.8 million barrels per day (b/d) in the second quarter of 2026 (2Q26), or 6%, following the start of conflict in late February in the Middle East, according to data from Kpler. Throughput then increased by 1.8 million b/d in the third quarter, primarily as refiners in the region adjusted to new trade flows.",
+   "source": "US EIA (Today in Energy)",
+   "sourceId": "eia",
+   "tier": "official"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "date": "2026-11-25",
+ "items": [
+  {
+   "title": "Regulators implement growth-friendly securitisation reforms",
+   "link": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms",
+   "published": "2026-11-25T10:00:00.000Z",
+   "description": "The Prudential Regulation Authority and Financial Conduct Authority have today published revised rules designed to support securitisation’s contribution to economic growth.",
+   "source": "Bank of England (news)",
+   "sourceId": "boe",
+   "tier": "official"
+  },
+  {
+   "title": "Almost 60% of primary energy used for electricity is lost to conversion and transmission",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
+   "published": "2026-11-25T14:00:00.000Z",
+   "description": "In 2025, the United States consumed 34 quadrillion British thermal units (quads) of primary energy to deliver 14 quads of electricity sales to end users, with nearly 60% lost. About 95% of the losses came from converting primary energy into electricity, mostly due to lost heat from burning coal and natural gas. The remaining 5% was lost in the course of delivering electricity across grid infrastructure to homes and businesses.",
+   "source": "US EIA (Today in Energy)",
+   "sourceId": "eia",
+   "tier": "official"
+  },
+  {
+   "title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
+   "published": "2026-11-25T14:10:24.000Z",
+   "description": "The Securities and Exchange Commission’s Investor Advisory Committee will hold a virtual public meeting on Dec. 3, at 9:30 a.m. ET to discuss the trading of tokenized securities, bankruptcy, and accounting oversight. The meeting will be webcast…",
+   "source": "US SEC (press releases)",
+   "sourceId": "sec",
+   "tier": "official"
+  },
+  {
+   "title": "Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank",
+   "link": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+   "published": "2026-11-25T14:18:45.000Z",
+   "description": "The personal consumption expenditures price index was expected to show an annual inflation rate of 3.8% in October, according to the Dow Jones consensus.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
+   "published": "2026-11-25T17:30:00.000Z",
+   "description": "",
+   "source": "European Central Bank (press)",
+   "sourceId": "ecb",
+   "tier": "official"
+  },
+  {
+   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+   "published": "2026-11-25T20:00:00.000Z",
+   "description": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "source": "Federal Reserve (press releases)",
+   "sourceId": "fed",
+   "tier": "official"
+  },
+  {
+   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+   "published": "2026-11-25T20:00:00.000Z",
+   "description": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "source": "Federal Reserve (press releases)",
+   "sourceId": "fed",
+   "tier": "official"
+  },
+  {
+   "title": "Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike",
+   "link": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
+   "published": "2026-11-25T21:56:43.000Z",
+   "description": "Alan Greenspan famously held the line on interest rates because he believed in the productivity promise of the internet boom. Why can't Kevin Warsh do the same?",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  }
+ ]
+}

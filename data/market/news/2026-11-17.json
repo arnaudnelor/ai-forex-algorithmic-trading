@@ -1,0 +1,14 @@
+{
+ "date": "2026-11-17",
+ "items": [
+  {
+   "title": "How does EIA account for small differences between energy supply and demand data?",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68464",
+   "published": "2026-11-17T14:00:00.000Z",
+   "description": "EIA uses over 60 surveys to collect data on the U.S. energy sector's supply and demand. In theory, supply and demand should balance. In practice, we often have small differences between our total supply and total demand figures.",
+   "source": "US EIA (Today in Energy)",
+   "sourceId": "eia",
+   "tier": "official"
+  }
+ ]
+}

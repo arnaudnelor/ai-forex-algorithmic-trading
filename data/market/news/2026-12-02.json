@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-02",
+ "items": [
+  {
+   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+   "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+   "published": "2026-12-02T08:28:24.000Z",
+   "description": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+   "published": "2026-12-02T08:40:00.000Z",
+   "description": "",
+   "source": "European Central Bank (press)",
+   "sourceId": "ecb",
+   "tier": "official"
+  },
+  {
+   "title": "ECB publishes new digital euro progress report",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+   "published": "2026-12-02T09:00:00.000Z",
+   "description": "",
+   "source": "European Central Bank (press)",
+   "sourceId": "ecb",
+   "tier": "official"
+  },
+  {
+   "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
+   "link": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
+   "published": "2026-12-02T09:18:21.000Z",
+   "description": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "Nevada relies on neighboring states for its transport fuels",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
+   "published": "2026-12-02T14:00:00.000Z",
+   "description": "Nevada relies on neighboring states to supply its markets with transportation fuels such as gasoline and distillate fuel oil, which is primarily diesel. With only one relatively small refinery, the state's major metropolitan areas are primarily supplied with pipeline fuel shipments from California and Utah.",
+   "source": "US EIA (Today in Energy)",
+   "sourceId": "eia",
+   "tier": "official"
+  },
+  {
+   "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+   "published": "2026-12-02T15:00:00.000Z",
+   "description": "",
+   "source": "European Central Bank (press)",
+   "sourceId": "ecb",
+   "tier": "official"
+  },
+  {
+   "title": "Private companies added 76,000 jobs in November, close to expectations",
+   "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+   "published": "2026-12-02T15:25:52.000Z",
+   "description": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "Philip R. Lane: Interview with Die Zeit",
+   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+   "published": "2026-12-02T16:00:00.000Z",
+   "description": "",
+   "source": "European Central Bank (press)",
+   "sourceId": "ecb",
+   "tier": "official"
+  },
+  {
+   "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+   "published": "2026-12-02T17:30:00.000Z",
+   "description": "",
+   "source": "European Central Bank (press)",
+   "sourceId": "ecb",
+   "tier": "official"
+  },
+  {
+   "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+   "published": "2026-12-02T18:15:00.000Z",
+   "description": "The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940. The Commission’s guidance reminds investment advisers that they…",
+   "source": "US SEC (press releases)",
+   "sourceId": "sec",
+   "tier": "official"
+  }
+ ]
+}

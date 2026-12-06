@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-01",
+ "items": [
+  {
+   "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+   "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+   "published": "2026-12-01T05:07:54.000Z",
+   "description": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "Piero Cipollone: Interview with The Banker",
+   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+   "published": "2026-12-01T08:00:00.000Z",
+   "description": "",
+   "source": "European Central Bank (press)",
+   "sourceId": "ecb",
+   "tier": "official"
+  },
+  {
+   "title": "South Korea exports more than double in November as chip shipments surge 265%",
+   "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+   "published": "2026-12-01T08:27:32.000Z",
+   "description": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
+   "link": "https://www.bankofcanada.ca/2026/12/bank-canada-announces-finalists-twelfth-annual-governors-challenge/",
+   "published": "2026-12-01T10:00:54.000Z",
+   "description": "The Bank of Canada has announced the five finalist teams in the 2026-27 edition of The Governor’s Challenge, a competition where university students simulate the role of advisor to the Bank’s Governing Council.",
+   "source": "Bank of Canada (press releases)",
+   "sourceId": "boc",
+   "tier": "official"
+  },
+  {
+   "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+   "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+   "published": "2026-12-01T11:23:18.000Z",
+   "description": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
+   "link": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
+   "published": "2026-12-01T13:17:16.000Z",
+   "description": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
+   "source": "Bank of England (news)",
+   "sourceId": "boe",
+   "tier": "official"
+  },
+  {
+   "title": "Hawaii imports fuel to supplement its lone oil refinery",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+   "published": "2026-12-01T14:00:00.000Z",
+   "description": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation fuels, particularly jet fuel. Marine movements aren't just critical for supplying the state—they also move transportation fuels between islands.",
+   "source": "US EIA (Today in Energy)",
+   "sourceId": "eia",
+   "tier": "official"
+  },
+  {
+   "title": "Job openings rose in October to highest level in more than two years",
+   "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+   "published": "2026-12-01T17:01:17.000Z",
+   "description": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+   "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+   "published": "2026-12-01T19:57:38.000Z",
+   "description": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "published": "2026-12-01T21:00:00.000Z",
+   "description": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure",
+   "source": "Federal Reserve (press releases)",
+   "sourceId": "fed",
+   "tier": "official"
+  },
+  {
+   "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+   "published": "2026-12-01T21:00:52.000Z",
+   "description": "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley &amp; Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
+   "source": "US SEC (press releases)",
+   "sourceId": "sec",
+   "tier": "official"
+  }
+ ]
+}

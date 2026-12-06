@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-03",
+ "items": [
+  {
+   "title": "Can AI crack encryption?",
+   "link": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
+   "published": "2026-12-03T11:55:16.000Z",
+   "description": "New models’ advancing capabilities raise concerns over the risks of data leaks in banking and commerce",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "How much of US power demand is actually real?",
+   "link": "https://www.ft.com/content/e55cc1ae-d19f-46f2-b7e4-9ff00f3a98d2?syn-25a6b1a6=1",
+   "published": "2026-12-03T12:00:07.000Z",
+   "description": "The dilemma is relevant after Congress passed a long-sought permitting reform bill to speed up infrastructure construction",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Natural gas generation set summer record as renewables gained market share",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+   "published": "2026-12-03T14:00:00.000Z",
+   "description": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space cooling demand. Increases in generation from natural gas and renewables met the elevated demand.",
+   "source": "US EIA (Today in Energy)",
+   "sourceId": "eia",
+   "tier": "official"
+  },
+  {
+   "title": "Nick Train’s trust delivers worst performance in 26 years",
+   "link": "https://www.ft.com/content/5c37da83-4d89-42eb-a434-1697a71f0a17?syn-25a6b1a6=1",
+   "published": "2026-12-03T15:42:45.000Z",
+   "description": "UK fund manager admits his ‘patience has been tested’",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
+   "link": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
+   "published": "2026-12-03T17:08:20.000Z",
+   "description": "Circle, Coinbase and Strategy slump on threat to digital asset infrastructure",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "French government bonds rally on Lisnard polling surge",
+   "link": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
+   "published": "2026-12-03T17:48:27.000Z",
+   "description": "Emergence of rightwing presidential hopeful sparks investor hopes of avoiding Le Pen-Mélenchon run-off",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "BP earmarks $6bn for outstanding Deepwater Horizon claims",
+   "link": "https://www.ft.com/content/6d63978d-d57e-4a5b-b154-3ffd97f4dc40?syn-25a6b1a6=1",
+   "published": "2026-12-03T19:01:11.000Z",
+   "description": "UK oil major seeks to draw line under deadly accident that was one of industry’s worst ever environmental disasters",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Warren Buffett: Great guy or PR genius?",
+   "link": "https://www.ft.com/content/0d49efac-756e-455a-a6cc-fa7eaa71932f?syn-25a6b1a6=1",
+   "published": "2026-12-03T21:00:00.000Z",
+   "description": "How important was integrity, or the appearance of it, to Berkshire Hathaway’s success?",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "The big November jobs report will be released Friday. Here's what to expect",
+   "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+   "published": "2026-12-03T21:28:10.000Z",
+   "description": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "Best 1-Year CD rates of December 2026: Up to 4.85% APY",
+   "link": "https://www.cnbc.com/select/best-1-year-cds/",
+   "published": "2026-12-03T21:33:21.000Z",
+   "description": "Grow your savings in just 12 months with these top CDs.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  }
+ ]
+}

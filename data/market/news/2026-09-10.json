@@ -1,0 +1,23 @@
+{
+ "date": "2026-09-10",
+ "items": [
+  {
+   "title": "Announcement of the publication of the Governor's interview transcript",
+   "link": "https://www.bankofengland.co.uk/news/2026/september/statement-announcing-governors-interview",
+   "published": "2026-09-10T09:00:00.000Z",
+   "description": "Statement from the Bank of England",
+   "source": "Bank of England (news)",
+   "sourceId": "boe",
+   "tier": "official"
+  },
+  {
+   "title": "Bank of Canada Board launches process to fill external Deputy Governor position",
+   "link": "https://www.bankofcanada.ca/2026/09/bank-canada-board-launches-process-fill-external-deputy-governor-position/",
+   "published": "2026-09-10T11:00:09.000Z",
+   "description": "The Board of Directors of the Bank of Canada has initiated a recruitment process to fill the external Deputy Governor position left vacant by the appointment of Nicolas Vincent as a full-time Deputy Governor.",
+   "source": "Bank of Canada (press releases)",
+   "sourceId": "boc",
+   "tier": "official"
+  }
+ ]
+}

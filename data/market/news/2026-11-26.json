@@ -1,0 +1,50 @@
+{
+ "date": "2026-11-26",
+ "items": [
+  {
+   "title": "Financial Policy Committee Record – November 2026",
+   "link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
+   "published": "2026-11-26T10:30:00.000Z",
+   "description": "Our Financial Policy Committee (FPC) meets to identify risks to financial stability and agree policy actions aimed at safeguarding the resilience of the UK financial system.",
+   "source": "Bank of England (news)",
+   "sourceId": "boe",
+   "tier": "official"
+  },
+  {
+   "title": "Meeting of 28-29 October 2026",
+   "link": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
+   "published": "2026-11-26T12:30:00.000Z",
+   "description": "",
+   "source": "European Central Bank (press)",
+   "sourceId": "ecb",
+   "tier": "official"
+  },
+  {
+   "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
+   "link": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
+   "published": "2026-11-26T12:46:55.000Z",
+   "description": "The U.S. planned a fresh tariff salvo on 14 trading partners, while offering some countries lower rates if they secure trade deals with Washington.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "Statistical Notice 2026/09 - Update to the classification of accounts guide",
+   "link": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
+   "published": "2026-11-26T12:49:47.000Z",
+   "description": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
+   "source": "Bank of England (news)",
+   "sourceId": "boe",
+   "tier": "official"
+  },
+  {
+   "title": "Payments systems Memorandum of Understanding",
+   "link": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding",
+   "published": "2026-11-26T15:00:00.000Z",
+   "description": "Bank of England, PRA, FCA and PSR review Memorandum of Understanding in relation to payment systems in the UK",
+   "source": "Bank of England (news)",
+   "sourceId": "boe",
+   "tier": "official"
+  }
+ ]
+}

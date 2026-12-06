@@ -1,0 +1,23 @@
+{
+ "date": "2026-11-18",
+ "items": [
+  {
+   "title": "U.S. natural gas inventories end injection season above normal levels",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68484",
+   "published": "2026-11-18T14:00:00.000Z",
+   "description": "Working natural gas in storage in the Lower 48 states ended the natural gas injection season at 3,810 billion cubic feet (Bcf), exceeding the five-year average by almost 2%, according to estimates based on data from our Weekly Natural Gas Storage Report released on November 12. Injection season runs April 1–October 31, the months of typically lower natural gas demand.",
+   "source": "US EIA (Today in Energy)",
+   "sourceId": "eia",
+   "tier": "official"
+  },
+  {
+   "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+   "published": "2026-11-18T19:00:00.000Z",
+   "description": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+   "source": "Federal Reserve (press releases)",
+   "sourceId": "fed",
+   "tier": "official"
+  }
+ ]
+}
