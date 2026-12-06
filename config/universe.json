@@ -176,7 +176,7 @@
    "name": "USD/CNH",
    "asset_class": "forex",
    "subclass": "cross",
-   "yahoo": "USDCNH=X",
+   "yahoo": "CNH=X",
    "stooq": "usdcnh",
    "cost_bps": 3.0,
    "trading_hours": "Sun 17:00 - Fri 17:00 New York (24h)",
