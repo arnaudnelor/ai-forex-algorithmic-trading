@@ -22,17 +22,17 @@ export const FEEDS: Feed[] = [
   { id: "mw_top", name: "MarketWatch (top stories)", url: "https://feeds.content.dowjones.io/public/rss/mw_topstories", tier: "major" },
   { id: "mw_pulse", name: "MarketWatch (market pulse)", url: "https://feeds.content.dowjones.io/public/rss/mw_marketpulse", tier: "major" },
   { id: "ft", name: "Financial Times (markets headlines)", url: "https://www.ft.com/markets?format=rss", tier: "major" },
-  { id: "yahoo", name: "Yahoo Finance (news index)", url: "https://finance.yahoo.com/news/rssindex", tier: "aggregator" },
+  { id: "yahoo", name: "Yahoo Finance (headlines)", url: "https://feeds.finance.yahoo.com/rss/2.0/headline?s=%5EGSPC,EURUSD%3DX,GC%3DF,CL%3DF,BTC-USD&region=US&lang=en-US", tier: "aggregator" },
   { id: "investing", name: "Investing.com (news)", url: "https://www.investing.com/rss/news.rss", tier: "aggregator" },
   { id: "coindesk", name: "CoinDesk", url: "https://www.coindesk.com/arc/outboundfeeds/rss/", tier: "specialist" },
 ];
 
 // Sources requested but not connected, with the reason (shown in the UI, never faked).
 export const UNAVAILABLE_SOURCES = [
-  { name: "Reuters", reason: "no public RSS since 2020; Reuters/LSEG news API is a paid licence" },
-  { name: "Bloomberg", reason: "news only via Bloomberg Terminal / paid data licence" },
-  { name: "Trading Economics", reason: "API requires a paid key (free guest access is too limited)" },
-  { name: "Company investor-relations sites", reason: "no common feed; earnings dates appear via headlines and the calendar" },
+  { name: "Reuters", reason: "plus de flux RSS public depuis 2020 ; l'API d'actualités Reuters/LSEG est une licence payante" },
+  { name: "Bloomberg", reason: "actualités uniquement via le Bloomberg Terminal / licence de données payante" },
+  { name: "Trading Economics", reason: "l'API exige une clé payante (l'accès invité gratuit est trop limité)" },
+  { name: "Company investor-relations sites", reason: "pas de flux commun ; les dates de résultats apparaissent via les titres et le calendrier" },
 ];
 
 export interface RawItem { title: string; link: string; published: string | null; description: string; source: string; sourceId: string; tier: Tier }
@@ -94,35 +94,36 @@ const RULES: [typeof CATEGORIES[number], RegExp][] = [
 
 // relation map: what an event usually transmits to, with the reason (explains WHY an item is linked)
 const LINKS: { re: RegExp; ids: string[]; why: string }[] = [
-  { re: /\b(fed|fomc|federal reserve|powell)\b/i, ids: ["EURUSD", "USDJPY", "GBPUSD", "USDCAD", "GC", "IDX_GSPC", "IDX_NDX", "ZN", "ES"], why: "Fed policy moves US rates: USD pairs, gold (real yields & dollar), US equity indices and Treasury futures react" },
-  { re: /\b(ecb|lagarde|euro ?zone|eurozone)\b/i, ids: ["EURUSD", "EURGBP", "EURJPY", "EURCHF", "IDX_GDAXI", "IDX_STOXX50E", "IDX_FCHI", "6E"], why: "ECB decisions change euro rates: EUR crosses and euro-area indices" },
-  { re: /\b(bank of england|boe|bailey|\buk inflation|britain|british)\b/i, ids: ["GBPUSD", "EURGBP", "GBPJPY", "IDX_FTSE"], why: "Bank of England / UK data drive sterling and UK equities" },
-  { re: /\b(bank of canada|boc|macklem|canada|canadian)\b/i, ids: ["USDCAD", "IDX_GSPTSE", "6C"], why: "Canadian rates and data drive the loonie and the TSX" },
-  { re: /\b(bank of japan|boj|ueda|japan|japanese|yen)\b/i, ids: ["USDJPY", "EURJPY", "GBPJPY", "AUDJPY", "IDX_N225", "6J"], why: "BoJ policy and yen moves drive JPY pairs and the Nikkei" },
-  { re: /\b(china|chinese|yuan|pboc)\b/i, ids: ["USDCNH", "AUDUSD", "HG", "IDX_HSI"], why: "China news moves the yuan, Australian dollar (exports), copper demand and Hong Kong equities" },
-  { re: /\b(opec|crude|oil|brent|wti)\b/i, ids: ["CL", "BZ", "RB", "USDCAD", "XOM", "CVX", "COP"], why: "Oil supply/demand news moves crude futures, energy stocks and the oil-linked Canadian dollar" },
-  { re: /\bnatural gas|lng\b/i, ids: ["NG"], why: "Gas supply, weather and storage drive natural-gas futures" },
-  { re: /\bgold\b/i, ids: ["GC"], why: "direct gold news" },
-  { re: /\bsilver\b/i, ids: ["SI"], why: "direct silver news" },
-  { re: /\bcopper\b/i, ids: ["HG"], why: "direct copper news" },
-  { re: /\b(wheat|corn|soy(bean)?s?|grain|usda)\b/i, ids: ["ZW", "ZC", "ZS"], why: "crop and USDA news move grain futures" },
-  { re: /\b(coffee|cocoa|sugar|cotton)\b/i, ids: ["KC", "CC", "SB", "CT"], why: "soft-commodity supply news" },
-  { re: /\b(cpi|inflation|pce|payrolls|nonfarm|jobs report|unemployment rate|gdp)\b/i, ids: ["EURUSD", "USDJPY", "GC", "IDX_GSPC", "ZN"], why: "US macro releases reprice Fed expectations: dollar, gold, equities, Treasuries" },
-  { re: /\b(tariff|trade war|sanction)\b/i, ids: ["USDCNH", "USDCAD", "USDMXN", "IDX_GSPC", "HG", "ZS"], why: "trade measures hit exposed currencies, equities and traded commodities" },
-  { re: /\b(war|missile|invasion|conflict|middle east|ukraine|russia|iran|israel)\b/i, ids: ["CL", "BZ", "GC", "USDCHF", "USDJPY"], why: "geopolitical risk: oil supply premium and safe havens (gold, CHF, JPY)" },
-  { re: /\b(bitcoin|btc)\b/i, ids: ["BTC"], why: "direct Bitcoin news" },
-  { re: /\b(ethereum|ether\b|eth\b)/i, ids: ["ETH"], why: "direct Ethereum news" },
-  { re: /\b(crypto|stablecoin|digital asset)/i, ids: ["BTC", "ETH", "SOL"], why: "crypto-wide news" },
-  { re: /\b(s&p 500|wall street|stocks|equities|dow|nasdaq)\b/i, ids: ["IDX_GSPC", "IDX_NDX", "IDX_DJI", "ES", "NQ"], why: "broad US equity market news" },
-  { re: /\b(semiconductor|chipmaker|chips?\b|ai chips?)/i, ids: ["NVDA", "AMD", "AVGO", "TSM", "ASML", "QCOM", "MU", "INTC"], why: "semiconductor sector news" },
+  { re: /\b(fed|fomc|federal reserve|powell)\b/i, ids: ["EURUSD", "USDJPY", "GBPUSD", "USDCAD", "GC", "IDX_GSPC", "IDX_NDX", "ZN", "ES"], why: "la Fed fixe les taux américains : paires USD, or (taux réels et dollar), indices actions US et futures sur Treasuries réagissent" },
+  { re: /\b(ecb|lagarde|euro ?zone|eurozone)\b/i, ids: ["EURUSD", "EURGBP", "EURJPY", "EURCHF", "IDX_GDAXI", "IDX_STOXX50E", "IDX_FCHI", "6E"], why: "les décisions de la BCE modifient les taux en euro : croisements EUR et indices de la zone euro" },
+  { re: /\b(bank of england|boe|bailey|\buk inflation|britain|british)\b/i, ids: ["GBPUSD", "EURGBP", "GBPJPY", "IDX_FTSE"], why: "Banque d'Angleterre / données britanniques : livre sterling et actions britanniques" },
+  { re: /\b(bank of canada|boc|macklem|canada|canadian)\b/i, ids: ["USDCAD", "IDX_GSPTSE", "6C"], why: "taux et données canadiens : dollar canadien et TSX" },
+  { re: /\b(bank of japan|boj|ueda|japan|japanese|yen)\b/i, ids: ["USDJPY", "EURJPY", "GBPJPY", "AUDJPY", "IDX_N225", "6J"], why: "politique de la BoJ et yen : paires JPY et Nikkei" },
+  { re: /\b(china|chinese|yuan|pboc)\b/i, ids: ["USDCNH", "AUDUSD", "HG", "IDX_HSI"], why: "actualité chinoise : yuan, dollar australien (exportations), demande de cuivre et actions de Hong Kong" },
+  { re: /\b(opec|crude|oil|brent|wti)\b/i, ids: ["CL", "BZ", "RB", "USDCAD", "XOM", "CVX", "COP"], why: "offre/demande de pétrole : futures sur brut, valeurs énergétiques et dollar canadien (lié au pétrole)" },
+  { re: /\bnatural gas|lng\b/i, ids: ["NG"], why: "offre, météo et stocks de gaz : futures sur gaz naturel" },
+  { re: /\bgold\b/i, ids: ["GC"], why: "actualité directe sur l'or" },
+  { re: /\bsilver\b/i, ids: ["SI"], why: "actualité directe sur l'argent" },
+  { re: /\bcopper\b/i, ids: ["HG"], why: "actualité directe sur le cuivre" },
+  { re: /\b(wheat|corn|soy(bean)?s?|grain|usda)\b/i, ids: ["ZW", "ZC", "ZS"], why: "récoltes et rapports USDA : futures sur céréales" },
+  { re: /\b(coffee|cocoa|sugar|cotton)\b/i, ids: ["KC", "CC", "SB", "CT"], why: "offre de matières premières agricoles (softs)" },
+  { re: /\b(cpi|inflation|pce|payrolls|nonfarm|jobs report|unemployment rate|gdp)\b/i, ids: ["EURUSD", "USDJPY", "GC", "IDX_GSPC", "ZN"], why: "les statistiques macro US modifient les anticipations sur la Fed : dollar, or, actions, Treasuries" },
+  { re: /\b(tariff|trade war|sanction)\b/i, ids: ["USDCNH", "USDCAD", "USDMXN", "IDX_GSPC", "HG", "ZS"], why: "mesures commerciales : devises, actions et matières premières exposées" },
+  { re: /\b(war|missile|invasion|conflict|middle east|ukraine|russia|iran|israel)\b/i, ids: ["CL", "BZ", "GC", "USDCHF", "USDJPY"], why: "risque géopolitique : prime sur l'offre de pétrole et valeurs refuges (or, CHF, JPY)" },
+  { re: /\b(bitcoin|btc)\b/i, ids: ["BTC"], why: "actualité directe sur le Bitcoin" },
+  { re: /\b(ethereum|ether\b|eth\b)/i, ids: ["ETH"], why: "actualité directe sur Ethereum" },
+  { re: /\b(crypto|stablecoin|digital asset)/i, ids: ["BTC", "ETH", "SOL"], why: "actualité de l'ensemble des cryptos" },
+  { re: /\b(s&p 500|wall street|stocks|equities|dow|nasdaq)\b/i, ids: ["IDX_GSPC", "IDX_NDX", "IDX_DJI", "ES", "NQ"], why: "actualité du marché actions américain" },
+  { re: /\b(semiconductor|chipmaker|chips?\b|ai chips?)/i, ids: ["NVDA", "AMD", "AVGO", "TSM", "ASML", "QCOM", "MU", "INTC"], why: "actualité du secteur des semi-conducteurs" },
 ];
 
 // company names from the universe (e.g. "Nvidia" -> NVDA), word-boundary matched
 const NAME_STOP = new Set(["visa", "target", "meta", "general"]);
-const COMPANY: { re: RegExp; id: string }[] = UNIVERSE.filter((u) => u.asset_class === "stock").map((u) => {
+const COMPANY: { re: RegExp; id: string }[] = UNIVERSE.filter((u) => u.asset_class === "stock").flatMap((u) => {
   const base = u.name.replace(/\b(inc|corp|corporation|co|ltd|plc|group|holdings|the|& co)\b\.?/gi, "").replace(/[^\w &.-]/g, "").trim();
   const words = [base, u.id.replace(/_TO$/, "")].filter((w) => w.length >= 3 && !NAME_STOP.has(w.toLowerCase()));
-  return { re: new RegExp(`\\b(${words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})\\b`, u.id.length <= 3 ? "" : "i"), id: u.id };
+  if (!words.length) return []; // e.g. Visa ("visa" is a common word, "V" too short): never match everything
+  return [{ re: new RegExp(`\\b(${words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})\\b`, u.id.length <= 3 ? "" : "i"), id: u.id }];
 });
 
 const POS = /\b(beat|beats|surge[sd]?|soar(s|ed)?|jump(s|ed)?|rall(y|ies|ied)|gain(s|ed)?|record high|upgrade[sd]?|strong(er)?|rebound(s|ed)?|boost(s|ed)?|cool(s|ed|ing) inflation|eases?|optimis)/gi;
@@ -145,7 +146,7 @@ export function analyse(it: RawItem, now = Date.now()): Analysed {
   if (it.sourceId === "coindesk") cats.includes("Crypto") || cats.push("Crypto");
   const inst = new Map<string, string>();
   for (const l of LINKS) if (l.re.test(text)) for (const id of l.ids) inst.has(id) || inst.set(id, l.why);
-  for (const c of COMPANY) if (c.re.test(it.title)) inst.set(c.id, "company named in the headline");
+  for (const c of COMPANY) if (c.re.test(it.title)) inst.set(c.id, "entreprise citée dans le titre");
   const p = (it.title.match(POS) ?? []).length, n = (it.title.match(NEG) ?? []).length;
   const tone_score = p + n ? (p - n) / (p + n) : 0;
   const tone = tone_score > 0.2 ? "positive" : tone_score < -0.2 ? "negative" : "neutral";
@@ -153,17 +154,17 @@ export function analyse(it: RawItem, now = Date.now()): Analysed {
   if (cats.length || inst.size) importance = "medium";
   if (HIGH.test(text) || (it.tier === "official" && cats.includes("Central Banks"))) importance = "high";
   if (CRITICAL.test(it.title) || cats.includes("Breaking News")) importance = "critical";
-  const horizon = cats.includes("Central Banks") || cats.includes("Interest Rates") ? "days to weeks (rate expectations)"
-    : cats.includes("Inflation") || cats.includes("Employment") ? "minutes to days (release repricing)"
-    : cats.includes("Corporate Earnings") ? "1-3 sessions (earnings drift)"
-    : cats.includes("Geopolitics") ? "hours to weeks (event-dependent)"
-    : cats.includes("Mergers & Acquisitions") ? "immediate re-pricing of the target, then days"
-    : "hours to days";
+  const horizon = cats.includes("Central Banks") || cats.includes("Interest Rates") ? "jours à semaines (anticipations de taux)"
+    : cats.includes("Inflation") || cats.includes("Employment") ? "minutes à jours (réévaluation après publication)"
+    : cats.includes("Corporate Earnings") ? "1 à 3 séances (dérive post-résultats)"
+    : cats.includes("Geopolitics") ? "heures à semaines (selon l'événement)"
+    : cats.includes("Mergers & Acquisitions") ? "réévaluation immédiate de la cible, puis plusieurs jours"
+    : "heures à jours";
   const age = it.published ? (now - Date.parse(it.published)) / 3_600_000 : null;
   const ids = [...inst.keys()];
   const impact = ids.length
-    ? `Potentially relevant to ${ids.slice(0, 6).join(", ")}${ids.length > 6 ? "…" : ""}: ${[...new Set(inst.values())].slice(0, 2).join("; ")}. Wording tone is ${tone}; tone is not a forecast of price direction.`
-    : "No direct link to the tracked instruments found by the rules.";
+    ? `Impact potentiel sur ${ids.slice(0, 6).join(", ")}${ids.length > 6 ? "…" : ""} : ${[...new Set(inst.values())].slice(0, 2).join(" ; ")}. Ton du titre : ${({ positive: "positif", negative: "négatif", neutral: "neutre" })[tone]} — le ton n'est pas une prévision de direction des prix.`
+    : "Aucun lien direct avec les instruments suivis trouvé par les règles.";
   return { ...it, categories: cats.length ? cats : ["General"], instruments: ids.map((id) => ({ id, why: inst.get(id)! })), tone, tone_score: Math.round(tone_score * 100) / 100,
            importance, horizon, reliability: TIER_REL[it.tier], age_hours: age == null ? null : Math.round(age * 10) / 10, impact };
 }
@@ -264,7 +265,7 @@ export function volatilityWatch(events: CalEvent[], clusters: Cluster[], now = D
   for (const c of clusters) {
     if (c.importance !== "critical" && !(c.importance === "high" && c.confirmations >= 2)) continue;
     if ((Date.parse(c.last_seen ?? "") || 0) < now - 24 * 3600_000) continue;
-    for (const i of c.instruments.slice(0, 8)) add(i.id, `news: ${c.lead.title.slice(0, 90)}`, ["trend change risk", "gap risk at the next open", "execution risk"]);
+    for (const i of c.instruments.slice(0, 8)) add(i.id, `actualité : ${c.lead.title.slice(0, 90)}`, ["trend change risk", "gap risk at the next open", "execution risk"]);
   }
   return [...out.values()].map((x) => ({ id: x.id, reasons: x.reasons, risks: [...x.risks] })).sort((a, b) => b.reasons.length - a.reasons.length);
 }

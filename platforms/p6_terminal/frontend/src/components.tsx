@@ -30,7 +30,7 @@ export const fmt = {
   ts: (v: unknown) => (v ? String(v).replace("T", " ").slice(0, 19) : "—"),
 };
 
-export function Card({ title, children, right, wide }: { title: string; children: ReactNode; right?: ReactNode; wide?: boolean }) {
+export function Card({ title, children, right, wide }: { title: ReactNode; children: ReactNode; right?: ReactNode; wide?: boolean }) {
   return (
     <section className={`card${wide ? " wide" : ""}`}>
       <header>
@@ -63,7 +63,7 @@ export function toneFor(v: string | undefined | null): string {
   return "muted";
 }
 
-export function Table({ rows, cols, empty = "No data", max = 200 }: { rows: Json[]; cols: { key: string; label: string; render?: (r: Json) => ReactNode }[]; empty?: string; max?: number }) {
+export function Table({ rows, cols, empty = "Aucune donnée", max = 200 }: { rows: Json[]; cols: { key: string; label: string; render?: (r: Json) => ReactNode }[]; empty?: string; max?: number }) {
   if (!rows || rows.length === 0) return <p className="empty">{empty}</p>;
   return (
     <div className="table-wrap">
@@ -117,7 +117,7 @@ export function LineChart({ points, height = 260, color = "#4c8dff" }: { points:
 
 export function Bars({ data, unit = "" }: { data: Record<string, number>; unit?: string }) {
   const entries = Object.entries(data ?? {});
-  if (!entries.length) return <p className="empty">No data</p>;
+  if (!entries.length) return <p className="empty">Aucune donnée</p>;
   const max = Math.max(...entries.map(([, v]) => Math.abs(v))) || 1;
   return (
     <div className="hbars">
@@ -138,7 +138,7 @@ export function Bars({ data, unit = "" }: { data: Record<string, number>; unit?:
 }
 
 export function Heatmap({ labels, matrix }: { labels: string[]; matrix: number[][] }) {
-  if (!labels?.length) return <p className="empty">No data</p>;
+  if (!labels?.length) return <p className="empty">Aucune donnée</p>;
   const color = (v: number) => {
     const a = Math.min(1, Math.abs(v));
     return v >= 0 ? `rgba(76,141,255,${a * 0.85})` : `rgba(229,72,77,${a * 0.85})`;
@@ -171,4 +171,24 @@ export function Heatmap({ labels, matrix }: { labels: string[]; matrix: number[]
 
 export function ErrorNote({ error }: { error: string | null }) {
   return error ? <div className="error">API error: {error}</div> : null;
+}
+
+/** Download rows as CSV (UTF-8 with BOM so Excel opens accents correctly). */
+export function downloadCsv(name: string, rows: Json[], cols?: string[]) {
+  if (!rows.length) return;
+  const keys = cols ?? Object.keys(rows[0]);
+  const esc = (v: unknown) => {
+    const x = v == null ? "" : typeof v === "object" ? JSON.stringify(v) : String(v);
+    return /[",;\n]/.test(x) ? `"${x.replace(/"/g, '""')}"` : x;
+  };
+  const body = [keys.join(";"), ...rows.map((r) => keys.map((k) => esc(r[k])).join(";"))].join("\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob(["\ufeff" + body], { type: "text/csv;charset=utf-8" }));
+  a.download = name;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+
+export function Tabs({ value, onChange, items }: { value: string; onChange: (v: string) => void; items: [string, string][] }) {
+  return <div className="tabs" role="tablist">{items.map(([k, l]) => <button key={k} role="tab" aria-selected={value === k} className={value === k ? "on" : ""} onClick={() => onChange(k)}>{l}</button>)}</div>;
 }

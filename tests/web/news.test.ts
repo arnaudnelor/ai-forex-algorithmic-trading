@@ -32,11 +32,16 @@ describe("analysis", () => {
     const a = analyse(parseFeed(rss([["Fed cuts rates by 25 basis points, Powell signals pause", "https://x/1", "Wed, 10 Dec 2025 19:00:00 GMT"]]), fed)[0], now);
     expect(a.categories).toEqual(expect.arrayContaining(["Central Banks", "Interest Rates"]));
     expect(a.instruments.map((i) => i.id)).toEqual(expect.arrayContaining(["EURUSD", "GC", "IDX_GSPC"]));
-    expect(a.instruments.find((i) => i.id === "GC")!.why).toMatch(/gold/);
+    expect(a.instruments.find((i) => i.id === "GC")!.why).toMatch(/or \(taux réels/);
     expect(["high", "critical"]).toContain(a.importance);
     expect(a.reliability).toBe("very high");
     expect(a.age_hours).toBe(1);
-    expect(a.impact).toMatch(/not a forecast/);
+    expect(a.impact).toMatch(/pas une prévision/);
+  });
+  it("never links an instrument without a matching keyword", () => {
+    const a = analyse(parseFeed(rss([["Standard Chartered hit by digital banking outages", "https://x/3", "Wed, 10 Dec 2025 21:00:00 GMT"]]), cnbc)[0], now);
+    expect(a.instruments.map((i) => i.id)).not.toContain("V");
+    expect(a.instruments).toHaveLength(0);
   });
   it("links companies named in the headline and scores headline tone only", () => {
     const a = analyse(parseFeed(rss([["Nvidia shares plunge after earnings miss", "https://x/2", "Wed, 10 Dec 2025 21:00:00 GMT"]]), cnbc)[0], now);

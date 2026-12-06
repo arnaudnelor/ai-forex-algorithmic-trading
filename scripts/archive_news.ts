@@ -5,6 +5,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { fetchCalendar } from "../api/calendar.js";
 import { fetchLive } from "../api/news.js";
+import { cluster } from "../api/_lib/news.js";
 
 const out = process.argv[2] ?? "data/market";
 const read = (p: string, d: any) => (existsSync(p) ? JSON.parse(readFileSync(p, "utf8")) : d);
@@ -44,4 +45,12 @@ const m = new Map<string, any>(cal.events.map((e: any) => [`${e.date}|${e.curren
 for (const e of cv.events) m.set(`${e.date}|${e.currency}|${e.title}`, { ...m.get(`${e.date}|${e.currency}|${e.title}`), ...e });
 const events = [...m.values()].sort((a, b) => a.date.localeCompare(b.date));
 write(calP, { updated: new Date(now).toISOString(), first_date: events[0]?.date ?? null, sources: cv.status, events });
+// candidates for the alert log (merged by `qmulti post`): central-bank publications and major news of the last 24 h
+const recent = items.filter((x) => x.published && now - Date.parse(x.published) < 24 * 3600_000);
+const cands = cluster(recent)
+  .filter((c) => c.importance === "critical" || (c.importance === "high" && c.confirmations >= 2) || (c.lead.tier === "official" && c.categories.includes("Central Banks")))
+  .slice(0, 20)
+  .map((c) => ({ kind: c.lead.tier === "official" && c.categories.includes("Central Banks") ? "central_bank" : "news", severity: c.importance === "critical" ? "critical" : "warning",
+                 title: c.lead.title.slice(0, 160), detail: `${c.lead.source}${c.confirmations > 1 ? ` + ${c.confirmations - 1} source(s)` : ""} · ${c.lead.link}`, instruments: c.instruments.map((i) => i.id).slice(0, 10) }));
+write(join(out, "news_alerts.json"), { generated_at: new Date(now).toISOString(), alerts: cands });
 console.log(`news: ${items.length} items fetched, ${added} new archived; feeds ok ${status.filter((s) => s.ok).length}/${status.length}; calendar ${events.length} events`);

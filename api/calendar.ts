@@ -35,13 +35,13 @@ export default {
     const now = Date.now();
     const live = await fetchCalendar(now);
     let archive: CalEvent[] = [];
-    let archiveNote = "archive not reachable";
+    let archiveNote = "archive pas encore disponible";
     try {
       const r = await fetchWithTimeout(`${DATA_BASE_URL}/calendar/events.json`, 5000);
       if (r.ok) {
         const j = await r.json();
         archive = j.events ?? [];
-        archiveNote = `archive since ${j.first_date ?? "?"} (${archive.length} events)`;
+        archiveNote = `archive depuis le ${String(j.first_date ?? "?").slice(0, 10)} (${archive.length} événements)`;
       }
     } catch {
       /* noted */
@@ -54,7 +54,7 @@ export default {
     return json({
       generated_at: new Date(now).toISOString(), sources: live.status, archive: archiveNote,
       available: { first: dates[0] ?? null, last: dates[dates.length - 1] ?? null },
-      limitations: "Free source: forecast and previous values only. Published (actual) values and surprise vs forecast are not provided by this feed, so they are shown as unavailable. History exists only from the first archived week onward.",
+      limitations: "Source gratuite : prévision et valeur précédente uniquement. La valeur publiée et l'écart à la prévision ne sont pas fournis par ce flux et sont donc affichés comme indisponibles. L'historique n'existe qu'à partir de la première semaine archivée.",
       events,
     }, 200, 900);
   },

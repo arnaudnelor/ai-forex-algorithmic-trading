@@ -1,83 +1,73 @@
 import React, { useEffect, useState } from "react";
 import ReactDOM from "react-dom/client";
-import { BrowserRouter, NavLink, Route, Routes } from "react-router-dom";
+import { BrowserRouter, Navigate, NavLink, Route, Routes, useLocation } from "react-router-dom";
 import { api, connectWs, type Json } from "./api";
-import { Badge, toneFor } from "./components";
+import { Header } from "./Header";
 import * as Local from "./pages";
-import { ChartsPage, HistoryPage, InstrumentPage, MarketPage, OpportunitiesPage, OverviewPage, PortfolioRiskPage, RankingPage, ResearchPage } from "./pagesMulti";
+import { ChartsPage, HistoryPage, InstrumentPage, MarketPage, OverviewPage, RankingPage, ResearchPage, RiskPage } from "./pagesMulti";
+import { NewsPage } from "./pagesNews";
+import { SettingsPage } from "./pagesSettings";
+import { StoreProvider } from "./store";
 import "./styles.css";
 
-// 12 dashboards (multi-asset terminal) - works on Vercel and locally
-const NAV: [string, string, string][] = [
-  ["/", "Overview", "1"],
-  ["/ranking", "Global Ranking", "2"],
-  ["/market/Forex", "Forex", "3"],
-  ["/market/Stocks", "Stocks", "4"],
-  ["/market/Indices", "Indices", "5"],
-  ["/market/Commodities", "Commodities", "6"],
-  ["/market/Futures", "Futures", "7"],
-  ["/charts", "Charts", "8"],
-  ["/opportunities", "Opportunities", "9"],
-  ["/research", "Research", "10"],
-  ["/portfolio", "Portfolio & Risk", "11"],
-  ["/history", "History", "12"],
+// One place per feature. Header (status, clock, notifications, settings) and this menu are
+// rendered once by the layout; pages only render their own content.
+const MENU: [string, [string, string, number][]][] = [
+  ["Vue d'ensemble", [["/", "Tableau de bord général", 1], ["/ranking", "Classement des opportunités", 2]]],
+  ["Marchés", [["/market/Forex", "Forex", 3], ["/market/Stocks", "Actions", 4], ["/market/Indices", "Indices", 5], ["/market/Commodities", "Matières premières", 6], ["/market/Futures", "Futures", 7], ["/market/Crypto", "Cryptomonnaies", 8]]],
+  ["Analyse", [["/charts", "Graphiques avancés", 9], ["/news", "Actualités et événements", 10], ["/research", "Recherche quantitative", 11]]],
+  ["Suivi", [["/risk", "Portefeuille et gestion du risque", 12], ["/history", "Historique et performances", 13]]],
+  ["Système", [["/settings", "Paramètres", 14]]],
 ];
-// local engine pages (FastAPI backend: live simulation, OMS, risk engine) - shown only when present
+// local engine pages (FastAPI backend: live simulation, OMS, risk engine) - only when that backend answers
 const LOCAL: [string, string][] = [
-  ["/local/market", "FX intelligence"],
-  ["/local/signals", "Signals"],
-  ["/local/execution", "Execution"],
-  ["/local/performance", "Performance"],
-  ["/local/risk", "Risk engine"],
-  ["/local/lab", "Strategy lab"],
-  ["/local/system", "System"],
+  ["/local/market", "Intelligence FX"], ["/local/signals", "Signaux"], ["/local/execution", "Exécution simulée"], ["/local/performance", "Performance"],
+  ["/local/risk", "Moteur de risque"], ["/local/lab", "Laboratoire"], ["/local/system", "Système"],
 ];
 
-function App() {
+function Layout() {
   const [local, setLocal] = useState<Json | null>(null);
   const [live, setLive] = useState<Json[]>([]);
   const [menu, setMenu] = useState(false);
+  const loc = useLocation();
+  useEffect(() => setMenu(false), [loc.pathname]);
   useEffect(() => {
-    api.get<Json>("/api/system").then((s) => setLocal(s)).catch(() => setLocal(null));
+    api.get<Json>("/api/system").then((s) => setLocal(s?.mode ? s : null)).catch(() => setLocal(null));
   }, []);
   useEffect(() => {
     if (!local) return;
     return connectWs((topic, data) => setLive((l) => [{ topic, summary: `${data.symbol ?? ""} ${data.direction ?? data.type ?? data.status ?? ""}` }, ...l].slice(0, 50)));
   }, [local]);
   return (
-    <BrowserRouter>
+    <div className="app">
+      <Header onMenu={() => setMenu(!menu)} />
       <div className="shell">
-        <aside className={menu ? "open" : ""}>
-          <div className="brand">
-            <span className="logo">◆</span> QuantForge
-            <button className="burger" onClick={() => setMenu(!menu)} aria-label="menu">☰</button>
-          </div>
-          <nav onClick={() => setMenu(false)}>
-            {NAV.map(([to, label, n]) => (
-              <NavLink key={to} to={to} end={to === "/"}><span className="navnum">{n}</span>{label}</NavLink>
+        <aside className={menu ? "open" : ""} aria-label="Menu principal">
+          <nav>
+            {MENU.map(([cat, items]) => (
+              <div key={cat} className="navsec">
+                <div className="navgroup">{cat}</div>
+                {items.map(([to, label, n]) => <NavLink key={to} to={to} end={to === "/"}><span className="navnum">{n}</span>{label}</NavLink>)}
+              </div>
             ))}
-            {local && <div className="navgroup">Local engine</div>}
-            {local && LOCAL.map(([to, label]) => <NavLink key={to} to={to}>{label}</NavLink>)}
+            {local && <div className="navsec"><div className="navgroup">Moteur local</div>{LOCAL.map(([to, label]) => <NavLink key={to} to={to}>{label}</NavLink>)}</div>}
           </nav>
-          <div className="side-foot">
-            <div>Mode <Badge tone="warn">{local ? local.mode : "ANALYSIS"}</Badge></div>
-            {local && <div>Risk <Badge tone={toneFor(local.components?.risk_engine?.status)}>{local.components?.risk_engine?.status}</Badge></div>}
-            <div className="muted small">Analysis & simulation only. Real-money trading disabled. Data delayed; not investment advice.</div>
-          </div>
+          <div className="side-foot muted small">Analyse et simulation uniquement. Trading réel désactivé. Données différées, non officielles ; pas un conseil en investissement.</div>
         </aside>
-        <nav className="mobilebar">
-          {NAV.map(([to, label]) => <NavLink key={to} to={to} end={to === "/"}>{label}</NavLink>)}
-        </nav>
+        {menu && <div className="scrim" onClick={() => setMenu(false)} />}
         <main>
           <Routes>
             <Route path="/" element={<OverviewPage />} />
             <Route path="/ranking" element={<RankingPage />} />
+            <Route path="/opportunities" element={<Navigate to="/ranking?view=sheets" replace />} />
             <Route path="/market/:group" element={<MarketPage />} />
             <Route path="/charts" element={<ChartsPage />} />
-            <Route path="/opportunities" element={<OpportunitiesPage />} />
+            <Route path="/news" element={<NewsPage />} />
             <Route path="/research" element={<ResearchPage />} />
-            <Route path="/portfolio" element={<PortfolioRiskPage />} />
+            <Route path="/risk" element={<RiskPage />} />
+            <Route path="/portfolio" element={<Navigate to="/risk" replace />} />
             <Route path="/history" element={<HistoryPage />} />
+            <Route path="/settings" element={<SettingsPage />} />
             <Route path="/instrument/:id" element={<InstrumentPage />} />
             <Route path="/local/market" element={<Local.MarketPage />} />
             <Route path="/local/signals" element={<Local.SignalsPage />} />
@@ -90,12 +80,16 @@ function App() {
           </Routes>
         </main>
       </div>
-    </BrowserRouter>
+    </div>
   );
 }
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
-    <App />
+    <StoreProvider>
+      <BrowserRouter>
+        <Layout />
+      </BrowserRouter>
+    </StoreProvider>
   </React.StrictMode>,
 );

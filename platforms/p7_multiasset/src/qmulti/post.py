@@ -204,6 +204,10 @@ def build_alerts(out: Path, prev: dict | None, risk: dict | None, now: datetime 
                 add("event", "warning", f"{ev['currency']} {ev['title']} in {ev['hours_ahead']}h", "high-impact calendar event", [i["id"]])
     for f in status.get("failures", []):
         add("data_source", "warning", f"no data for {f['asset_id']}", "; ".join(f"{x['provider']}: {x.get('error') or x['status']}" for x in f["attempts"])[:200], [f["asset_id"]])
+    na = out / "news_alerts.json"
+    if na.exists():
+        for x in json.loads(na.read_text()).get("alerts", []):
+            add(x["kind"], x["severity"], x["title"], x.get("detail", ""), x.get("instruments", []))
     for b in (risk or {}).get("breaches", []):
         add("risk_limit", "critical", "risk limit reached", b)
     # merge same-key alerts (e.g. one event touching 10 instruments)

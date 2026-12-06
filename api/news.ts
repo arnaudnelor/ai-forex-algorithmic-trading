@@ -73,7 +73,7 @@ export default {
       counts: { articles: inWindow.length, events_after_dedup: clusters.length, live_items: live.items.length, archived_items: archived.length },
       archive_missing_days: missing.sort(), feeds: live.status, unavailable_sources: UNAVAILABLE_SOURCES,
       clusters, volatility_watch: volatilityWatch(events, clusters, now),
-      method: "Headlines and publisher descriptions from public RSS/Atom feeds. Categories, linked instruments, importance and tone are rule-based (keyword rules, listed in the code); tone describes the headline wording only and is not a market forecast. Articles about the same event are grouped (title similarity within 36 h).",
+      method: "Titres et descriptions des éditeurs issus de flux RSS/Atom publics. Catégories, instruments liés, importance et ton sont déterminés par des règles de mots-clés documentées dans le code ; le ton ne décrit que la formulation du titre. Les articles sur un même événement sont regroupés (similarité des titres sur 36 h).",
     }, 200, 300);
   },
 };

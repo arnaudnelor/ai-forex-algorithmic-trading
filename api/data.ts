@@ -2,7 +2,7 @@
 // (data/market/*) with edge caching. Whitelisted paths only.
 import { DATA_BASE_URL, err, fetchWithTimeout, json, rateLimited } from "./_lib/core.js";
 
-const ALLOWED = /^(latest|status|rank_history|research|simulation|alerts|track_record|portfolio_risk)\.json$|^snapshots\/(index|\d{4}-\d{2}-\d{2})\.json$|^bars\/D1\/[A-Z0-9_]{1,16}\.json$|^news\/(index|\d{4}-\d{2}-\d{2})\.json$|^calendar\/events\.json$/;
+const ALLOWED = /^(latest|status|rank_history|research|simulation|alerts|track_record|portfolio_risk|news_alerts)\.json$|^snapshots\/(index|\d{4}-\d{2}-\d{2})\.json$|^bars\/D1\/[A-Z0-9_]{1,16}\.json$|^news\/(index|\d{4}-\d{2}-\d{2})\.json$|^calendar\/events\.json$|^scans\/\d{4}-\d{2}-\d{2}\.json$/;
 
 export default {
   async fetch(request: Request): Promise<Response> {
