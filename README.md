@@ -96,3 +96,7 @@ Not investment advice. Backtests are simulations under stated assumptions; past 
 
 ## P7 — Multi-asset terminal (Vercel)
 107 instruments (FX, stocks by sector, indices, commodities, futures with roll calendar, crypto), transparent ranking for 4 profiles, opportunity plans, MT-style charts 1m→1y, 12 dashboards, versioned history. Worker = GitHub Action `market-scan`. See `docs/P7_MULTIASSET_VERCEL.md`.
+
+
+## Version 3 (déc. 2026)
+Terminal en français : sélection complète des périodes, en-tête unique et menu en 14 sections, graphiques type MT4/MT5 (comparaisons, navigation, sélection de plage), actualités et calendrier économique, risque (VaR/CVaR, stress tests, limites, arrêt d'urgence), rapports à dates libres, notifications. Détails : `docs/TERMINAL_V3_FR.md`. Public : https://ai-forex-algorithmic-trading.vercel.app
