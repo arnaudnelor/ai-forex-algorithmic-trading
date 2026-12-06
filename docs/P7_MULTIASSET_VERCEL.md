@@ -48,3 +48,5 @@ No secrets or broker keys are needed. Real trading stays disabled; the terminal 
 - Yahoo data is delayed and unofficial; everything is labelled "Delayed / unofficial — not real-time".
 - Continuous futures are unadjusted front-month; roll-day returns are excluded from metrics; exchange holiday calendars are approximated.
 - Scenarios are hypothetical, rule statistics are backtested; nothing is a forecast or a promise.
+
+<!-- deploy trigger 2026-12-06T03:49:36Z -->
