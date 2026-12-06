@@ -202,7 +202,7 @@ class FrankfurterProvider:
         base, quote = a.id[:3], a.id[3:]
         start = (pd.Timestamp.now("UTC") - pd.Timedelta(days=365 * years)).date()
         c = self.client or httpx.Client(timeout=20, headers=UA)
-        r = c.get(f"https://api.frankfurter.app/{start}..", params={"from": base, "to": quote})
+        r = c.get(f"https://api.frankfurter.dev/v1/{start}..", params={"from": base, "to": quote})
         r.raise_for_status()
         return Bars(parse_frankfurter(r.json(), base, quote), self.name, "end_of_day_reference_rate_close_only", _now())
 
