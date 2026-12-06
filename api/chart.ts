@@ -9,12 +9,21 @@ const CACHE: Record<string, number> = { "1m": 30, "5m": 60, "15m": 120, "30m": 1
 async function yahoo(symbol: string, tf: string, from?: number, to?: number) {
   const spec = TIMEFRAMES[tf];
   const now = Math.floor(Date.now() / 1000);
+  const limitFrom = now - spec.maxDays * 86400; // provider history limit for this timeframe
   // Daily and longer: explicit period1/period2. With range=max (or 10y) Yahoo silently downsamples
   // "1d" to monthly bars for long histories - verified live on 2026-12-06.
   const daily = !/m$/.test(spec.interval) || spec.interval === "1mo";
-  const qs = daily
-    ? `period1=${from ?? Math.max(0, now - spec.maxDays * 86400)}&period2=${to ?? now}&interval=${spec.interval}`
-    : `range=${spec.range}&interval=${spec.interval}`;
+  let qs: string;
+  let note: string | null = null;
+  if (daily) qs = `period1=${from ?? Math.max(0, limitFrom)}&period2=${to ?? now}&interval=${spec.interval}`;
+  else if (from != null || to != null) {
+    // intraday history is limited by the provider: clamp to what exists and SAY so
+    const p1 = Math.max(from ?? limitFrom, limitFrom + 60);
+    const p2 = Math.min(to ?? now, now);
+    if (p2 <= p1) throw new Error(`requested period is older than the provider's ${tf} history (last ${spec.maxDays} days)`);
+    if (from != null && from < limitFrom) note = `${tf} history is limited to the last ${spec.maxDays} days by the provider; earlier part of the period has no ${tf} data`;
+    qs = `period1=${p1}&period2=${p2}&interval=${spec.interval}`;
+  } else qs = `range=${spec.range}&interval=${spec.interval}`;
   const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?${qs}&includePrePost=false`;
   const r = await fetchWithTimeout(url, 8000);
   if (!r.ok) throw new Error(`yahoo HTTP ${r.status}`);
@@ -29,14 +38,18 @@ async function yahoo(symbol: string, tf: string, from?: number, to?: number) {
   if (spec.aggregate === "4h") out = aggregate(bars, fourHourKey);
   if (spec.aggregate === "year") out = aggregate(bars, yearKey);
   const delay = meta.exchangeDataDelayedBy as number | undefined;
-  return { bars: out, provider: "yahoo", delay: delay ? `delayed ~${delay} min (unofficial)` : "delayed (unofficial, delay not stated)", meta };
+  return { bars: out, provider: "yahoo", delay: delay ? `delayed ~${delay} min (unofficial)` : "delayed (unofficial, delay not stated)", meta, note,
+           first_available: typeof meta.firstTradeDate === "number" ? new Date((meta.firstTradeDate as number) * 1000).toISOString() : null,
+           history_limit_days: spec.maxDays >= 36500 ? null : spec.maxDays };
 }
 
 async function stored(id: string, tf: string) {
   const r = await fetchWithTimeout(`${DATA_BASE_URL}/bars/D1/${id}.json`, 6000);
   if (!r.ok) throw new Error(`stored bars HTTP ${r.status}`);
   const d = await r.json();
-  return { bars: fromStored(d.bars, tf), provider: `stored daily bars (${d.provider}, fetched ${d.fetched_at})`, delay: "end of day (cached)", meta: {} };
+  const b = fromStored(d.bars, tf);
+  return { bars: b, provider: `stored daily bars (${d.provider}, fetched ${d.fetched_at})`, delay: "end of day (cached)", meta: {}, note: "stored copy holds only the most recent ~3 years",
+           first_available: b.length ? new Date(b[0].time * 1000).toISOString() : null, history_limit_days: null };
 }
 
 export default {
@@ -63,6 +76,9 @@ export default {
         const bars = clip(res.bars, from, to);
         return json({ id, name: inst.name, tf, provider: res.provider, delay: res.delay, fetched_at: new Date().toISOString(),
                       last_bar: bars.length ? new Date(bars[bars.length - 1].time * 1000).toISOString() : null,
+                      first_bar: bars.length ? new Date(bars[0].time * 1000).toISOString() : null,
+                      first_available: res.first_available, history_limit_days: res.history_limit_days, note: res.note ?? null,
+                      requested: { from: from ?? null, to: to ?? null }, exchange_tz: (res.meta as any).exchangeTimezoneName ?? null,
                       fallback: res.provider !== "yahoo", errors, currency: (res.meta as any).currency ?? inst.currency ?? null, bars },
                     200, CACHE[tf]);
       } catch (e) {

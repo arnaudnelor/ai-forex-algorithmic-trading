@@ -1,0 +1,10 @@
+{
+  "_comment": "Limits applied to the HYPOTHETICAL opportunity book by `qmulti post`. Simulation/analysis only; real trading stays disabled.",
+  "max_risk_per_trade_pct": 1.0,
+  "max_portfolio_var99_pct": 4.0,
+  "max_class_exposure_pct": {"Forex": 600.0, "default": 150.0},
+  "max_positions": 10,
+  "max_pair_correlation": 0.85,
+  "daily_loss_stop_pct": 3.0,
+  "kill_switch": false
+}

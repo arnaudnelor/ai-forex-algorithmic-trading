@@ -6,6 +6,7 @@ name: market-scan
 on:
   schedule:
     - cron: "17 */2 * * 1-5"   # every 2 hours on weekdays (UTC)
+    - cron: "47 1-23/2 * * 1-5" # news + calendar refresh between scans (same job, fast path not needed)
     - cron: "37 12 * * 0,6"    # once a day on weekends (crypto keeps trading)
   workflow_dispatch: {}
 permissions:
@@ -21,11 +22,24 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20", cache: npm }
+      - name: Install news archiver
+        run: npm ci --ignore-scripts
+      - name: Archive news & economic calendar (feeds -> data/market/news, calendar)
+        run: npx tsx scripts/archive_news.ts data/market
+        continue-on-error: true
       - name: Install engine
         run: |
           pip install -e packages/qcore -e platforms/p1_market_intel -e platforms/p2_research_lab -e platforms/p3_signal_engine -e platforms/p7_multiasset
       - name: Scan markets (Yahoo -> Stooq -> Binance -> ECB -> cache failover)
         run: qmulti scan --out data/market
+      - name: Track record, portfolio risk, alerts (+ Telegram if secrets are set)
+        run: qmulti post --out data/market --limits config/risk_limits.json
+        env:
+          QF_TELEGRAM_BOT_TOKEN: ${{ secrets.QF_TELEGRAM_BOT_TOKEN }}
+          QF_TELEGRAM_CHAT_ID: ${{ secrets.QF_TELEGRAM_CHAT_ID }}
+          QF_TELEGRAM_MIN_SEVERITY: ${{ vars.QF_TELEGRAM_MIN_SEVERITY || 'warning' }}
       - name: Export research & simulation summaries
         run: qmulti export-research --out data/market
       - name: Commit snapshot

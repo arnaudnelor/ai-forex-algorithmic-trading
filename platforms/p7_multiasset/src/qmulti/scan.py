@@ -28,6 +28,7 @@ from .history import engine_history
 from .metrics import correlation, daily_metrics, hourly_metrics
 from .opportunities import build_plan, main_risks
 from .providers import ProviderChain, YahooProvider, default_chain
+from .events import apply_event_risk, load_events
 from .ranking import PROFILES, class_attractiveness, score_instrument
 from .summary import avoid_list, market_summary, ranking_changes
 from .universe import Asset, load_universe
@@ -108,6 +109,8 @@ def run_scan(out_dir: str | Path, assets: list[Asset] | None = None, chain: Prov
         for k, v in vals.rank(pct=True).items():
             rs_pct[k] = float(v)
 
+    events = load_events(out / "calendar" / "events.json")
+    now_utc = datetime.now(timezone.utc)
     instruments = []
     for r in rows:
         a, m = r["asset"], r["metrics"]
@@ -120,10 +123,12 @@ def run_scan(out_dir: str | Path, assets: list[Asset] | None = None, chain: Prov
             rk = score_instrument(a, m, prof, rs_pct.get(a.id), r["hist"], plan["risk_reward"] if plan else None, r["status"])
             ranking[prof] = vars(rk)
             plans[prof] = plan
+        ev = apply_event_risk(a, ranking, events, now_utc)
         instruments.append({"id": a.id, "name": a.name, "yahoo": a.yahoo, "asset_class": a.asset_class, "group": a.group, "subclass": a.subclass,
                             "sector": a.sector, "currency": a.currency, "trading_hours": a.trading_hours, "cost_bps": a.cost_bps, "note": a.note,
                             "metrics": m, "history": r["hist"], "data_status": r["status"], "ranking": ranking, "plans": plans,
-                            "risks": main_risks(a, m), "futures": fut.roll_info(a.futures_root, today) if a.futures_root in fut.SPECS else None})
+                            "events": ev, "risks": main_risks(a, m) + ([f"macro event: {ev[0]['currency']} {ev[0]['title']} in {ev[0]['hours_ahead']}h"] if ev else []),
+                            "futures": fut.roll_info(a.futures_root, today) if a.futures_root in fut.SPECS else None})
 
     global_ranking, opportunities = {}, {}
     for prof in PROFILES:
@@ -152,6 +157,9 @@ def run_scan(out_dir: str | Path, assets: list[Asset] | None = None, chain: Prov
         "class_attractiveness": {p: class_attractiveness([{"group": i["group"], "id": i["id"], **{k: i["ranking"][p][k] for k in ("score", "direction", "reliability")}}
                                                           for i in instruments]) for p in PROFILES},
         "opportunities": opportunities,
+        "best_by_class": {p: {g: next((r for r in global_ranking[p] if r["group"] == g and r["direction"] != 0), None)
+                              for g in sorted({i["group"] for i in instruments})} for p in PROFILES},
+        "events_considered": len(events),
         "summaries": {p: market_summary(instruments, p) for p in ("daily", "weekly", "monthly")} if instruments else {},
         "avoid": avoid_list(instruments) if instruments else [],
         "correlation": correlation({k: v for k, v in closes.items()}, 60) if len(closes) > 1 else None,
@@ -163,6 +171,7 @@ def run_scan(out_dir: str | Path, assets: list[Asset] | None = None, chain: Prov
     prev = _previous_snapshot(out / "snapshots", today)
     snap["changes"] = {p: ranking_changes(snap, prev, p) for p in PROFILES}
     _write(out, snap, today)
+    _log_scan(out, snap, today)
     status = {"as_of": snap["as_of"], "duration_s": round(time.time() - t0, 1), "providers": reports,
               "failures": [r for r in reports if r["used"] is None], "fallbacks": [r for r in reports if r["used"] and not r["used"].startswith("yahoo")]}
     (out / "status.json").write_text(json.dumps(jsonable(status), indent=1))
@@ -184,3 +193,19 @@ def _write(out: Path, snap: dict, today: date) -> None:
     hist_p.write_text(json.dumps(hist, separators=(",", ":")))
     idx = sorted(p.stem for p in (out / "snapshots").glob("*.json"))
     (out / "snapshots" / "index.json").write_text(json.dumps({"dates": [d for d in idx if d != "index"]}))
+
+
+def _log_scan(out: Path, snap: dict, today: date) -> None:
+    """Compact, append-only record of EVERY scan (the daily snapshot keeps the last scan of the day)."""
+    p = out / "scans" / f"{today.isoformat()}.json"
+    p.parent.mkdir(parents=True, exist_ok=True)
+    doc = json.loads(p.read_text()) if p.exists() else {"date": today.isoformat(), "scans": []}
+    if any(x["as_of"] == snap["as_of"] for x in doc["scans"]):
+        return
+    doc["scans"].append({
+        "as_of": snap["as_of"],
+        "ranking": {pr: [[r["id"], r["score"], r["direction"]] for r in rows[:30]] for pr, rows in snap["global_ranking"].items()},
+        "opportunities": {pr: [{"id": o["id"], "dir": o["plan"]["direction"], "score": o["score"], "entry": o["plan"]["entry"], "stop": o["plan"]["stop"],
+                                "target": o["plan"]["target"], "rr": o["plan"]["risk_reward"]} for o in v["items"]] for pr, v in snap["opportunities"].items()},
+    })
+    p.write_text(json.dumps(doc, separators=(",", ":")))

@@ -59,6 +59,9 @@ def main(argv: list[str] | None = None) -> None:
     s.add_argument("--no-intraday", action="store_true")
     s.add_argument("--no-history", action="store_true")
     s.add_argument("--local-csv", default=str(ROOT / "data" / "raw" / "yahoo_daily"))
+    po = sub.add_parser("post", help="track record, portfolio risk, alerts (+Telegram if configured)")
+    po.add_argument("--out", default=str(ROOT / "data" / "market"))
+    po.add_argument("--limits", default=str(ROOT / "config" / "risk_limits.json"))
     e = sub.add_parser("export-research")
     e.add_argument("--out", default=str(ROOT / "data" / "market"))
     a = p.parse_args(argv)
@@ -68,6 +71,10 @@ def main(argv: list[str] | None = None) -> None:
         snap = run_scan(a.out, assets, intraday=not a.no_intraday, with_history=not a.no_history,
                         local_csv=a.local_csv if Path(a.local_csv).exists() else None, offline=a.offline)
         logging.getLogger("qmulti").info("scan done: %s/%s instruments with data", snap["counts"]["with_data"], snap["counts"]["universe"])
+    elif a.cmd == "post":
+        from .post import run_post
+
+        print(run_post(a.out, a.limits))
     else:
         print(export_research(Path(a.out)))
 
