@@ -41,7 +41,7 @@ async function yahoo(symbol: string, tf: string, from?: number, to?: number) {
   const delay = meta.exchangeDataDelayedBy as number | undefined;
   return { bars: out, provider: "yahoo", delay: delay ? `delayed ~${delay} min (unofficial)` : "delayed (unofficial, delay not stated)", meta, note,
            first_available: typeof meta.firstTradeDate === "number" ? new Date((meta.firstTradeDate as number) * 1000).toISOString() : null,
-           history_limit_days: spec.maxDays >= 36500 ? null : spec.maxDays };
+           history_limit_days: daily ? null : spec.maxDays };
 }
 
 // 24-hour markets only: daily+ bars BUILT from Yahoo's real hourly bars (UTC days) when Yahoo has
