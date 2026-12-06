@@ -254,12 +254,19 @@ function usePeriodPerf(ids: string[], p: Period) {
   useEffect(() => {
     let alive = true;
     setPerf({});
-    Promise.all(ids.map((id) => loadData<Json>(`bars/D1/${id}.json`, 3_600_000).then((d) => {
+    const one = (id: string) => loadData<Json>(`bars/D1/${id}.json`, 3_600_000).then((d) => {
       const b: number[][] = (d.bars ?? []).filter((r: number[]) => r[4] != null);
       const inP = b.filter((r) => r[0] >= p.from && r[0] <= p.to);
       if (inP.length < 2) return [id, { chg: null, note: b.length ? `historique stocké depuis ${isoDay(b[0][0])}` : "pas de barres" }] as const;
       return [id, { chg: inP[inP.length - 1][4] / inP[0][4] - 1 }] as const;
-    }).catch(() => [id, { chg: null, note: "indisponible" }] as const))).then((r) => alive && setPerf(Object.fromEntries(r)));
+    }).catch(() => [id, { chg: null, note: "indisponible" }] as const);
+    (async () => {
+      // 6 requests at a time: polite to the data service, progressive display
+      for (let k = 0; k < ids.length && alive; k += 6) {
+        const part = await Promise.all(ids.slice(k, k + 6).map(one));
+        if (alive) setPerf((cur) => ({ ...cur, ...Object.fromEntries(part) }));
+      }
+    })();
     return () => {
       alive = false;
     };

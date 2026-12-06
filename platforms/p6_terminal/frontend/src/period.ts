@@ -112,5 +112,5 @@ export function fmtStamp(t: number, intraday: boolean, tz?: string) {
   return new Date(t * 1000).toLocaleString("fr-FR", o);
 }
 export const isoDay = (t: number) => new Date(t * 1000).toISOString().slice(0, 10);
-export const describe = (p: Period) => `${fmtDay(p.from)} → ${fmtDay(Math.min(p.to, Math.floor(Date.now() / 1000)))}`;
+export const describe = (p: Period) => `${p.from <= 86400 ? "début des données disponibles" : fmtDay(p.from)} → ${fmtDay(Math.min(p.to, Math.floor(Date.now() / 1000)))}`;
 export const days = (p: Period) => Math.round((p.to - p.from + 1) / D);

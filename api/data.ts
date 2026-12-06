@@ -6,7 +6,7 @@ const ALLOWED = /^(latest|status|rank_history|research|simulation|alerts|track_r
 
 export default {
   async fetch(request: Request): Promise<Response> {
-    if (rateLimited(request)) return err(429, "rate limit exceeded");
+    if (rateLimited(request, 900)) return err(429, "rate limit exceeded"); // static, edge-cached files: generous per-IP budget
     const f = new URL(request.url).searchParams.get("f") ?? "";
     if (!ALLOWED.test(f)) return err(400, "file not allowed");
     try {

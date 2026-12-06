@@ -1,0 +1,22 @@
+# Opens the public deployment in a real browser (desktop + mobile), exercises the date selectors and
+# timeframes, calls the APIs and prints a report. Manual trigger; screenshots kept as an artifact.
+name: live-check
+on:
+  workflow_dispatch:
+    inputs:
+      url: { description: "Base URL", required: false, default: "https://ai-forex-algorithmic-trading.vercel.app" }
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install playwright==1.48.0 && python -m playwright install --with-deps chromium
+      - run: python scripts/live_check.py "${{ inputs.url }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: live-check-screenshots, path: live-check/, retention-days: 7 }
