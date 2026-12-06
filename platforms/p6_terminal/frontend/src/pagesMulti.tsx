@@ -68,8 +68,8 @@ export function OverviewPage() {
           ))}
         </div>
       </Card>
-      <Card title="Today: biggest gainers"><Table rows={sum.top_gainers ?? []} cols={[{ key: "id", label: "Instrument", render: instCell }, { key: "group", label: "Market" }, { key: "chg_1d", label: "1 day", render: (r) => <span className="pos">{pct(r.chg_1d)}</span> }]} /></Card>
-      <Card title="Today: biggest losers"><Table rows={sum.top_losers ?? []} cols={[{ key: "id", label: "Instrument", render: instCell }, { key: "group", label: "Market" }, { key: "chg_1d", label: "1 day", render: (r) => <span className="neg">{pct(r.chg_1d)}</span> }]} /></Card>
+      <Card title="Today: biggest gainers"><Table rows={(sum.top_gainers ?? []).filter((r: Json) => r.chg_1d > 0)} empty="No instrument up today" cols={[{ key: "id", label: "Instrument", render: instCell }, { key: "group", label: "Market" }, { key: "chg_1d", label: "1 day", render: (r) => <span className="pos">{pct(r.chg_1d)}</span> }]} /></Card>
+      <Card title="Today: biggest losers"><Table rows={(sum.top_losers ?? []).filter((r: Json) => r.chg_1d < 0)} empty="No instrument down today" cols={[{ key: "id", label: "Instrument", render: instCell }, { key: "group", label: "Market" }, { key: "chg_1d", label: "1 day", render: (r) => <span className="neg">{pct(r.chg_1d)}</span> }]} /></Card>
       <Card title="Unusual volatility today">
         <Table rows={sum.unusual_volatility ?? []} empty="No unusual moves (|move| < 2.5σ and range < 2× ATR)" cols={[{ key: "id", label: "Instrument", render: instCell }, { key: "group", label: "Market" },
           { key: "move_z_1d", label: "Move (σ)", render: (r) => num(r.move_z_1d, 1) }, { key: "tr_over_atr", label: "Range / ATR", render: (r) => num(r.tr_over_atr, 1) }]} />
