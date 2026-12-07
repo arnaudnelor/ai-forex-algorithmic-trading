@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:52:13.444Z",
+ "updated": "2026-12-07T08:17:06.022Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
@@ -1181,6 +1181,28 @@
    "source": "Forex Factory weekly calendar (faireconomy.media)"
   },
   {
+   "date": "2026-12-07T00:29:00.000Z",
+   "currency": "AUD",
+   "country": "Australia",
+   "title": "ANZ Job Advertisements m/m",
+   "impact": "low",
+   "forecast": null,
+   "previous": "2.2%",
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
+   "date": "2026-12-07T00:30:00.000Z",
+   "currency": "AUD",
+   "country": "Australia",
+   "title": "ANZ Job Advertisements m/m",
+   "impact": "low",
+   "forecast": null,
+   "previous": "4.1%",
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
    "date": "2026-12-07T00:35:00.000Z",
    "currency": "AUD",
    "country": "Australia",
@@ -1226,6 +1248,17 @@
   },
   {
    "date": "2026-12-07T07:00:00.000Z",
+   "currency": "GBP",
+   "country": "United Kingdom",
+   "title": "Lloyds HPI m/m",
+   "impact": "low",
+   "forecast": "0.2%",
+   "previous": "-0.6%",
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
+   "date": "2026-12-07T07:04:00.000Z",
    "currency": "GBP",
    "country": "United Kingdom",
    "title": "Lloyds HPI m/m",

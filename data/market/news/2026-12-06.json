@@ -774,6 +774,42 @@
    "source": "CNBC (top news)",
    "sourceId": "cnbc_top",
    "tier": "major"
+  },
+  {
+   "title": "U.S. F-16 went down in the Middle East after ‘incorrect targeting’ by another American aircraft, military says",
+   "link": "https://www.cnbc.com/2026/12/06/us-military-f-16-middle-east-friendly-fire.html",
+   "published": "2026-12-06T21:12:27.000Z",
+   "description": "Chief Pentagon spokesman Sean Parnell said in a social media post that the Pentagon would no longer use the term \"friendly fire.\"",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Israel's Eisenkot says he has formed a new government for parliament approval",
+   "link": "https://www.cnbc.com/2026/12/06/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval.html",
+   "published": "2026-12-06T21:19:11.000Z",
+   "description": "Eisenkot's language suggested the new government would rely in part on the outside support of Arab-led parties, a risky move after three years of wars.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "NSA is weighing restrictions on AI-powered cryptography work",
+   "link": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+   "published": "2026-12-06T22:50:16.000Z",
+   "description": "Alphabet's Google, ​OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, Reuters reported.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "published": "2026-12-06T23:00:00.000Z",
+   "description": "&#x201c;I&#x2019;ve read that this strategy is not always as successful as it sounds.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
   }
  ]
 }

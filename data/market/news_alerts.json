@@ -1,4 +1,23 @@
 {
- "generated_at": "2026-12-06T20:52:13.444Z",
- "alerts": []
+ "generated_at": "2026-12-07T08:17:06.022Z",
+ "alerts": [
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus",
+   "detail": "Yahoo Finance (headlines) · https://stocktwits.com/news-articles/markets/equity/dow-nasdaq-sp500-futures-slip-fed-nvidia-23-hour-trading/cN5WPeeR9tL?.tsrc=rss",
+   "instruments": [
+    "EURUSD",
+    "USDJPY",
+    "GBPUSD",
+    "USDCAD",
+    "GC",
+    "IDX_GSPC",
+    "IDX_NDX",
+    "ZN",
+    "ES",
+    "IDX_DJI"
+   ]
+  }
+ ]
 }
