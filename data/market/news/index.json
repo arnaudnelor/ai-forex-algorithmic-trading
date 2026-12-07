@@ -88,7 +88,7 @@
   "2026-12-06",
   "2026-12-07"
  ],
- "last_run": "2026-12-07T10:34:11.473Z",
+ "last_run": "2026-12-07T21:58:34.332Z",
  "feeds": [
   {
    "id": "boc",
@@ -97,7 +97,7 @@
    "ok": true,
    "items": 10,
    "latest": "2026-12-01T10:00:54.000Z",
-   "ms": 262
+   "ms": 320
   },
   {
    "id": "boe",
@@ -106,7 +106,7 @@
    "ok": true,
    "items": 50,
    "latest": "2026-12-07T08:30:00.000Z",
-   "ms": 445
+   "ms": 270
   },
   {
    "id": "cnbc_mkts",
@@ -115,7 +115,7 @@
    "ok": true,
    "items": 30,
    "latest": "2026-12-07T00:52:54.000Z",
-   "ms": 613
+   "ms": 748
   },
   {
    "id": "cnbc_top",
@@ -123,8 +123,8 @@
    "tier": "major",
    "ok": true,
    "items": 30,
-   "latest": "2026-12-07T10:30:01.000Z",
-   "ms": 671
+   "latest": "2026-12-07T21:57:37.000Z",
+   "ms": 727
   },
   {
    "id": "coindesk",
@@ -132,7 +132,7 @@
    "tier": "specialist",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 676
+   "ms": 727
   },
   {
    "id": "ecb",
@@ -141,7 +141,7 @@
    "ok": true,
    "items": 15,
    "latest": "2026-12-04T13:00:00.000Z",
-   "ms": 579
+   "ms": 717
   },
   {
    "id": "fed",
@@ -150,7 +150,7 @@
    "ok": true,
    "items": 20,
    "latest": "2026-12-04T21:30:00.000Z",
-   "ms": 180
+   "ms": 183
   },
   {
    "id": "ft",
@@ -158,8 +158,8 @@
    "tier": "major",
    "ok": true,
    "items": 25,
-   "latest": "2026-12-07T08:45:43.000Z",
-   "ms": 823
+   "latest": "2026-12-07T21:34:36.000Z",
+   "ms": 862
   },
   {
    "id": "investing",
@@ -167,8 +167,8 @@
    "tier": "aggregator",
    "ok": true,
    "items": 10,
-   "latest": "2026-12-07T10:26:16.000Z",
-   "ms": 643
+   "latest": "2026-12-07T21:44:43.000Z",
+   "ms": 633
   },
   {
    "id": "mw_pulse",
@@ -177,7 +177,7 @@
    "ok": true,
    "items": 30,
    "latest": "2025-07-03T12:36:00.000Z",
-   "ms": 566
+   "ms": 505
   },
   {
    "id": "mw_top",
@@ -185,8 +185,8 @@
    "tier": "major",
    "ok": true,
    "items": 10,
-   "latest": "2026-12-07T10:30:00.000Z",
-   "ms": 548
+   "latest": "2026-12-07T21:51:00.000Z",
+   "ms": 517
   },
   {
    "id": "bls",
@@ -195,16 +195,16 @@
    "ok": true,
    "items": 1,
    "latest": "2026-12-04T13:31:54.000Z",
-   "ms": 366
+   "ms": 434
   },
   {
    "id": "eia",
    "name": "US EIA (Today in Energy)",
    "tier": "official",
    "ok": true,
-   "items": 15,
-   "latest": "2026-12-03T14:00:00.000Z",
-   "ms": 606
+   "items": 16,
+   "latest": "2026-12-07T14:00:00.000Z",
+   "ms": 491
   },
   {
    "id": "sec",
@@ -212,17 +212,17 @@
    "tier": "official",
    "ok": true,
    "items": 25,
-   "latest": "2026-12-04T13:55:00.000Z",
-   "ms": 415
+   "latest": "2026-12-07T17:58:00.000Z",
+   "ms": 512
   },
   {
    "id": "yahoo",
    "name": "Yahoo Finance (headlines)",
    "tier": "aggregator",
    "ok": true,
-   "items": 19,
-   "latest": "2026-12-07T10:04:02.000Z",
-   "ms": 749
+   "items": 18,
+   "latest": "2026-12-07T21:45:09.000Z",
+   "ms": 734
   }
  ]
 }

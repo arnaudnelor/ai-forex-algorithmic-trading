@@ -1,34 +1,30 @@
 {
- "generated_at": "2026-12-07T10:34:11.473Z",
+ "generated_at": "2026-12-07T21:58:34.332Z",
  "alerts": [
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
+   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
+   "instruments": [
+    "IDX_GSPC",
+    "IDX_NDX",
+    "IDX_DJI",
+    "ES",
+    "NQ",
+    "LLY"
+   ]
+  },
   {
    "kind": "central_bank",
    "severity": "warning",
-   "title": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
+   "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
    "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
    "instruments": [
     "GBPUSD",
     "EURGBP",
     "GBPJPY",
     "IDX_FTSE"
-   ]
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates",
-   "detail": "CNBC (top news) · https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
-   "instruments": [
-    "EURUSD",
-    "USDJPY",
-    "GBPUSD",
-    "USDCAD",
-    "GC",
-    "IDX_GSPC",
-    "IDX_NDX",
-    "ZN",
-    "ES",
-    "IDX_DJI"
    ]
   }
  ]

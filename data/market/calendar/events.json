@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T10:34:11.473Z",
+ "updated": "2026-12-07T21:58:34.332Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
    "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
    "ok": true,
-   "events": 103
+   "events": 104
   },
   {
    "url": "https://nfs.faireconomy.media/ff_calendar_nextweek.json",
@@ -1373,7 +1373,7 @@
    "country": "United States",
    "title": "Consumer Credit m/m",
    "impact": "low",
-   "forecast": "14.2B",
+   "forecast": "12.6B",
    "previous": "27.8B",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -1406,7 +1406,7 @@
    "country": "Japan",
    "title": "Household Spending y/y",
    "impact": "low",
-   "forecast": "-2.3%",
+   "forecast": "-2.1%",
    "previous": "-6.8%",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -1428,7 +1428,7 @@
    "country": "Japan",
    "title": "Current Account",
    "impact": "low",
-   "forecast": "2.31T",
+   "forecast": "2.32T",
    "previous": "1.82T",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -1483,7 +1483,7 @@
    "country": "China",
    "title": "Trade Balance",
    "impact": "low",
-   "forecast": "745B",
+   "forecast": "810B",
    "previous": "713B",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -1494,7 +1494,7 @@
    "country": "China",
    "title": "USD-Denominated Trade Balance",
    "impact": "low",
-   "forecast": "118.5B",
+   "forecast": "120.4B",
    "previous": "105.3B",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -1549,7 +1549,7 @@
    "country": "Japan",
    "title": "Economy Watchers Sentiment",
    "impact": "low",
-   "forecast": "45.8",
+   "forecast": "45.7",
    "previous": "46.1",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -1582,7 +1582,7 @@
    "country": "Euro area",
    "title": "French Trade Balance",
    "impact": "low",
-   "forecast": "-6.9B",
+   "forecast": "-6.4B",
    "previous": "-7.3B",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -1604,7 +1604,7 @@
    "country": "United States",
    "title": "NFIB Small Business Index",
    "impact": "low",
-   "forecast": "98.3",
+   "forecast": "98.0",
    "previous": "97.8",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -1648,7 +1648,7 @@
    "country": "United States",
    "title": "Revised Nonfarm Productivity q/q",
    "impact": "low",
-   "forecast": "4.3%",
+   "forecast": "4.5%",
    "previous": "3.6%",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -1670,7 +1670,7 @@
    "country": "United States",
    "title": "Trade Balance",
    "impact": "low",
-   "forecast": "-119.4B",
+   "forecast": "-119.3B",
    "previous": "-105.0B",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -1808,6 +1808,17 @@
    "source": "Forex Factory weekly calendar (faireconomy.media)"
   },
   {
+   "date": "2026-12-09T10:00:00.000Z",
+   "currency": "GBP",
+   "country": "United Kingdom",
+   "title": "MPC Member Breeden Speaks",
+   "impact": "low",
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
    "date": "2026-12-09T14:45:00.000Z",
    "currency": "CAD",
    "country": "Canada",
@@ -1835,7 +1846,7 @@
    "country": "United States",
    "title": "Existing Home Sales",
    "impact": "low",
-   "forecast": "3.67B",
+   "forecast": "3.65B",
    "previous": "3.75M",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -1846,7 +1857,7 @@
    "country": "United States",
    "title": "Final Wholesale Inventories m/m",
    "impact": "low",
-   "forecast": "0.9%",
+   "forecast": "0.8%",
    "previous": "0.9%",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -1956,7 +1967,7 @@
    "country": "Japan",
    "title": "PPI y/y",
    "impact": "low",
-   "forecast": "7.2%",
+   "forecast": "7.1%",
    "previous": "7.1%",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -1967,7 +1978,7 @@
    "country": "United Kingdom",
    "title": "RICS House Price Balance",
    "impact": "low",
-   "forecast": "-38%",
+   "forecast": "-37%",
    "previous": "-36%",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -2099,7 +2110,7 @@
    "country": "United States",
    "title": "Unemployment Claims",
    "impact": "low",
-   "forecast": "193K",
+   "forecast": "192K",
    "previous": "181K",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -2132,7 +2143,7 @@
    "country": "United States",
    "title": "Federal Budget Balance",
    "impact": "low",
-   "forecast": null,
+   "forecast": "-264.7B",
    "previous": "-404.1B",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -2145,6 +2156,17 @@
    "impact": "low",
    "forecast": null,
    "previous": "54.9",
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
+   "date": "2026-12-11T00:03:00.000Z",
+   "currency": "AUD",
+   "country": "Australia",
+   "title": "Mid-Year Economic and Fiscal Outlook",
+   "impact": "low",
+   "forecast": null,
+   "previous": null,
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
   },
@@ -2165,7 +2187,7 @@
    "country": "United Kingdom",
    "title": "Construction Output m/m",
    "impact": "low",
-   "forecast": "-0.4%",
+   "forecast": "-0.3%",
    "previous": "0.8%",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -2198,7 +2220,7 @@
    "country": "United Kingdom",
    "title": "Industrial Production m/m",
    "impact": "low",
-   "forecast": "0.0%",
+   "forecast": "-0.1%",
    "previous": "0.3%",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -2209,7 +2231,7 @@
    "country": "United Kingdom",
    "title": "Manufacturing Production m/m",
    "impact": "low",
-   "forecast": "0.1%",
+   "forecast": "0.0%",
    "previous": "0.7%",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -2231,7 +2253,7 @@
    "country": "Euro area",
    "title": "Italian Industrial Production m/m",
    "impact": "low",
-   "forecast": "-0.3%",
+   "forecast": "-0.2%",
    "previous": "1.2%",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
