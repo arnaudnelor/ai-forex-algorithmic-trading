@@ -1,11 +1,23 @@
 {
- "generated_at": "2026-12-07T08:17:06.022Z",
+ "generated_at": "2026-12-07T10:34:11.473Z",
  "alerts": [
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
+   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+   "instruments": [
+    "GBPUSD",
+    "EURGBP",
+    "GBPJPY",
+    "IDX_FTSE"
+   ]
+  },
   {
    "kind": "news",
    "severity": "critical",
-   "title": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus",
-   "detail": "Yahoo Finance (headlines) · https://stocktwits.com/news-articles/markets/equity/dow-nasdaq-sp500-futures-slip-fed-nvidia-23-hour-trading/cN5WPeeR9tL?.tsrc=rss",
+   "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates",
+   "detail": "CNBC (top news) · https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
    "instruments": [
     "EURUSD",
     "USDJPY",
