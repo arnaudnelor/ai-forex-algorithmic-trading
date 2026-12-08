@@ -1,26 +1,28 @@
 {
- "generated_at": "2026-12-08T12:24:38.019Z",
+ "generated_at": "2026-12-08T20:29:10.588Z",
  "alerts": [
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
+   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
+   "instruments": [
+    "BA"
+   ]
+  },
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Anthropic to stop users from developing new or improved code-breaking methods",
+   "detail": "Investing.com (news) · https://www.investing.com/news/stock-market-news/us-national-security-agency-says-it-is-collaborating-with-ai-companies-to-defend-against-foreign-spies-5074203",
+   "instruments": []
+  },
   {
    "kind": "central_bank",
    "severity": "warning",
    "title": "Philip R. Lane: Interview with Le Monde",
    "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
    "instruments": []
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
-   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
-   "instruments": [
-    "IDX_GSPC",
-    "IDX_NDX",
-    "IDX_DJI",
-    "ES",
-    "NQ",
-    "LLY"
-   ]
   }
  ]
 }

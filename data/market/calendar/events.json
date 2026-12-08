@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T12:24:38.019Z",
+ "updated": "2026-12-08T20:29:10.588Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
    "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
    "ok": true,
-   "events": 104
+   "events": 105
   },
   {
    "url": "https://nfs.faireconomy.media/ff_calendar_nextweek.json",
@@ -1643,13 +1643,24 @@
    "source": "Forex Factory weekly calendar (faireconomy.media)"
   },
   {
+   "date": "2026-12-08T13:14:00.000Z",
+   "currency": "USD",
+   "country": "United States",
+   "title": "ADP Weekly Employment Change",
+   "impact": "low",
+   "forecast": null,
+   "previous": "21.0K",
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
    "date": "2026-12-08T13:15:00.000Z",
    "currency": "USD",
    "country": "United States",
    "title": "ADP Weekly Employment Change",
    "impact": "low",
    "forecast": null,
-   "previous": null,
+   "previous": "16.5K",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
   },
@@ -1705,6 +1716,17 @@
    "impact": "low",
    "forecast": "-119.3B",
    "previous": "-105.0B",
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
+   "date": "2026-12-08T14:30:00.000Z",
+   "currency": "USD",
+   "country": "United States",
+   "title": "Treasury Sec Bessent Speaks",
+   "impact": "medium",
+   "forecast": null,
+   "previous": null,
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
   },
@@ -1912,7 +1934,7 @@
    "country": "United States",
    "title": "Crude Oil Inventories",
    "impact": "low",
-   "forecast": null,
+   "forecast": "1.5M",
    "previous": "3.3M",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
