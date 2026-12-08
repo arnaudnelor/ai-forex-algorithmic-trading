@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-08T00:49:52.739Z",
+ "generated_at": "2026-12-08T07:44:31.508Z",
  "alerts": [
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Philip R. Lane: Interview with Le Monde",
+   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+   "instruments": []
+  },
   {
    "kind": "news",
    "severity": "critical",

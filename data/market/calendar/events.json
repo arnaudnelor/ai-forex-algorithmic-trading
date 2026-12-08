@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-08T00:49:52.739Z",
+ "updated": "2026-12-08T07:44:31.508Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
-  {
-   "url": "https://nfs.faireconomy.media/ff_calendar_nextweek.json",
-   "ok": false,
-   "error": "HTTP 404"
-  },
   {
    "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
    "ok": true,
    "events": 104
+  },
+  {
+   "url": "https://nfs.faireconomy.media/ff_calendar_nextweek.json",
+   "ok": false,
+   "error": "HTTP 404"
   }
  ],
  "events": [
@@ -1474,6 +1474,28 @@
    "impact": "low",
    "forecast": null,
    "previous": "-15",
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
+   "date": "2026-12-08T02:30:00.000Z",
+   "currency": "CNY",
+   "country": "China",
+   "title": "Trade Balance",
+   "impact": "low",
+   "forecast": "810B",
+   "previous": "713B",
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
+   "date": "2026-12-08T02:30:00.000Z",
+   "currency": "CNY",
+   "country": "China",
+   "title": "USD-Denominated Trade Balance",
+   "impact": "low",
+   "forecast": "120.4B",
+   "previous": "105.3B",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
   },
