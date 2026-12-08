@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T07:44:31.508Z",
+ "generated_at": "2026-12-08T12:24:38.019Z",
  "alerts": [
   {
    "kind": "central_bank",
@@ -20,18 +20,6 @@
     "ES",
     "NQ",
     "LLY"
-   ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
-   "instruments": [
-    "GBPUSD",
-    "EURGBP",
-    "GBPJPY",
-    "IDX_FTSE"
    ]
   }
  ]

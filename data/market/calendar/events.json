@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:44:31.508Z",
+ "updated": "2026-12-08T12:24:38.019Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
@@ -1606,6 +1606,17 @@
    "impact": "low",
    "forecast": "-6.4B",
    "previous": "-7.3B",
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
+   "date": "2026-12-08T10:02:00.000Z",
+   "currency": "GBP",
+   "country": "United Kingdom",
+   "title": "10-y Bond Auction",
+   "impact": "low",
+   "forecast": null,
+   "previous": "5.27|3.4",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
   },
