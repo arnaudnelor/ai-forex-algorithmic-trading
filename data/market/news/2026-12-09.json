@@ -135,6 +135,483 @@
    "source": "Investing.com (news)",
    "sourceId": "investing",
    "tier": "aggregator"
+  },
+  {
+   "title": "My brother stole $550,000 from our dying mother in hospital &#x2014; right in front of me. Don&#x2019;t let this happen to you.",
+   "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+   "published": "2026-12-09T00:31:00.000Z",
+   "description": "&#x201c;He was with a man in a black suit, asking her to sign a document.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+   "link": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+   "published": "2026-12-09T00:43:18.000Z",
+   "description": "The chatbot created \"lengthy narratives depicting Van Rootselaar committing mass shootings in school settings,\" the filing said.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Lululemon is staring down yet another reset: &#x2018;Our beloved icons became stale&#x2019;",
+   "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+   "published": "2026-12-09T01:03:00.000Z",
+   "description": "The yoga-wear maker trimmed its full-year forecast, citing &#x201c;softer sales trends during the Cyber Five period.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;We live on a pension and Social Security&#x2019;: My wife and I are financially secure, but we&#x2019;re afraid to touch our nest egg. What&#x2019;s wrong with us?",
+   "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+   "published": "2026-12-09T02:15:00.000Z",
+   "description": "&#x201c;Combined, our accounts generate about $4,000 a month in bond and money-market interest.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "published": "2026-12-09T02:19:47.000Z",
+   "description": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "China secretly tries seismologist ahead of Trump, Xi meeting: Reuters",
+   "link": "https://www.cnbc.com/2026/12/09/china-us-seismologist-trump-xi-meeting-.html",
+   "published": "2026-12-09T02:25:49.000Z",
+   "description": "China has put an American seismologist on trial despite U.S. requests for his release, an apparent rebuff to Trump ahead of the Xi meeting.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+   "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+   "published": "2026-12-09T02:30:00.000Z",
+   "description": "&#x201c;Between my pension and Social Security, we have an income of about $7,600 a month.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms",
+   "link": "https://finance.yahoo.com/energy/articles/morgan-stanley-cuts-brent-crude-025415919.html?.tsrc=rss",
+   "published": "2026-12-09T02:54:15.000Z",
+   "description": "Morgan Stanley trimmed its price outlook for Brent crude by $5 a barrel for the first quarter, citing a probable return to global surplus next year.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "59% of Stocks Now Beat the S&P 500. Is Mag7 Dominance Over?",
+   "link": "https://beincrypto.com/sp-500-market-breadth-turns-positive/?.tsrc=rss",
+   "published": "2026-12-09T03:00:00.000Z",
+   "description": "S&P 500 breadth turns positive as 59% of stocks beat the index. See why 1973 and 2000 complicate the signal.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+   "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+   "published": "2026-12-09T03:01:08.000Z",
+   "description": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Kevin Warsh’s Longtime Partner Stanley Druckenmiller Said Paul Volcker’s Rate Hikes Gave America ’20 Years of Prosperity.’ The Fed Is Set to Raise Rates Tomorrow. Here’s What Volcker’s Hikes Did to a 66-Year-Old With $500,000 in Stocks",
+   "link": "https://247wallst.com/investing/2026/12/08/kevin-warshs-longtime-partner-stanley-druckenmiller-said-paul-volckers-rate-hikes-gave-america-20-years-of-prosperity-the-fed-is-set-to-raise-rates-tomorrow-heres-what-volckers-hikes-did/?.tsrc=rss",
+   "published": "2026-12-09T03:13:00.000Z",
+   "description": "The Federal Reserve is expected to raise rates Wednesday, days after a report of job losses. It has done that twice in 94 rate hikes since 1982. Stanley Druckenmiller, Fed Chair Kevin Warsh's longtime partner, calls Paul Volcker his favorite central banker. Here's what Volcker's hikes did to a 66-year-old with $500,000 in stocks.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+   "published": "2026-12-09T03:15:59.000Z",
+   "description": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+   "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+   "published": "2026-12-09T03:22:14.000Z",
+   "description": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout",
+   "link": "https://beincrypto.com/arthur-hayes-bitcoin-ai-fed-bailout/?.tsrc=rss",
+   "published": "2026-12-09T03:30:00.000Z",
+   "description": "Arthur Hayes says AI labs fanned Bitcoin's panic to win a bailout. His rebound case now faces an expected Fed hike.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-steadies-47k-fed-rate-034437983.html?.tsrc=rss",
+   "published": "2026-12-09T03:44:37.000Z",
+   "description": "Investing.com-- Bitcoin steadied from recent swings on Wednesday, with focus squarely on the conclusion of the Federal Reserve’s meeting, where the central bank is widely expected to hike interest rates.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Robinhood Brings Crypto Perpetual Futures To US Users With Up To 10X Bitcoin And Ethereum Leverage Limit",
+   "link": "https://stocktwits.com/news-articles/markets/equity/hood-stock-robinhood-crypto-perpetual-futures-us-launch-bitcoin/cN5j1f4R9vB?.tsrc=rss",
+   "published": "2026-12-09T03:45:39.000Z",
+   "description": "The launch comes 10 weeks after Robinhood introduced the product at its HOOD Summit in Houston in September.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’",
+   "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-slip-ahead-of-fed-rate-decision-trump-demands-lowest-interest-rate-of-any-country/cN5j1SYR9va?.tsrc=rss",
+   "published": "2026-12-09T03:52:53.000Z",
+   "description": "The biggest catalyst this week for markets is the Federal Reserve’s policy decision, expected on Wednesday, as markets widely anticipate a 25 bps rate hike.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Surging dollar hits lucrative carry trades",
+   "link": "https://www.ft.com/content/b86fb1a2-f147-4a71-8da1-8376b93f8bc5?syn-25a6b1a6=1",
+   "published": "2026-12-09T04:00:02.000Z",
+   "description": "Growing expectations of US interest rate rises have increased appeal of greenback and weighed on emerging market and commodity currencies",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000",
+   "link": "https://beincrypto.com/bitcoin-accumulation-phase-whales-48000/?.tsrc=rss",
+   "published": "2026-12-09T04:03:00.000Z",
+   "description": "Bitcoin accumulation is back in focus as whales stack coins, but last week's exchange deposits complicate the signal.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+   "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
+   "published": "2026-12-09T04:05:55.000Z",
+   "description": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "How to stop money anxiety from ruining your holidays",
+   "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+   "published": "2026-12-09T04:08:00.000Z",
+   "description": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+   "link": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
+   "published": "2026-12-09T04:12:45.000Z",
+   "description": "Multiple Megaspeed executives were reportedly in contact with China’s top spy agency as U.S. prosecutors brought chip-diversion charges.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "3 Australian Growth Stocks To Watch With Up To 68% Earnings Growth",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-australian-growth-stocks-watch-042554315.html?.tsrc=rss",
+   "published": "2026-12-09T04:25:54.000Z",
+   "description": "Australian central bank policy has stayed relatively steady while peers like New Zealand and the US lift rates again, which keeps investors guessing about where growth will come from next. One answer sits with home grown businesses where founders and executives still own a large slice of the shares. This article highlights three Australian stocks with high insider ownership that may appeal to investors focused on long term growth. The three stocks highlighted here offer a compelling starting...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "S&P 500 2027 Outlook: Morgan Stanley Sees 8,700, Wells Fargo Says Earnings Must Justify Stock Valuations",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-2027-outlook-morgan-stanley-sees-8-700-wells-fargo-says-earnings-must-justify-stock-valuations/cN5jjZTR9vg?.tsrc=rss",
+   "published": "2026-12-09T04:32:11.000Z",
+   "description": "Morgan Stanley's chief investment officer and chief U.S. equity strategist Mike Wilson believes that a new cyclical bull market began in November, setting it up for a “powerful move” either at the end of 2026 or early 2027.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Asian stocks fall despite a rebound in technology shares on Wall Street",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-despite-rebound-043417214.html?.tsrc=rss",
+   "published": "2026-12-09T04:34:17.000Z",
+   "description": "HONG KONG (AP) — Asian shares fell Wednesday despite a rebound in technology shares on Wall Street, while U. Japan’s benchmark Nikkei 225 lost 1.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About Where the S&P 500 Is Headed Next",
+   "link": "https://www.fool.com/investing/2026/12/08/the-stock-market-just-flashed-a-warning-for-only-the-6th-time-in-156-years-and-history-is-clear-about-where-the-s-and-p-500-is-headed-next/?.tsrc=rss",
+   "published": "2026-12-09T04:35:01.000Z",
+   "description": "The Shiller P/E ratio is flashing a rare warning, but the smartest move for investors may not be what history initially suggests.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+   "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+   "published": "2026-12-09T04:59:38.000Z",
+   "description": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "SLB Wins Contracts for Chevron’s Venezuela Oil Drilling Expansion",
+   "link": "https://finance.yahoo.com/energy/articles/slb-wins-contracts-chevron-venezuela-050000710.html?.tsrc=rss",
+   "published": "2026-12-09T05:00:00.000Z",
+   "description": "SLB has secured three-year drilling contracts across three Venezuelan oil assets as Chevron prepares to expand its operations in the sanctions-hit country.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "High energy costs weigh on British cement and chemicals manufacturers",
+   "link": "https://www.ft.com/content/3d9bfb16-fab1-465a-b06f-94378317f2c9?syn-25a6b1a6=1",
+   "published": "2026-12-09T05:00:05.000Z",
+   "description": "Output declined by 21% in the five years to September 2026 due to plant closures and cuts in production",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Polymarket’s $1bn fundraising held up as investors fret over political backlash",
+   "link": "https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1",
+   "published": "2026-12-09T05:00:06.000Z",
+   "description": "The prediction market operator has fallen behind rival Kalshi while US Democrats have promised to crack down on the sector",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "The shrinking UK stock market is doing its job",
+   "link": "https://www.ft.com/content/d6b2311a-aafb-4e6d-a596-407183ffa393",
+   "published": "2026-12-09T05:00:13.000Z",
+   "description": "Do we really need further regulatory changes that might be more profitable for market participants than end-investors?",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
+   "link": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
+   "published": "2026-12-09T05:00:13.000Z",
+   "description": "Cryptocurrency’s sharp decline is squeezing the company’s balance sheet and has triggered multiple margin calls",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Scotland’s oil and gas specialists turn to defence as North Sea dries up",
+   "link": "https://www.ft.com/content/465aa0ac-9fb2-4338-9742-a63be7515b94?syn-25a6b1a6=1",
+   "published": "2026-12-09T05:00:24.000Z",
+   "description": "Industry in Aberdeen has never recovered from an oil price slump in 2014",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Citi sharply lowers target for this key AI-trade-driven index — and it still offers over 40% upside",
+   "link": "https://www.cnbc.com/2026/12/09/citi-kospi-target-ai-chips.html",
+   "published": "2026-12-09T05:04:21.000Z",
+   "description": "The bank now expects Kospi to reach 7,500 next year, sharply lower than its estimates for 2026 at 10,000.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention",
+   "link": "https://beincrypto.com/blackrock-bitcoin-etf-quantum-risk/?.tsrc=rss",
+   "published": "2026-12-09T05:10:00.000Z",
+   "description": "The BlackRock Bitcoin ETF filing warns of quantum risks that its finance chief did not mention in a CNBC interview.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin's Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash",
+   "link": "https://beincrypto.com/bitcoin-holders-who-sold-the-crash/?.tsrc=rss",
+   "published": "2026-12-09T05:12:10.000Z",
+   "description": "Glassnode data shows which Bitcoin holders sold the crash and why recent buyers could now limit a price rebound.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+   "link": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+   "published": "2026-12-09T06:00:01.000Z",
+   "description": "From fiscal consolidation at home to a retreat from military aggression abroad, potential new leader Gadi Eisenkot's ambitions may clash with political reality.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "published": "2026-12-09T06:03:11.000Z",
+   "description": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
+   "link": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+   "published": "2026-12-09T06:07:01.000Z",
+   "description": "Traders looked ahead to the Federal Reserve's rate policy decision, due on Wednesday afternoon.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "How Investors May Respond To NovaGold Resources (TSX:NG) Full Donlin Ownership",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-novagold-resources-061542007.html?.tsrc=rss",
+   "published": "2026-12-09T06:15:42.000Z",
+   "description": "NovaGold Resources has recently filed new shelf registrations totaling about US$2.0b for more than 380,000,000 common shares, alongside the closure and withdrawal of older employee share plan related programs. The fresh capital raising capacity arrives just after NovaGold secured 100% ownership of Donlin Gold and installed a refreshed, highly experienced Board to oversee project development and governance. Attention now turns to how NovaGold Resources' investment narrative could be reshaped...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Asian currencies mixed as kiwi extends gains after RBNZ hike; yen weakens",
+   "link": "https://www.investing.com/news/forex-news/asian-currencies-hold-steady-kiwi-gains-after-rbnz-hike-5075297",
+   "published": "2026-12-09T06:16:46.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Exclusive-KKR, Blackstone lead race for Tepco assets in landmark foreign-backed power deal, people say",
+   "link": "https://www.investing.com/news/economy-news/exclusivekkr-blackstone-lead-race-for-tepco-assets-in-landmark-foreignbacked-power-deal-people-say-5075327",
+   "published": "2026-12-09T06:18:43.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "EU to propose diversification, trade strike-back tools to protect critical supplies",
+   "link": "https://www.investing.com/news/economic-indicators/eu-to-propose-diversification-trade-strikeback-tools-to-protect-critical-supplies-5075433",
+   "published": "2026-12-09T06:19:13.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Is Louisiana Pacific (LPX) Fully Valued On Its Leadership Change?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/louisiana-pacific-lpx-fully-valued-061916987.html?.tsrc=rss",
+   "published": "2026-12-09T06:19:16.000Z",
+   "description": "Leadership change puts Louisiana-Pacific stock in focus Louisiana-Pacific (LPX) has moved a key insider into a top commercial role, with Jeremy T. Sellers appointed Senior Vice President and Chief Commercial Officer effective December 1, 2026. Sellers steps into the position previously held by Craig M. Sichling after progressing through several senior sales roles at the building solutions group since 2024. Louisiana-Pacific shares trade at US$76.71 after easing 2.2% over the last day and 3.1%...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Japan protests US demands to fund nuclear reactors, mineral projects, FT reports",
+   "link": "https://www.investing.com/news/commodities-news/japan-protests-usdemands-to-fund-nuclear-reactors-mineral-projects-ft-reports-5075402",
+   "published": "2026-12-09T06:19:25.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Analysis-Yen’s quiet unraveling set to test Tokyo’s nerve",
+   "link": "https://www.investing.com/news/economy-news/analysisyens-quiet-unraveling-set-to-test-tokyos-nerve-5075440",
+   "published": "2026-12-09T06:19:38.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+   "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+   "published": "2026-12-09T06:24:15.000Z",
+   "description": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Wall Street sees the Fed walking a tightrope on rates after hikes",
+   "link": "https://www.investing.com/news/economy-news/wall-street-sees-the-fed-walking-a-tightrope-on-rates-after-hikes-5075437",
+   "published": "2026-12-09T06:24:23.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Indian court orders market regulator to share documents with Jane Street in manipulation case",
+   "link": "https://www.investing.com/news/stock-market-news/indian-court-orders-market-regulator-to-share-documents-with-jane-street-in-manipulation-case-5075451",
+   "published": "2026-12-09T06:24:42.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Does the Federal Reserve need a bigger balance sheet?",
+   "link": "https://www.ft.com/content/933374cc-c765-4413-85d4-3b54b65d9069?syn-25a6b1a6=1",
+   "published": "2026-12-09T06:30:03.000Z",
+   "description": "Plus, how not to shrink it",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Extra Space Storage CAO sells $910,633 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/extra-space-storage-cao-sells-910633-in-company-stock-93CH-5075458",
+   "published": "2026-12-09T06:30:54.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Lightspeed sells $158,556 in Netskope stock after distributions",
+   "link": "https://www.investing.com/news/insider-trading-news/lightspeed-sells-158556-in-netskope-stock-after-distributions-93CH-5075459",
+   "published": "2026-12-09T06:30:55.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Lightspeed sells $158,556 in Netskope stock",
+   "link": "https://www.investing.com/news/insider-trading-news/lightspeed-sells-158556-in-netskope-stock-93CH-5075460",
+   "published": "2026-12-09T06:31:01.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
   }
  ]
 }

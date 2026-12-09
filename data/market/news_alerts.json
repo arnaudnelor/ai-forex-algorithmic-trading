@@ -1,11 +1,28 @@
 {
- "generated_at": "2026-12-09T00:22:44.361Z",
+ "generated_at": "2026-12-09T06:47:03.976Z",
  "alerts": [
   {
    "kind": "news",
    "severity": "critical",
-   "title": "Investors are anxious ahead of the Federal Reserve&#x2019;s interest-rate decision. These charts show why.",
-   "detail": "MarketWatch (top stories) · https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
+   "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
+   "detail": "CNBC (top news) · https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+   "instruments": [
+    "EURUSD",
+    "USDJPY",
+    "GBPUSD",
+    "USDCAD",
+    "GC",
+    "IDX_GSPC",
+    "IDX_NDX",
+    "ZN",
+    "ES"
+   ]
+  },
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’",
+   "detail": "Yahoo Finance (headlines) · https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-slip-ahead-of-fed-rate-decision-trump-demands-lowest-interest-rate-of-any-country/cN5j1SYR9va?.tsrc=rss",
    "instruments": [
     "EURUSD",
     "USDJPY",
