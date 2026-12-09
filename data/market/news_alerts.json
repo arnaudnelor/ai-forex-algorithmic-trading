@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T13:43:42.570Z",
+ "generated_at": "2026-12-09T23:29:08.504Z",
  "alerts": [
   {
    "kind": "news",
    "severity": "critical",
-   "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
-   "detail": "CNBC (top news) · https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+   "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
+   "detail": "CNBC (top news) · https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
    "instruments": [
     "EURUSD",
     "USDJPY",
@@ -21,8 +21,8 @@
   {
    "kind": "news",
    "severity": "critical",
-   "title": "Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rate Hike Expectations Down",
-   "detail": "Yahoo Finance (headlines) · https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-recaptures-48-k-ahead-of-fed-decision-analyst-cautions-kevin-warsh-may-not-be-dovish-enough-to-bring-rate-hike-expectations-down/cN5jDgFR9wX?.tsrc=rss",
+   "title": "1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost",
+   "detail": "Yahoo Finance (headlines) · https://www.fool.com/coverage/stock-market-today/2026/12/09/1-crypto-market-today-dec-9-bitcoin-climbs-past-usd50-000-as-fed-raises-rates-and-wall-street-gets-a-major-crypto-policy-boost/?.tsrc=rss",
    "instruments": [
     "EURUSD",
     "USDJPY",
@@ -39,26 +39,8 @@
   {
    "kind": "news",
    "severity": "critical",
-   "title": "Born2trade's 2027 market outlook: S&P 500, Nasdaq 100, gold and USD/JPY",
-   "detail": "Yahoo Finance (headlines) · https://finance.yahoo.com/markets/stocks/articles/born2trades-2027-market-outlook-p-130200069.html?.tsrc=rss",
-   "instruments": [
-    "USDJPY",
-    "EURJPY",
-    "GBPJPY",
-    "AUDJPY",
-    "IDX_N225",
-    "6J",
-    "GC",
-    "IDX_GSPC",
-    "IDX_NDX",
-    "IDX_DJI"
-   ]
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "US Equity Futures Fall Pre-Bell as Traders Await Fed Rate Decision, Nvidia's Delayed Quarterly Report",
-   "detail": "Yahoo Finance (headlines) · https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-fall-pre-125526306.html?.tsrc=rss",
+   "title": "Bitcoin Slips Below $50,000 After Fed Raises Rates by a Quarter Point",
+   "detail": "Yahoo Finance (headlines) · https://www.cryptoprowl.com/releases/bitcoin-slips-below-50000-after-fed-raises-rates-by-a-quarter-point-8319?.tsrc=rss",
    "instruments": [
     "EURUSD",
     "USDJPY",
@@ -69,14 +51,14 @@
     "IDX_NDX",
     "ZN",
     "ES",
-    "NVDA"
+    "BTC"
    ]
   },
   {
    "kind": "news",
    "severity": "critical",
-   "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
-   "detail": "CNBC (top news) · https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
+   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+   "detail": "CNBC (top news) · https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
    "instruments": [
     "EURUSD",
     "USDJPY",
@@ -92,10 +74,98 @@
   {
    "kind": "news",
    "severity": "critical",
-   "title": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
-   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
+   "title": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
+   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html",
    "instruments": [
-    "BA"
+    "EURUSD",
+    "USDJPY",
+    "GBPUSD",
+    "USDCAD",
+    "GC",
+    "IDX_GSPC",
+    "IDX_NDX",
+    "ZN",
+    "ES"
+   ]
+  },
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+   "detail": "CNBC (top news) · https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
+   "instruments": [
+    "EURUSD",
+    "USDJPY",
+    "GBPUSD",
+    "USDCAD",
+    "GC",
+    "IDX_GSPC",
+    "IDX_NDX",
+    "ZN",
+    "ES"
+   ]
+  },
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Federal Reserve issues FOMC statement",
+   "detail": "Federal Reserve (press releases) · https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "instruments": [
+    "EURUSD",
+    "USDJPY",
+    "GBPUSD",
+    "USDCAD",
+    "GC",
+    "IDX_GSPC",
+    "IDX_NDX",
+    "ZN",
+    "ES"
+   ]
+  },
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "detail": "Federal Reserve (press releases) · https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "instruments": [
+    "EURUSD",
+    "USDJPY",
+    "GBPUSD",
+    "USDCAD",
+    "GC",
+    "IDX_GSPC",
+    "IDX_NDX",
+    "ZN",
+    "ES"
+   ]
+  },
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+   "instruments": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ]
+  },
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "First meeting of the Systemic Resilience Council",
+   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+   "instruments": []
+  },
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+   "detail": "Bank of Canada (press releases) · https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+   "instruments": [
+    "USDCAD",
+    "IDX_GSPTSE",
+    "6C"
    ]
   }
  ]

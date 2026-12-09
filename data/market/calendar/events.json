@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:43:42.570Z",
+ "updated": "2026-12-09T23:29:08.504Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
@@ -1901,7 +1901,7 @@
    "country": "United States",
    "title": "Existing Home Sales",
    "impact": "low",
-   "forecast": "3.65B",
+   "forecast": "3.65M",
    "previous": "3.75M",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
