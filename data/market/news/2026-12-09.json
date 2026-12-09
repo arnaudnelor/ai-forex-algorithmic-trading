@@ -612,6 +612,537 @@
    "source": "Investing.com (news)",
    "sourceId": "investing",
    "tier": "aggregator"
+  },
+  {
+   "title": "Hong Kong passes ‘game-changing’ tax cuts for asset managers",
+   "link": "https://www.ft.com/content/dc396c66-984d-45df-a325-ece36195aad9?syn-25a6b1a6=1",
+   "published": "2026-12-09T10:14:24.000Z",
+   "description": "Exemptions will make city’s levy for fund managers one of lowest globally",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
+   "link": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
+   "published": "2026-12-09T10:27:38.000Z",
+   "description": "The offer is part of a push to cut costs in Germany as Volkswagen faces fierce competition from Chinese carmakers and high production and energy costs.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Lagarde says digital euro will be ‘much better’ than stablecoins",
+   "link": "https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21?syn-25a6b1a6=1",
+   "published": "2026-12-09T10:53:45.000Z",
+   "description": "ECB chief stresses importance of digital currency for Eurozone ahead of expected deal between member states and European parliament",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Nvidia&#x2019;s delayed 10-Q is due today. Here&#x2019;s what&#x2019;s at stake.",
+   "link": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
+   "published": "2026-12-09T11:00:00.000Z",
+   "description": "If Nvidia misses the Wednesday deadline to file its 10-Q , the company will be found in noncompliance, an expert says",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Children with galactosemia saw gains from a potential treatment that fell short of FDA approval. Now they can't access it",
+   "link": "https://www.cnbc.com/2026/12/09/families-found-hope-in-a-rare-disease-drug-now-they-cant-access-it.html",
+   "published": "2026-12-09T11:00:01.000Z",
+   "description": "Families found hope in a rare disease treatment. But after the FDA rejected the drug over trial concerns, families lost access to it.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+   "link": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+   "published": "2026-12-09T11:06:49.000Z",
+   "description": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "published": "2026-12-09T11:15:00.000Z",
+   "description": "&#x201c;This is a luxury problem, I know, but I don&#x2019;t want to blow this opportunity.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Cybersecurity stocks are having a banner year. Here&#x2019;s why Michael Burry is betting against two of the biggest winners.",
+   "link": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
+   "published": "2026-12-09T11:24:00.000Z",
+   "description": "The famed investor says postquantum fears may not be so great for cybersecurity stocks either.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
+   "link": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
+   "published": "2026-12-09T12:00:02.000Z",
+   "description": "In the 10 weeks since President Trump hosted a lunch for leaders in AI, the regulatory outlook for those in attendance has dramatically stiffened.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+   "link": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
+   "published": "2026-12-09T12:00:02.000Z",
+   "description": "Mortgage rates moved higher again last week, but demand held steady. Refinance demand did rise week-to-week, but is still around a historically low level.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "My husband&#x2019;s family cut us out of his grandmother&#x2019;s will and ghosted us. How can we get justice?",
+   "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+   "published": "2026-12-09T12:15:00.000Z",
+   "description": "&#x201c;We tried emailing his uncle to ask why we didn&#x2019;t get our money, but he won&#x2019;t call or email us back.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Options traders see historic earnings move for this Nvidia-linked giant",
+   "link": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
+   "published": "2026-12-09T12:21:29.000Z",
+   "description": "Oracle options are implying an historically large move when it reports next week",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+   "link": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
+   "published": "2026-12-09T12:23:48.000Z",
+   "description": "AI is accelerating cyberattacks and wealthy households are not prepared for it.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Why the Dow and S&P 500 are on &#x2018;death cross&#x2019; watch on Fed decision day",
+   "link": "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e?mod=mw_rss_topstories",
+   "published": "2026-12-09T12:27:00.000Z",
+   "description": "Plus, why Michael Burry is betting against two cybersecurity winners and what it could cost to pay off a $300,000 mortgage with an inherited IRA.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+   "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+   "published": "2026-12-09T12:28:00.000Z",
+   "description": "S&P 500&#x2019;s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Apollo puts John Zito in pole position to succeed Marc Rowan as CEO",
+   "link": "https://www.ft.com/content/eb78c7a1-2c1e-4ca9-9e59-a1c64db8d0a5?syn-25a6b1a6=1",
+   "published": "2026-12-09T12:37:37.000Z",
+   "description": "Move comes with shake-up of executive pay structure using all-or-nothing milestones",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "French biotech Inventiva stock falls 86% after liver disease trial setback",
+   "link": "https://www.cnbc.com/2026/12/09/inventiva-stock-mash-trial-biotech.html",
+   "published": "2026-12-09T12:44:52.000Z",
+   "description": "Inventiva delayed Phase 3 results for its liver drug lanifibranor beyond the fourth quarter after noting that biopsy readings could not be reliably interpreted.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Melrose in talks over £8.8bn private equity takeover",
+   "link": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1",
+   "published": "2026-12-09T12:45:53.000Z",
+   "description": "Shares in FTSE 100 aerospace company surge more than 20% after approach from Advent and Bain",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Robinhood has plunged 40% in three months. Why Piper Sandler thinks the sell-off is overdone",
+   "link": "https://www.cnbc.com/2026/12/09/robinhood-stock-piper-sandler-selloff.html",
+   "published": "2026-12-09T12:48:12.000Z",
+   "description": "Piper Sandler kept Robinhood overweight and cut its target to $110, still implying nearly 59% upside from Tuesday's $69.38 close.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Lululemon says it will exit footwear category, reports declining sales",
+   "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+   "published": "2026-12-09T12:51:21.000Z",
+   "description": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
+   "link": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+   "published": "2026-12-09T12:52:46.000Z",
+   "description": "Moody’s recently lowered its outlook on Stellantis’ bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "What Has Comcast Stopped Telling Shareholders?",
+   "link": "https://www.trefis.com/stock/cmcsa/articles/632479/what-has-comcast-stopped-telling-shareholders/2026-12-09?.tsrc=rss",
+   "published": "2026-12-09T12:52:59.000Z",
+   "description": "Comcast stock trades at about 9 times the company's earnings over the past year, against 22 times for the S&P 500. At that price, an owner should know what the money buys. Management used to sell Comcast as one integrated media company, and now it makes the case for two. What does that change mean for someone holding the shares.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock Futures Fall Ahead of Fed Policy Decision",
+   "link": "https://finance.yahoo.com/economy/policy/articles/stock-futures-fall-ahead-fed-125304741.html?.tsrc=rss",
+   "published": "2026-12-09T12:53:04.000Z",
+   "description": "US equity futures were trending lower on Wednesday as traders awaited a key policy decision by the F",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "US tech stocks under pressure ahead of Fed decision",
+   "link": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+   "published": "2026-12-09T12:53:51.000Z",
+   "description": "Nasdaq futures fall as investors await deadline for Nvidia’s delayed quarterly report",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "$10,000 In Amazon Became $4.9 Million. Could You Hold?",
+   "link": "https://www.trefis.com/stock/amzn/articles/631210/10-000-in-amazon-became-4-9-million-could-you-hold/2026-12-09?.tsrc=rss",
+   "published": "2026-12-09T12:55:05.000Z",
+   "description": "Today's big story: Fed Hike, Shutdown Risk: Last Time, Stocks Fell 8.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "US Equity Futures Fall Pre-Bell as Traders Await Fed Rate Decision, Nvidia's Delayed Quarterly Report",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-fall-pre-125526306.html?.tsrc=rss",
+   "published": "2026-12-09T12:55:26.000Z",
+   "description": "US equity futures were lower pre-bell Wednesday as traders awaited the interest rate decision from t",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The surprise loser of the Nvidia scandal could be Europe&#x2019;s most valuable company",
+   "link": "https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories",
+   "published": "2026-12-09T12:56:00.000Z",
+   "description": "The Dutch government has pushed against Washington for its MATCH Act, which pushes allies to align their export controls with the U.S.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Microsoft security chief says frontier AI labs won&#x2019;t win the cybersecurity battle",
+   "link": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
+   "published": "2026-12-09T12:57:00.000Z",
+   "description": "Frontier artificial-intelligence labs aren&#x2019;t going to win on cybersecurity, according to Microsoft&#x2019;s top cybersecurity official, because they lack the understanding and ability to fully protect corporate networks.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "The Open Question Under Okta Stock's Big Run",
+   "link": "https://www.trefis.com/stock/okta/articles/632503/the-open-question-under-okta-stock-s-big-run/2026-12-09?.tsrc=rss",
+   "published": "2026-12-09T12:59:21.000Z",
+   "description": "Okta stock has gained about 160% over the past year, against about 7% for the S&P 500. The company sells software that controls who and what can get into a business's systems, and its sales have grown at a far steadier pace than its stock. Whether that growth can speed up is not yet settled.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Washington needs to restrict imports of Chinese tech products &#x2014; to help American companies succeed",
+   "link": "https://www.marketwatch.com/story/washington-needs-to-restrict-imports-of-chinese-tech-products-to-help-american-companies-succeed-dfb6f384?mod=mw_rss_topstories",
+   "published": "2026-12-09T13:00:00.000Z",
+   "description": "FCC chairman to discuss agency&#x2019;s new national security mandate today.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Crossroads Gold Completes First Drilling at Steiglitz in 16 Years and Applies for 89km2 Rocky Point Exploration Licence in Victoria, Australia",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/crossroads-gold-completes-first-drilling-130000963.html?.tsrc=rss",
+   "published": "2026-12-09T13:00:00.000Z",
+   "description": "HighlightsCompletes three reverse circulation (\"RC\") drillholes totalling 431 metres at the Steiglitz Gold Project in Victoria, Australia, the first drilling in 16 years since 2010Drillholes tested the Hanover No. 1 and Hanover No. 2 prospects along the Hanover Fault Zone, where the Company's soil sampling returned gold-in-soil values of up to 4.5 g/t goldHistorical records indicate that Steiglitz produced approximately 250,000 ounces of gold at an estimated average recovered grade of 38 g/t Au,",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Sonoro Drills 8.40 g/t Au over 27.50 Meters, including 48.85 g/t Au over 4 Meters at Newly Acquired Diana Concession",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/sonoro-drills-8-40-g-130000198.html?.tsrc=rss",
+   "published": "2026-12-09T13:00:00.000Z",
+   "description": "VANCOUVER, Canada, Dec. 09, 2026 (GLOBE NEWSWIRE) -- Sonoro Gold Corp. (TSXV: SGO | OTCQB: SMOFF | FRA: 23SP) (“Sonoro” or the “Company”) is pleased to announce assay results from six metallurgical diamond core holes (SCD049 to SCD-054; 578.85 m) completed at the Company’s flagship Cerro Caliche gold project in Sonora, Mexico. Drilling was completed across the El Bellotoso Plateau, including at the newly acquired Diana concession in the north and at the El Rincón mineralized zone in the south. E",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Olenox Surpasses 110 BTC in Cumulative Reported Production as Mining Operations Sustain Improved Performance",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/olenox-surpasses-110-btc-cumulative-130000702.html?.tsrc=rss",
+   "published": "2026-12-09T13:00:00.000Z",
+   "description": "99 BTC in November, bringing cumulative reported production from May through November to 110.34 BTC, while uptime holds at 75% and operational hashrate remains at 1.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Was Satoshi Nakamoto Active in Recent Days? The Claims Behind the Speculation",
+   "link": "https://beincrypto.com/satoshi-nakamoto-reappear-bitcoin-quantum-debate/?.tsrc=rss",
+   "published": "2026-12-09T13:00:00.000Z",
+   "description": "Did Satoshi Nakamoto reappear amid Bitcoin's quantum debate? Here is what the latest claims and on-chain data show.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "How Stocks Tend to Perform Ahead of Triple-Witching Fridays",
+   "link": "https://finance.yahoo.com/markets/options/articles/stocks-tend-perform-ahead-triple-130008560.html?.tsrc=rss",
+   "published": "2026-12-09T13:00:08.000Z",
+   "description": "Wednesday has been the volatile day with a high standard deviation",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "These 7 Stocks Are Analyst Favorites For Magnificent Earnings Growth; Garmin Sees Momentum",
+   "link": "https://finance.yahoo.com/m/2b47c372-177e-3051-aa01-406a8d82b220/these-7-stocks-are-analyst.html?.tsrc=rss",
+   "published": "2026-12-09T13:00:21.000Z",
+   "description": "Among the best stocks in earnings performance, highly rated Eli Lilly is in a buy zone.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Was CrowdStrike Stock's Rise The Company Or Its Industry?",
+   "link": "https://www.trefis.com/stock/crwd/articles/632508/was-crowdstrike-stock-s-rise-the-company-or-its-industry/2026-12-09?.tsrc=rss",
+   "published": "2026-12-09T13:01:27.000Z",
+   "description": "Over the five years to Tuesday's close, one stock did better than 71 of the 74 companies in its industry that traded for the whole stretch. That stock is CrowdStrike (CRWD), the security software company, which sits in the systems software industry. If you own it, one question tells you what your gain really rests on. Was it the industry, or the company.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Born2trade's 2027 market outlook: S&P 500, Nasdaq 100, gold and USD/JPY",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/born2trades-2027-market-outlook-p-130200069.html?.tsrc=rss",
+   "published": "2026-12-09T13:02:00.000Z",
+   "description": "The broker warns of flash-crash risk and sees downside scenarios of 50% or more for US indices.Ebene, Mauritius, Dec. 09, 2026 (GLOBE NEWSWIRE) -- International broker Born2trade has published its 2027 market outlook: five predictions and a range map for four key instruments. Born2trade's scenario ranges for 2027 are 3,000 – 8,500 points for the S&P 500, 10,000 – 35,000 for the Nasdaq 100, $1,500 to $6,000 an ounce for gold, and 125 – 170 for USD/JPY. Its key call is a 20 – 30% stronger Japanese",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
+   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+   "published": "2026-12-09T13:05:01.000Z",
+   "description": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rate Hike Expectations Down",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-recaptures-48-k-ahead-of-fed-decision-analyst-cautions-kevin-warsh-may-not-be-dovish-enough-to-bring-rate-hike-expectations-down/cN5jDgFR9wX?.tsrc=rss",
+   "published": "2026-12-09T13:08:54.000Z",
+   "description": "Crypto Analyst Ted Pillows warned that Warsh may not sound dovish enough to ease market concerns, potentially triggering another decline in stocks.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why this investment could be a 'safe harbor'",
+   "link": "https://www.cnbc.com/2026/12/09/why-this-investment-could-be-a-safe-harbor.html",
+   "published": "2026-12-09T13:11:06.000Z",
+   "description": "Healthcare real estate is seeing a new wave of investment, as vacancies drop and demand rises.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stock Market Today: Dow Dips Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-dips.html?.tsrc=rss",
+   "published": "2026-12-09T13:11:54.000Z",
+   "description": "The Dow Jones index falls Wednesday ahead of the Fed's rate decision and Warsh's comments. Nvidia's 10-Q report is due today.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Vanguard Research Says: These 3 Risks Are the Biggest Threats to AI Stocks. Here's 1 Way to Protect Your Money.",
+   "link": "https://www.fool.com/investing/2026/12/09/vanguard-research-says-these-3-risks-are-the-biggest-threats-to-ai-stocks-here-s-1-way-to-protect-your-money/?.tsrc=rss",
+   "published": "2026-12-09T13:12:01.000Z",
+   "description": "America’s leading AI companies might not be the biggest winners of the future AI economy.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "US Stock Market Today: S&P 500 Futures Slip As Traders Brace For Fed Hike",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131335723.html?.tsrc=rss",
+   "published": "2026-12-09T13:13:35.000Z",
+   "description": "The Morning Bull - US Market Morning Update Wednesday, Dec, 9 2026 US stocks are set for a softer open as investors focus squarely on the Federal Reserve decision tonight. Futures pricing and higher volatility point to a cautious mood, with rate expectations steering almost every pre market move. The consensus calls for a 25 basis point increase in the federal funds rate to 4.25%. The 10 year Treasury yield around 5.01% on December 8 keeps financial conditions tight and reinforces the idea...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron & more",
+   "link": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-09T13:21:02.000Z",
+   "description": "Follow along as CNBC covers the biggest stock market moves of the day.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Oil little changed as US stock builds offset Hormuz shipping risks",
+   "link": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188",
+   "published": "2026-12-09T13:24:58.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
+   "link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+   "published": "2026-12-09T13:25:39.000Z",
+   "description": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Which memory stocks have the strongest technical and fundamental setup for 2027?",
+   "link": "https://www.investing.com/news/stock-market-news/which-memory-stocks-have-the-strongest-technical-and-fundamental-setup-for-2027-93CH-5076498",
+   "published": "2026-12-09T13:26:14.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "This biotech&#x2019;s stock is rallying as rival delays clinical-trial results for liver-disease drug",
+   "link": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
+   "published": "2026-12-09T13:27:00.000Z",
+   "description": "Madrigal&#x2019;s shares were up after a French biotech pushed back the release of the Phase 3 results for its experimental MASH drug.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Anthropic's Claude Is Close to Making a Major Cryptography Breakthrough. Here's What Crypto Investors Need to Know.",
+   "link": "https://www.fool.com/investing/2026/12/09/anthropics-claude-is-close-to-making-a-major-cryptography-breakthrough-heres-what-crypto-investors-need-to-know/?.tsrc=rss",
+   "published": "2026-12-09T13:28:01.000Z",
+   "description": "Anthropic's AI is seriously disrupting the world of cryptography, and with it, the cryptocurrency market.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why is Coinbase stock rallying today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-coinbase-stock-rallying-today-93CH-5076499",
+   "published": "2026-12-09T13:28:48.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Citi’s medtech reset: 2 upgrades, 2 downgrades and 2 top picks for 2027",
+   "link": "https://www.investing.com/news/stock-market-news/citis-medtech-reset-2-upgrades-2-downgrades-and-2-top-picks-for-2027-5076500",
+   "published": "2026-12-09T13:29:16.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Cango director sells $0 in shares after option exercise",
+   "link": "https://www.investing.com/news/insider-trading-news/cango-director-sells-0-in-shares-after-option-exercise-93CH-5076509",
+   "published": "2026-12-09T13:30:52.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Newell Brands officer sells $492,557 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/newell-brands-officer-sells-492557-in-common-stock-93CH-5076512",
+   "published": "2026-12-09T13:31:09.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Truist starts Oracle at Buy, says shares ’too cheap to ignore’",
+   "link": "https://www.investing.com/news/stock-market-news/truist-starts-oracle-at-buy-says-shares-too-cheap-to-ignore-5076530",
+   "published": "2026-12-09T13:33:54.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "European shares tread water ahead of Fed dot-plot and ECB’s comments",
+   "link": "https://www.investing.com/news/stock-market-news/european-shares-tread-water-ahead-of-fed-dotplot-and-ecbs-comments-5075560",
+   "published": "2026-12-09T13:34:42.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Truist reiterates Buy on Huron Consulting stock, keeps $220 target",
+   "link": "https://www.investing.com/news/analyst-ratings/truist-reiterates-buy-on-huron-consulting-stock-keeps-220-target-93CH-5076535",
+   "published": "2026-12-09T13:34:53.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "NVIDIA stock gets Buy rating, $180 target from Canaccord on valuation",
+   "link": "https://www.investing.com/news/analyst-ratings/nvidia-stock-gets-buy-rating-180-target-from-canaccord-on-valuation-93CH-5076536",
+   "published": "2026-12-09T13:35:02.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+   "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+   "published": "2026-12-09T13:41:58.000Z",
+   "description": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T06:47:03.976Z",
+ "generated_at": "2026-12-09T13:43:42.570Z",
  "alerts": [
   {
    "kind": "news",
@@ -21,8 +21,8 @@
   {
    "kind": "news",
    "severity": "critical",
-   "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’",
-   "detail": "Yahoo Finance (headlines) · https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-slip-ahead-of-fed-rate-decision-trump-demands-lowest-interest-rate-of-any-country/cN5j1SYR9va?.tsrc=rss",
+   "title": "Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rate Hike Expectations Down",
+   "detail": "Yahoo Finance (headlines) · https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-recaptures-48-k-ahead-of-fed-decision-analyst-cautions-kevin-warsh-may-not-be-dovish-enough-to-bring-rate-hike-expectations-down/cN5jDgFR9wX?.tsrc=rss",
    "instruments": [
     "EURUSD",
     "USDJPY",
@@ -33,7 +33,60 @@
     "IDX_NDX",
     "ZN",
     "ES",
+    "BTC"
+   ]
+  },
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Born2trade's 2027 market outlook: S&P 500, Nasdaq 100, gold and USD/JPY",
+   "detail": "Yahoo Finance (headlines) · https://finance.yahoo.com/markets/stocks/articles/born2trades-2027-market-outlook-p-130200069.html?.tsrc=rss",
+   "instruments": [
+    "USDJPY",
+    "EURJPY",
+    "GBPJPY",
+    "AUDJPY",
+    "IDX_N225",
+    "6J",
+    "GC",
+    "IDX_GSPC",
+    "IDX_NDX",
     "IDX_DJI"
+   ]
+  },
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "US Equity Futures Fall Pre-Bell as Traders Await Fed Rate Decision, Nvidia's Delayed Quarterly Report",
+   "detail": "Yahoo Finance (headlines) · https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-fall-pre-125526306.html?.tsrc=rss",
+   "instruments": [
+    "EURUSD",
+    "USDJPY",
+    "GBPUSD",
+    "USDCAD",
+    "GC",
+    "IDX_GSPC",
+    "IDX_NDX",
+    "ZN",
+    "ES",
+    "NVDA"
+   ]
+  },
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+   "detail": "CNBC (top news) · https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
+   "instruments": [
+    "EURUSD",
+    "USDJPY",
+    "GBPUSD",
+    "USDCAD",
+    "GC",
+    "IDX_GSPC",
+    "IDX_NDX",
+    "ZN",
+    "ES"
    ]
   },
   {
@@ -44,13 +97,6 @@
    "instruments": [
     "BA"
    ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Philip R. Lane: Interview with Le Monde",
-   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-   "instruments": []
   }
  ]
 }
