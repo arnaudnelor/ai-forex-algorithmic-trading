@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:29:10.588Z",
+ "updated": "2026-12-09T00:22:44.361Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
@@ -2176,7 +2176,7 @@
    "country": "United States",
    "title": "Natural Gas Storage",
    "impact": "low",
-   "forecast": null,
+   "forecast": "-27B",
    "previous": "-24B",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"

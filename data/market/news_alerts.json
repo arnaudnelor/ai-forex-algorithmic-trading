@@ -1,6 +1,24 @@
 {
- "generated_at": "2026-12-08T20:29:10.588Z",
+ "generated_at": "2026-12-09T00:22:44.361Z",
  "alerts": [
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Investors are anxious ahead of the Federal Reserve&#x2019;s interest-rate decision. These charts show why.",
+   "detail": "MarketWatch (top stories) · https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
+   "instruments": [
+    "EURUSD",
+    "USDJPY",
+    "GBPUSD",
+    "USDCAD",
+    "GC",
+    "IDX_GSPC",
+    "IDX_NDX",
+    "ZN",
+    "ES",
+    "IDX_DJI"
+   ]
+  },
   {
    "kind": "news",
    "severity": "critical",
@@ -9,13 +27,6 @@
    "instruments": [
     "BA"
    ]
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Anthropic to stop users from developing new or improved code-breaking methods",
-   "detail": "Investing.com (news) · https://www.investing.com/news/stock-market-news/us-national-security-agency-says-it-is-collaborating-with-ai-companies-to-defend-against-foreign-spies-5074203",
-   "instruments": []
   },
   {
    "kind": "central_bank",

@@ -1532,6 +1532,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
+   "link": "https://www.cnbc.com/make-it/2026/12/08/how-much-spend-on-hobbies-budget.html",
+   "published": "2026-12-08T20:00:01.000Z",
+   "description": "Staring a new hobby can be expensive. A financial planner says gives insights on how much and when to spend big on a new activity.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
    "title": "BC-Gold-Silver",
    "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200014743.html?.tsrc=rss",
    "published": "2026-12-08T20:00:14.000Z",
@@ -1725,6 +1734,267 @@
    "link": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
    "published": "2026-12-08T20:26:50.000Z",
    "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
+   "link": "https://www.cnbc.com/2026/12/08/new-york-times-sues-spacexsi-for-copyright-infringement-over-ai-training.html",
+   "published": "2026-12-08T20:50:50.000Z",
+   "description": "The lawsuit requested billions of dollars in damages, claiming SpaceXSI infringes the Times' copyrights and diverts its web traffic to Grok.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Market Huangst",
+   "link": "https://www.ft.com/content/23ee2406-025d-46ac-ac42-c2b889a20a54?syn-25a6b1a6=1",
+   "published": "2026-12-08T21:00:00.000Z",
+   "description": "The Nvidia CEO’s comeback fails to calm jittery investors",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "US diesel prices expected to remain elevated in 2027 as Iran war reverberates",
+   "link": "https://www.ft.com/content/f060f5eb-465c-4a1e-b752-f9dde645e8d2?syn-25a6b1a6=1",
+   "published": "2026-12-08T21:41:59.000Z",
+   "description": "Fuel costs remain more than 25% above prewar levels as the nation struggles to contain inflation",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Investors are anxious ahead of the Federal Reserve&#x2019;s interest-rate decision. These charts show why.",
+   "link": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
+   "published": "2026-12-08T22:06:00.000Z",
+   "description": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+   "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+   "published": "2026-12-08T22:16:00.000Z",
+   "description": "S&P 500&#x2019;s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Micron is gearing up for a historic stock-buyback push, &#x2018;but nobody believes it,&#x2019; analyst says",
+   "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+   "published": "2026-12-08T22:26:00.000Z",
+   "description": "Micron could reach a higher valuation that could send shares up 80% in the next two years, according to Melius analyst Ben Reitzes.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Rio Tinto announces $2.75 billion streaming agreement with Franco-Nevada",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/rio-tinto-announces-2-75-223800839.html?.tsrc=rss",
+   "published": "2026-12-08T22:38:00.000Z",
+   "description": "LONDON, December 08, 2026--Rio Tinto, through a wholly-owned subsidiary, has entered into a long-term silver streaming agreement (the \"Agreement\") with Franco-Nevada International Corporation (\"Franco-Nevada\"), a wholly-owned subsidiary of Franco-Nevada Corporation. Under the Agreement, Rio Tinto will receive a $2.75 billion upfront cash payment from Franco-Nevada at completion in exchange for silver deliveries calculated by reference to production from Rio Tinto’s Kennecott copper operation in",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Big bank lets customers buy gold one gram at a time",
+   "link": "https://www.thestreet.com/crypto/investing/big-bank-lets-customers-buy-gold-one-gram-at-a-time?.tsrc=rss",
+   "published": "2026-12-08T22:40:00.000Z",
+   "description": "The move comes as investor appetite for gold continues to climb.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Meet the Dividend Stock I'm Putting My Last $1,000 of 2026 Into",
+   "link": "https://www.fool.com/investing/2026/12/08/meet-the-dividend-stock-im-putting-my-last-1000-of-2026-into/?.tsrc=rss",
+   "published": "2026-12-08T22:50:01.000Z",
+   "description": "For just $1,000, Kraft Heinz is a dividend stock worth taking a late-year flier on.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+   "link": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+   "published": "2026-12-08T22:56:25.000Z",
+   "description": "S&P is reviewing Nvidia’s AA credit rating as governance scrutiny around CEO Jensen Huang weighs on bonds and credit spreads.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stock Market Today, Dec. 8: Comcast Jumps on Wolfe Research Upgrade to Outperform",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-comcast-jumps-on-wolfe-research-upgrade-to-outperform/?.tsrc=rss",
+   "published": "2026-12-08T22:58:29.000Z",
+   "description": "Today, Dec. 8, 2026, investors piled into Comcast as the planned NBCUniversal separation and mid-2027 spin-off timeline sharpened the upside case.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Franco-Nevada to Pay $2.75 Billion for Silver Stream on Rio Tinto's Kennecott Mine",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/franco-nevada-pay-2-75-230650410.html?.tsrc=rss",
+   "published": "2026-12-08T23:06:50.000Z",
+   "description": "Franco-Nevada (FNV) said Tuesday that a unit has entered into a silver stream agreement with Rio Tin",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Rio Tinto commits $2.9 billion to extend Utah copper mine life to 2041",
+   "link": "https://finance.yahoo.com/energy/articles/rio-tinto-commits-2-9-230912608.html?.tsrc=rss",
+   "published": "2026-12-08T23:09:12.000Z",
+   "description": "Investing.com -- Rio Tinto (LON:RIO) announced plans Tuesday to invest $2.9 billion over nine years to expand its Kennecott copper operations in Utah, extending the mine's operational life to at least 2041. The move strengthens domestic mineral supply chains as accelerating artificial intelligence infrastructure and broader electrification trends drive long-term demand for the industrial metal. Rio Tinto ADRs (NYSE:RIO) rose 0.9% in after-hours trading following the news.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Tesla&#x2019;s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+   "link": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
+   "published": "2026-12-08T23:15:00.000Z",
+   "description": "Tesla has shed more than $180 billion in market cap since talks with SpaceX were called off.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Congress scrambles to avoid government shutdown looming days away",
+   "link": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+   "published": "2026-12-08T23:16:52.000Z",
+   "description": "The House and Senate are on different pages with the U.S. government just days away from shutting down.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Crypto Market Today, Dec. 8: Bitcoin Holds Near $47,000 as SEC Unveils Major Crypto Proposal",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/08/crypto-market-today-dec-8-bitcoin-holds-near-usd47-000-as-sec-unveils-major-crypto-proposal/?.tsrc=rss",
+   "published": "2026-12-08T23:18:49.000Z",
+   "description": "Bitcoin found some support as the SEC unveiled a proposal that would make it easier for Wall Street to participate in the digital asset market.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Lululemon says it will exit footwear category, reports declining sales",
+   "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+   "published": "2026-12-08T23:19:51.000Z",
+   "description": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Top 3 AI Cloud Stocks To Watch In December 2026",
+   "link": "https://finance.yahoo.com/technology/ai/articles/top-3-ai-cloud-stocks-232106031.html?.tsrc=rss",
+   "published": "2026-12-08T23:21:06.000Z",
+   "description": "Global debt has reached a record US$372 trillion as governments and AI focused companies compete for capital, which puts funding and borrowing costs under a harsher spotlight. Investors are watching where scarce money flows next. The largest cloud and AI infrastructure platforms, and the smaller GPU hosting specialists that support them, now sit right in that cross current. This piece highlights three US stocks from this theme that may warrant closer examination. The stocks that follow are...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why SailPoint Stock Trounced the Market on Tuesday",
+   "link": "https://www.fool.com/investing/2026/12/08/why-sailpoint-stock-trounced-the-market-on-tuesday/?.tsrc=rss",
+   "published": "2026-12-08T23:25:43.000Z",
+   "description": "The company posted investor-pleasing quarterly results.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Roundtable 100 analyst downgrades HIVE's safety score",
+   "link": "https://www.thestreet.com/crypto/markets/roundtable-100-analyst-downgrades-hives-safety-score?.tsrc=rss",
+   "published": "2026-12-08T23:25:45.000Z",
+   "description": "HIVE sits at No. 100 in the Roundtable 100.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Nova Minerals secures Russell index inclusion as US critical minerals strategy gathers pace",
+   "link": "https://www.proactiveinvestors.com/companies/news/1103191/nova-minerals-secures-russell-index-inclusion-as-us-critical-minerals-strategy-gathers-pace-1103191.html?.tsrc=rss",
+   "published": "2026-12-08T23:36:00.000Z",
+   "description": "Nova Minerals Corp (ASX:NVA, NYSE-A:NVA) is set to join two major US equity benchmarks, the Russell 2000 and Russell 3000 indexes, on December 11, strengthening its exposure to global institutional investors as it advances its gold and antimony development strategy in Alaska. The Russell 3000...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "GameStop Dumps Entire BTC Position",
+   "link": "https://www.cryptoprowl.com/releases/gamestop-dumps-entire-btc-position-8295?.tsrc=rss",
+   "published": "2026-12-08T23:37:00.000Z",
+   "description": "Video game retailer GameStop (NYSE: $GME) has sold all of its Bitcoin (CRYPTO: $BTC), parting with the coins at an ...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Alkane Resources drills 73.3 metres at 2.7g/t gold at Nagambie",
+   "link": "https://www.proactiveinvestors.com/companies/news/1103192/alkane-resources-drills-73-3-metres-at-2-7g-t-gold-at-nagambie-1103192.html?.tsrc=rss",
+   "published": "2026-12-08T23:39:00.000Z",
+   "description": "Alkane Resources Ltd (ASX:ALK, OTC:ALKEF) has returned 73.3 metres at 2.7g/t gold and 0.2% antimony from 141.4 metres at the Nagambie Gold-Antimony Project in central Victoria. The result from hole ADD007 included 4.5 metres at 6.4g/t gold and 0.5% antimony and represents an estimated true...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "published": "2026-12-08T23:41:07.000Z",
+   "description": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "Hackers demand millions in Bitcoin from KitKat owner",
+   "link": "https://www.thestreet.com/crypto/retail/hackers-demand-millions-in-bitcoin-from-kitkat-owner?.tsrc=rss",
+   "published": "2026-12-08T23:50:00.000Z",
+   "description": "KitKat owner Nestlé faces a cyberattack on its systems.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Priority Follow-up Gold Exploration Targets Identified at the Northern Lights Project, Quebec",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/priority-gold-exploration-targets-identified-235400231.html?.tsrc=rss",
+   "published": "2026-12-08T23:54:00.000Z",
+   "description": "Reconnaissance till sampling defines a coherent gold-grain anomaly just 6km from the former Eastmain Gold Mine, with a second area of interest also identifiedHIGHLIGHTSCoherent gold-grain anomaly identified in the northwest of the 2026 till sampling survey area across the Chateaufort Property, part of Mont Royal's Northern Lights Gold Project in Quebec, Canada. Five of the nine samples returning elevated gold-grain counts of more than 20 grains per 10 kg form a distinct cluster in the northwest.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Lululemon is staring down yet another reset: &#x2018;Our beloved icons became stale&#x2019;",
+   "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+   "published": "2026-12-08T23:55:00.000Z",
+   "description": "The yoga-wear maker trimmed its full-year forecast, citing &#x201c;softer sales trends during the Cyber Five period.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
+   "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
+   "published": "2026-12-08T23:57:24.000Z",
+   "description": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+   "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+   "published": "2026-12-08T23:58:53.000Z",
+   "description": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
    "source": "CNBC (top news)",
    "sourceId": "cnbc_top",
    "tier": "major"
