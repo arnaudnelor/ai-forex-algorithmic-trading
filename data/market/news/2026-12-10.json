@@ -1001,6 +1001,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "Keeping up with the Kwarteng",
+   "link": "https://www.ft.com/content/93b5abd9-66db-4515-a4a5-657b0790e313",
+   "published": "2026-12-10T14:15:03.000Z",
+   "description": "Stack BTC: The stacking is discontinued until morale improves",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
    "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
    "link": "https://www.cnbc.com/investingclub/2026/12/10/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
    "published": "2026-12-10T14:16:14.000Z",
@@ -1052,6 +1061,582 @@
    "description": "",
    "source": "CNBC (top news)",
    "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+   "published": "2026-12-10T14:57:00.000Z",
+   "description": "The Securities and Exchange Commission today proposed amendments to modernize the recordkeeping rule under the Investment Advisers Act of 1940 to better reflect current business practices and technological capabilities. The Commission also proposed a…",
+   "source": "US SEC (press releases)",
+   "sourceId": "sec",
+   "tier": "official"
+  },
+  {
+   "title": "Wall Street banks given $60bn capital boost by final Basel rules",
+   "link": "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1",
+   "published": "2026-12-10T15:24:23.000Z",
+   "description": "Move marks major victory for lenders, which have lobbied regulators to loosen requirements",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Brazil taps low Chinese interest rates with its first ‘panda bond’",
+   "link": "https://www.ft.com/content/8af6564e-9a66-47fb-a533-36185b43224b?syn-25a6b1a6=1",
+   "published": "2026-12-10T16:23:50.000Z",
+   "description": "Latin American government sells Rmb4.5bn in debt as part of move by President Lula to deepen ties with top trading partner",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+   "published": "2026-12-10T16:45:00.000Z",
+   "description": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+   "source": "Federal Reserve (press releases)",
+   "sourceId": "fed",
+   "tier": "official"
+  },
+  {
+   "title": "Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
+   "link": "https://www.cnbc.com/2026/12/10/wealthy-new-yorkers-could-face-a-nearly-55percent-tax-rate.html",
+   "published": "2026-12-10T16:59:42.000Z",
+   "description": "Emboldened by the midterm elections, New York Governor Kathy Hochul and New York City Mayor Zohran Mamdani are proposing new tax hikes on the wealthy.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Nvidia’s China problem: A map through the indictments",
+   "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+   "published": "2026-12-10T17:31:32.000Z",
+   "description": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
+   "link": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html",
+   "published": "2026-12-10T17:43:33.000Z",
+   "description": "Many - including some on Wall Street - disagree with my $60 oil theory.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Wall Street banks secure contentious capital win as Fed finalizes overhaul",
+   "link": "https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html",
+   "published": "2026-12-10T18:07:14.000Z",
+   "description": "President Trump's regulators are adopting sweeping regulations that will lower bank capital requirements, ending a years-long industry battle over ‌the changes",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Oracle shares could mount a comeback as Wall Street gets more comfortable with AI financing plans",
+   "link": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
+   "published": "2026-12-10T18:15:30.000Z",
+   "description": "Near-term financing concerns have eased but signals on future funding are likely to drive the stock more than fundamentals",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+   "link": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+   "published": "2026-12-10T18:22:39.000Z",
+   "description": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Hackers are getting bolder. I'm buying more of this cybersecurity stock",
+   "link": "https://www.cnbc.com/2026/12/10/hackers-are-getting-bolder-im-buying-more-of-this-cybersecurity-stock.html",
+   "published": "2026-12-10T19:01:16.000Z",
+   "description": "Investor Todd Gordon is betting on Cloudflare to benefit from growing cybersecurity threats and the rise of AI agents.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Here's the inflation breakdown for November 2026 — in one chart",
+   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+   "published": "2026-12-10T19:05:08.000Z",
+   "description": "The consumer price index declined in November on the back of lower gasoline prices. However, inflation rose for certain staples like food and electricity.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "We're making two buys into Thursday's ugly tape — an AI name and a self-help story",
+   "link": "https://www.cnbc.com/investingclub/2026/12/10/were-making-two-buys-into-thursdays-ugly-tape-an-ai-name-and-a-self-help-story.html",
+   "published": "2026-12-10T19:18:03.000Z",
+   "description": "We're putting our sizable cash position to work.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "The Iran war is costing American families $2,340 each. The Fed&#x2019;s rate hikes could make things worse.",
+   "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+   "published": "2026-12-10T19:21:00.000Z",
+   "description": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Time magazine&#x2019;s person of the year Dario Amodei is now the face of AI",
+   "link": "https://www.marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e?mod=mw_rss_topstories",
+   "published": "2026-12-10T19:25:00.000Z",
+   "description": "Time chose Amodei &#x201c;for pioneering a new form of intelligence&#x201d; and &#x201c;giving voice to the promise and the risks of this new age,&#x201d; the magazine&#x2019;s editor-in-chief, Sam Jacobs. wrote in a letter to readers.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "US regulator moves to ease Wall Street’s rules for record-keeping",
+   "link": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
+   "published": "2026-12-10T19:32:47.000Z",
+   "description": "Securities and Exchange Commission aims to unwind restrictions on messaging apps and other communications that led to fines",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+   "link": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
+   "published": "2026-12-10T19:35:59.000Z",
+   "description": "Cyberattacks have disrupted state unemployment sites. Here’s how to file a claim, protect your benefits and keep your data safe during the outage, experts say.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
+   "link": "https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578?mod=mw_rss_topstories",
+   "published": "2026-12-10T19:40:00.000Z",
+   "description": "It might be easier than you think to get your money back on impulse buys.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+   "link": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
+   "published": "2026-12-10T19:47:19.000Z",
+   "description": "CoreWeave and other neocloud stocks are falling. Options traders are piling in",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+   "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+   "published": "2026-12-10T19:51:51.000Z",
+   "description": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Art Basel Miami Beach sales signal a top-heavy art market",
+   "link": "https://www.cnbc.com/2026/12/10/art-basel-miami-beach-sales-signal-a-top-heavy-art-market.html",
+   "published": "2026-12-10T20:00:01.000Z",
+   "description": "Sales at Art Basel Miami Beach highlight an increasingly bifurcated art market, with soaring prices at the top and weaker demand at the bottom.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Earn up to 100,000 points on holiday spending with these 4 credit card welcome bonuses",
+   "link": "https://www.cnbc.com/select/credit-card-welcome-bonuses-holiday-spending/",
+   "published": "2026-12-10T20:12:21.000Z",
+   "description": "Holiday cheer and holiday spending often go hand in hand, so consider working toward one of these cards’ welcome bonuses.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+   "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+   "published": "2026-12-10T20:19:00.000Z",
+   "description": "Huang&#x2019;s prepared remarks for House appearance reveal plans for a system that &#x201c;would have addressed the diversion concerns raised about Megaspeed&#x201d; had they been in place earlier.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Your Gold ETF Has a Tax Surprise Most Retirees Don’t See Coming",
+   "link": "https://247wallst.com/personal-finance/2026/12/10/your-gold-etf-has-a-tax-surprise-most-retirees-dont-see-coming/?.tsrc=rss",
+   "published": "2026-12-10T20:26:00.000Z",
+   "description": "Selling a gold ETF at a profit feels like any other stock sale, but the IRS sees something different in the fund's vault. Retirees who ignore that distinction can watch a planned tax bill climb, unless they know which holdings escape it.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Robinhood Markets vs. Morningstar: Which Financial Stock Is a Better Buy for 2027?",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/10/robinhood-markets-vs-morningstar-which-financial-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+   "published": "2026-12-10T20:37:01.000Z",
+   "description": "Robinhood's mobile trading and crypto push is pitted against Morningstar's independent research franchise, with valuation and risk factors weighing on the decision.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Altria Is One of the Highest-Yielding Dividend Kings. Here’s What $5000 Invested 10 Years Ago Is Worth Now.",
+   "link": "https://247wallst.com/investing/2026/12/10/altria-is-one-of-the-highest-yielding-dividend-kings-heres-what-5000-invested-10-years-ago-is-worth-now/?.tsrc=rss",
+   "published": "2026-12-10T20:37:57.000Z",
+   "description": "Altria has chased JUUL, NJOY, and IQOS while its core cigarette business keeps shrinking, yet the Dividend King still sits near a 52-week high. Did a decade of rising payouts actually reward patient shareholders?",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "12-10-2026: Fed Hikes, AI Financing + Cyber Fears Drive 3% Weekly Slide",
+   "link": "https://finance.yahoo.com/video/12-10-2026-fed-hikes-203856561.html?.tsrc=rss",
+   "published": "2026-12-10T20:38:56.000Z",
+   "description": "Michael Reinking, Senior Market Strategist at the NYSE, reviews a volatile week in which the S&P 500 slid 3% and lost 7,200 support, pressured by AI financing worries and cyber headlines. The Fed delivered its expected rate hike, with officials split between two or three more in 2027. Nvidia's delayed 10-Q and Nscale's data center pause kept funding risks in focus, even as Broadcom's earnings lifted futures. An in-line CPI report left rate views intact, while the VIX returned to the mid-20s and the dollar hit new highs. Looking ahead, the Russell reconstitution and Triple Witch should bring he",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "‘$160K a year and you come 30 minutes late’: Chicago student blasts Mayor Johnson over council pay raises, public safety",
+   "link": "https://finance.yahoo.com/economy/policy/articles/160k-come-30-minutes-chicago-204000213.html?.tsrc=rss",
+   "published": "2026-12-10T20:40:00.000Z",
+   "description": "Is your local city council overpaying itself while raising your taxes? Here’s what you need to know.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Super Micro Falls 4%, Dell Down 6% as Rate-Hike Sell-Off Hits AI Server Stocks",
+   "link": "https://www.tikr.com/blog/super-micro-falls-4-dell-down-6-as-rate-hike-sell-off-hits-ai-server-stocks?ref=yahoofinance&tlnk=yf-261210-7qmjpjr9&.tsrc=rss",
+   "published": "2026-12-10T20:40:39.000Z",
+   "description": "Key TakeawaysSuper Micro Computer fell 4% today, along with Dell, Hewlett Packard Enterprise and Vertiv, as a Fed rate hike and a paused data center hit AI stocks. Analysts still expect Super Micro’s normalized EPS to rise about 80% this fiscal year.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Defense act containing chip export controls fails to advance in House vote",
+   "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+   "published": "2026-12-10T20:42:26.000Z",
+   "description": "Chip export controls are stuck in the mire as Congress struggles to complete its work.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed",
+   "link": "https://www.tikr.com/blog/riot-platforms-falls-5-mara-down-7-as-bitcoin-slips-below-50000-after-hawkish-fed?ref=yahoofinance&tlnk=yf-261210-vqhf9qj6&.tsrc=rss",
+   "published": "2026-12-10T20:46:33.000Z",
+   "description": "Key TakeawaysRiot Platforms fell 5% with MARA, Coinbase and Strategy as bitcoin dropped below $50,000 after a Fed rate hike. Riot’s AI leases helped it outrun the bitcoin stocks this year, but today it fell with them and CoreWeave.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”",
+   "link": "https://www.tikr.com/blog/strategy-sinks-8-as-hawkish-fed-erases-bitcoins-quantum-rally-gundlach-says-bitcoin-would-go-to-zero?ref=yahoofinance&tlnk=yf-261210-qr5chj4x&.tsrc=rss",
+   "published": "2026-12-10T20:46:34.000Z",
+   "description": "Key TakeawaysStrategy fell 8% today as bitcoin gave back Wednesday’s quantum rally after a 3. 7% inflation reading.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+   "link": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
+   "published": "2026-12-10T20:48:22.000Z",
+   "description": "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stock Market Today: Dow Tanks By 1,500 Points On Inflation, AI Woes; Caterpillar, Banks Drop (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-tanks.html?.tsrc=rss",
+   "published": "2026-12-10T20:49:03.000Z",
+   "description": "The Dow Jones index sells off Thursday on the CPI inflation report. Broadcom and Nvidia are key movers.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+   "link": "https://www.cnbc.com/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu.html",
+   "published": "2026-12-10T20:49:16.000Z",
+   "description": "Gadi Eisenkot, a retired general, will be the next Israeli prime minister after winning a confidence vote in parliament to form a new government.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Is AGNC Investment Stock a Buy, Sell, or Hold in December 2026?",
+   "link": "https://www.fool.com/investing/2026/12/10/is-agnc-investment-stock-a-buy-sell-or-hold-in-december-2026/?.tsrc=rss",
+   "published": "2026-12-10T20:50:01.000Z",
+   "description": "This mREIT looks like a high-yield trap.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Sector Update: Energy Stocks Lower in Late Afternoon Trading",
+   "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-lower-afternoon-205431462.html?.tsrc=rss",
+   "published": "2026-12-10T20:54:31.000Z",
+   "description": "Energy stocks dropped late Thursday afternoon with the NYSE Energy Sector Index and the State Street",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Update: US Equity Indexes Plunge as Sticky Core Inflation Backs Fed's Hawkish Pivot for 2027, Nscale Datacenter Buildout Pauses",
+   "link": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-plunge-sticky-205648960.html?.tsrc=rss",
+   "published": "2026-12-10T20:56:48.000Z",
+   "description": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Sector Update: Financial Stocks Fall Late Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-fall-afternoon-205750524.html?.tsrc=rss",
+   "published": "2026-12-10T20:57:50.000Z",
+   "description": "Financial stocks were lower in late Thursday afternoon trading, with the NYSE Financial Index fallin",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+   "link": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+   "published": "2026-12-10T20:59:16.000Z",
+   "description": "Nasdaq and Cboe are advancing issuer-led tokenization plans for stocks and ETFs, with Nasdaq targeting a Q2 2027 venue launch.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Trump Media&#x2019;s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal.",
+   "link": "https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories",
+   "published": "2026-12-10T21:00:00.000Z",
+   "description": "Truth Social&#x2019;s parent company on Monday will hold a shareholder vote on a merger with a nuclear-fusion company.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Coinbase sets Jan 19th deadline for quantum readiness",
+   "link": "https://finance.yahoo.com/video/coinbase-sets-jan-19th-deadline-210000702.html?.tsrc=rss",
+   "published": "2026-12-10T21:00:00.000Z",
+   "description": "Scott Melker discusses. Coinbase (COIN) plans to implement quantum-resistant security measures by January 19, 2027, as the crypto exchange moves to protect its platform against emerging quantum computing threats.\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Unhedged Live: Lessons from 2026",
+   "link": "https://www.ft.com/content/ef266edc-e234-4396-ab95-48f328b62d74?syn-25a6b1a6=1",
+   "published": "2026-12-10T21:00:00.000Z",
+   "description": "What we got wrong in a year of Warsh, war and the AI trade",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Michigan auto industry under pressure from China, Southern states",
+   "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
+   "published": "2026-12-10T21:00:01.000Z",
+   "description": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Economic Fears Stoke Vicious Selloff–and No Sector Is Safe",
+   "link": "https://finance.yahoo.com/m/e78388f0-2603-3130-a774-6506633811bf/economic-fears-stoke-vicious.html?.tsrc=rss",
+   "published": "2026-12-10T21:01:58.000Z",
+   "description": "A wave of worry about the impact of rising interest rates and data-center financing on the economy stoked the broadest stock market selloff of the year.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Sticky Inflation and AI Buildout Fears Dominate the Market. Stocks Plunged.",
+   "link": "https://www.ibtimes.com/stocks-plunge-inflation-ai-investment-concerns-3810759?.tsrc=rss",
+   "published": "2026-12-10T21:03:47.000Z",
+   "description": "Core CPI, which excludes food and energy, climbed 0.2% last month and clocked in at 2.9% for the year, showing that the underlying factors driving prices remains stubborn.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Revival Gold Completes CA$11.7 Million Private Placement With Strategic Investment",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/revival-gold-completes-ca-11-210439387.html?.tsrc=rss",
+   "published": "2026-12-10T21:04:39.000Z",
+   "description": "Revival Gold (RVG.V) said Thursday it has completed a private placement, raising about CA$11.7 milli",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Wall Street selloff deepens as Dow slides below 50,000, Nasdaq drops 3%",
+   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-nvidia-files-delayed-10q-fed-hikes-rates-5077878",
+   "published": "2026-12-10T21:10:43.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Mizuho raises Humana stock price target to $570 on stronger EPS outlook",
+   "link": "https://www.investing.com/news/analyst-ratings/mizuho-raises-humana-stock-price-target-to-570-on-stronger-eps-outlook-93CH-5080346",
+   "published": "2026-12-10T21:10:50.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+   "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+   "published": "2026-12-10T21:12:47.000Z",
+   "description": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "CoreCivic board approves updates to deferred compensation plans",
+   "link": "https://www.investing.com/news/sec-filings/corecivic-board-approves-updates-to-deferred-compensation-plans-93CH-5080352",
+   "published": "2026-12-10T21:12:48.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Argan raises buyback to $300M, keeps dividend at $0.70",
+   "link": "https://www.investing.com/news/company-news/argan-raises-buyback-to-300m-keeps-dividend-at-070-93CH-5080353",
+   "published": "2026-12-10T21:13:00.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Starling Oncology shares new data on its Nexus platform",
+   "link": "https://www.investing.com/news/company-news/starling-oncology-shares-new-data-on-its-nexus-platform-93CH-5080354",
+   "published": "2026-12-10T21:13:02.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Rocket Lab to launch Lockheed Martin missile defense demo in Feb",
+   "link": "https://www.investing.com/news/company-news/rocket-lab-to-launch-lockheed-martin-missile-defense-demo-in-feb-93CH-5080355",
+   "published": "2026-12-10T21:13:02.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "California Bancorp declares $0.12 quarterly cash dividend",
+   "link": "https://www.investing.com/news/company-news/california-bancorp-declares-012-quarterly-cash-dividend-93CH-5080356",
+   "published": "2026-12-10T21:13:03.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The Andersons raises Q1 2027 dividend to $0.205 per share",
+   "link": "https://www.investing.com/news/company-news/the-andersons-raises-q1-2027-dividend-to-0205-per-share-93CH-5080357",
+   "published": "2026-12-10T21:13:03.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "BigCommerce enables direct checkout in Google AI Search and Gemini",
+   "link": "https://www.investing.com/news/company-news/bigcommerce-enables-direct-checkout-in-google-ai-search-and-gemini-93CH-5080359",
+   "published": "2026-12-10T21:13:22.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "TFI International raises quarterly dividend 6.5% to $0.50",
+   "link": "https://www.investing.com/news/company-news/tfi-international-raises-quarterly-dividend-65-to-050-93CH-5080360",
+   "published": "2026-12-10T21:13:22.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+   "link": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+   "published": "2026-12-10T21:14:53.000Z",
+   "description": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm at her confirmation hearing on threats.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Western Copper and Gold Sets Out First Detailed Casino Development Roadmap; Targets Major Licences by 2030",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/western-copper-gold-sets-first-211500520.html?.tsrc=rss",
+   "published": "2026-12-10T21:15:00.000Z",
+   "description": "Establishes a path through environmental assessment and licensing, targeting major licences by 2030, start of construction in 2031, first gold production in 2033 and first concentrate production in 2035.Outlines key milestones in the YESAB Panel Review, with a sufficiency determination anticipated in H1/27, public hearings in early 2028, and a Panel Recommendation in late 2028.Advances engineering and licence application preparation in parallel with the Panel Review to enable submission of...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
+   "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+   "published": "2026-12-10T21:15:52.000Z",
+   "description": "Lawmakers on the House Intelligence Committee are expected to grill Nvidia's Jensen Huang on his relationship with a suspected Chinese spy.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Why the bull market is likely to survive the Fed&#x2019;s latest interest-rate hike",
+   "link": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967?mod=mw_rss_topstories",
+   "published": "2026-12-10T21:18:00.000Z",
+   "description": "You may be surprised by the stock market&#x2019;s average return in the wake of past rate hikes",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Caterpillar&#x2019;s stock weighs down the Dow and shows that AI pressures extend far beyond tech",
+   "link": "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories",
+   "published": "2026-12-10T21:22:00.000Z",
+   "description": "Latest stumble hits &#x201c;already uneasy&#x201d; investors, with Caterpillar&#x2019;s stock down 50% from its June high.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Has Nvidia reached &#x2018;peak negativity&#x2019;? Wall Street is divided as 10-Q lays bare the mounting risks.",
+   "link": "https://www.marketwatch.com/story/has-nvidia-reached-peak-negativity-wall-street-is-divided-as-10-q-lays-bare-the-mounting-risks-98d73d62?mod=mw_rss_topstories",
+   "published": "2026-12-10T21:24:00.000Z",
+   "description": "Nvidia&#x2019;s delayed 10-Q included a more expansive discussion of governance and regulatory risks, and analysts are split on how manageable these issues will be.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
    "tier": "major"
   }
  ]

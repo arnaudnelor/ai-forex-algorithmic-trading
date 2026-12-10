@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:30:28.637Z",
+ "updated": "2026-12-10T21:26:45.711Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
@@ -2189,6 +2189,17 @@
    "impact": "low",
    "forecast": null,
    "previous": "5.44|2.4",
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
+   "date": "2026-12-10T18:58:00.000Z",
+   "currency": "USD",
+   "country": "United States",
+   "title": "Federal Budget Balance",
+   "impact": "low",
+   "forecast": "-264.7B",
+   "previous": "-404.1B",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
   },

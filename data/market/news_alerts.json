@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T14:30:28.637Z",
+ "generated_at": "2026-12-10T21:26:45.711Z",
  "alerts": [
   {
-   "kind": "news",
+   "kind": "central_bank",
    "severity": "warning",
-   "title": "Harley-Davidson's electric motorcycle business LiveWire files for bankruptcy",
-   "detail": "CNBC (top news) + 1 source(s) · https://www.cnbc.com/2026/12/10/harley-davidsons-electric-motorcycle-business-livewire-files-for-bankruptcy-.html",
+   "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+   "detail": "Federal Reserve (press releases) · https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
    "instruments": []
   },
   {
@@ -13,75 +13,6 @@
    "severity": "warning",
    "title": "Frank Elderson: Interview with Milano Finanza",
    "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-   "instruments": []
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-   "detail": "CNBC (top news) · https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-   "instruments": [
-    "EURUSD",
-    "USDJPY",
-    "GBPUSD",
-    "USDCAD",
-    "GC",
-    "IDX_GSPC",
-    "IDX_NDX",
-    "ZN",
-    "ES"
-   ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Federal Reserve issues FOMC statement",
-   "detail": "Federal Reserve (press releases) · https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "instruments": [
-    "EURUSD",
-    "USDJPY",
-    "GBPUSD",
-    "USDCAD",
-    "GC",
-    "IDX_GSPC",
-    "IDX_NDX",
-    "ZN",
-    "ES"
-   ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-   "detail": "Federal Reserve (press releases) · https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-   "instruments": [
-    "EURUSD",
-    "USDJPY",
-    "GBPUSD",
-    "USDCAD",
-    "GC",
-    "IDX_GSPC",
-    "IDX_NDX",
-    "ZN",
-    "ES"
-   ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-   "instruments": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "First meeting of the Systemic Resilience Council",
-   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
    "instruments": []
   }
  ]
