@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:42:14.736Z",
+ "updated": "2026-12-10T14:30:28.637Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
@@ -2310,6 +2310,28 @@
    "impact": "low",
    "forecast": "-0.2%",
    "previous": "1.2%",
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
+   "date": "2026-12-11T09:03:00.000Z",
+   "currency": "CNY",
+   "country": "China",
+   "title": "M2 Money Supply y/y",
+   "impact": "low",
+   "forecast": "7.1%",
+   "previous": "7.1%",
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
+   "date": "2026-12-11T09:03:00.000Z",
+   "currency": "CNY",
+   "country": "China",
+   "title": "New Loans",
+   "impact": "low",
+   "forecast": "220B",
+   "previous": "-100B",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
   },

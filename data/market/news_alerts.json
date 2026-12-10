@@ -1,62 +1,25 @@
 {
- "generated_at": "2026-12-10T04:42:14.736Z",
+ "generated_at": "2026-12-10T14:30:28.637Z",
  "alerts": [
   {
    "kind": "news",
-   "severity": "critical",
-   "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
-   "detail": "CNBC (top news) · https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-   "instruments": [
-    "EURUSD",
-    "USDJPY",
-    "GBPUSD",
-    "USDCAD",
-    "GC",
-    "IDX_GSPC",
-    "IDX_NDX",
-    "ZN",
-    "ES"
-   ]
+   "severity": "warning",
+   "title": "Harley-Davidson's electric motorcycle business LiveWire files for bankruptcy",
+   "detail": "CNBC (top news) + 1 source(s) · https://www.cnbc.com/2026/12/10/harley-davidsons-electric-motorcycle-business-livewire-files-for-bankruptcy-.html",
+   "instruments": []
+  },
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Frank Elderson: Interview with Milano Finanza",
+   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+   "instruments": []
   },
   {
    "kind": "news",
    "severity": "critical",
    "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
    "detail": "CNBC (top news) · https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-   "instruments": [
-    "EURUSD",
-    "USDJPY",
-    "GBPUSD",
-    "USDCAD",
-    "GC",
-    "IDX_GSPC",
-    "IDX_NDX",
-    "ZN",
-    "ES"
-   ]
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
-   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html",
-   "instruments": [
-    "EURUSD",
-    "USDJPY",
-    "GBPUSD",
-    "USDCAD",
-    "GC",
-    "IDX_GSPC",
-    "IDX_NDX",
-    "ZN",
-    "ES"
-   ]
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
-   "detail": "CNBC (top news) · https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
    "instruments": [
     "EURUSD",
     "USDJPY",
@@ -120,17 +83,6 @@
    "title": "First meeting of the Systemic Resilience Council",
    "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
    "instruments": []
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-   "detail": "Bank of Canada (press releases) · https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-   "instruments": [
-    "USDCAD",
-    "IDX_GSPTSE",
-    "6C"
-   ]
   }
  ]
 }
