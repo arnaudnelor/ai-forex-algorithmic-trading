@@ -1,0 +1,392 @@
+{
+ "date": "2026-12-10",
+ "items": [
+  {
+   "title": "Senate stumbles on funding proposal, as shutdown looms",
+   "link": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+   "published": "2026-12-10T00:08:43.000Z",
+   "description": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
+   "link": "https://www.cnbc.com/2026/12/09/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "published": "2026-12-10T00:23:10.000Z",
+   "description": "The Dow Industrials closed marginally below the flatline Wednesday in volatile trading after the Federal Reserve forecast two more rate hikes in the new year.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+   "link": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+   "published": "2026-12-10T00:25:35.000Z",
+   "description": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Adobe&#x2019;s stock falls as weak outlook adds to the software sector&#x2019;s gloom",
+   "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+   "published": "2026-12-10T01:03:00.000Z",
+   "description": "Software maker&#x2019;s revenue projections, growth rate are red flags for investors.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Broadcom&#x2019;s stock rises as the chip maker expects revenue to double",
+   "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+   "published": "2026-12-10T01:04:00.000Z",
+   "description": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+   "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+   "published": "2026-12-10T01:05:00.000Z",
+   "description": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Cardinal Energy (TSX:CJ) Stock Looks Rich On Expanded 2026 Budget Plans",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cardinal-energy-tsx-cj-stock-011707130.html?.tsrc=rss",
+   "published": "2026-12-10T01:17:07.000Z",
+   "description": "Cardinal Energy has delivered a powerful multi year run, and the question for investors today is whether the current share price still lines up with what its earnings can justify. With that backdrop, the focus shifts to how the market is weighing its profit stream against the risks and cash demands of an expanding oil business. Over the past 5 years the stock has returned about 310.4%, which puts real pressure on buyers to judge whether the earnings base has kept pace with that kind of...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "What Is Galaxy Digital (GLXY) Gaining From This New Crypto Wealth Partnership?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/galaxy-digital-glxy-gaining-crypto-011741627.html?.tsrc=rss",
+   "published": "2026-12-10T01:17:41.000Z",
+   "description": "Galaxy Digital (NasdaqGS:GLXY) announced a new collaboration with UBS to support cryptocurrency lending and conversion for UBS clients. The arrangement allows eligible UBS account holders to lend digital assets such as bitcoin and convert positions into exchange traded products with spot crypto exposure. UBS plans to rely on Galaxy Digital's market and operational services to handle trading, custody and infrastructure for these digital asset flows. This new UBS partnership that channels...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
+   "link": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html?.tsrc=rss",
+   "published": "2026-12-10T01:17:45.000Z",
+   "description": "Core Scientific (NasdaqGS:CORZ) appointed Brittany Miller as Chief Operating Officer to lead its data center expansion and AI infrastructure push. Miller brings leadership experience from NTT, Microsoft, and Intel, with a background in large scale cloud and data center operations. The new COO role is tied to Core Scientific's shift toward colocation and high performance computing services away from Bitcoin mining. Brittany Miller's appointment to lead AI and high performance computing build...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Trump administration revokes American Bar Association's role accrediting law schools in escalating feud",
+   "link": "https://www.cnbc.com/2026/12/10/trump-american-bar-association-accrediting-law-schools.html",
+   "published": "2026-12-10T01:26:18.000Z",
+   "description": "The Trump administration on Wednesday stripped the leading US attorneys' organization of its 74-year-old role accrediting law schools.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss",
+   "published": "2026-12-10T01:26:52.000Z",
+   "description": "RResearchers said in a report that it would take 13 quantum computers operating simultaneously and powered by technology yet to be developed to crack a single Bitcoin private key in about 21 seconds.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "How Bitcoin’s ‘Crisis of Confidence’ Could Become ETH’s ‘Huge Opportunity’",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crisis-confidence-could-become-013006646.html?.tsrc=rss",
+   "published": "2026-12-10T01:30:06.000Z",
+   "description": "Quick Read Milk Road podcast host John Gillen says Bitcoin’s latest selloff reflects a “crisis of confidence” driven by fears about AI and potential weaknesses in its cryptography, rather than a liquidity crunch. Gillen sees an opportunity for Ethereum as...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Oil prices steady as supply outlook, U.S. inventory build weigh",
+   "link": "https://finance.yahoo.com/energy/articles/oil-prices-steady-supply-outlook-013013897.html?.tsrc=rss",
+   "published": "2026-12-10T01:30:13.000Z",
+   "description": "Investing.com-- Oil prices were largely unchanged in Asian trading Thursday after falling in the previous session, as expectations of rising global supplies and larger-than-expected U.S. crude and fuel inventories outweighed concerns over attacks on commercial shipping in the Middle East.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "I&#x2019;m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+   "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+   "published": "2026-12-10T01:45:00.000Z",
+   "description": "&#x201c;I haven&#x2019;t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Horizon Gold targets first gold at Gum Creek in 2028",
+   "link": "https://finance.yahoo.com/video/horizon-gold-targets-first-gold-015031227.html?.tsrc=rss",
+   "published": "2026-12-10T01:50:31.000Z",
+   "description": "Horizon Gold general manager of projects Sam Mizzi talked with Proactive about the development of the Gum Creek Gold Project in Western Australia, outlining the company's procurement strategy, project milestones and pathway towards first gold in the second half of 2028. Mizzi discussed what attracted him to Horizon Gold and how his experience in project development, contractor management and infrastructure delivery will support Gum Creek's progression towards construction. Following the completion of the definitive feasibility study (DFS) in July, Horizon Gold is advancing several key workstre",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "While Crypto ETFs Bleed, One Fund Just Absorbed 1.66% of Its Asset's Market Cap",
+   "link": "https://beincrypto.com/zcash-etf-inflows-market-cap-share/?.tsrc=rss",
+   "published": "2026-12-10T01:52:55.000Z",
+   "description": "Grayscale's Zcash ETF drew $221 million, 1.66% of ZEC's market cap, as Bitcoin and Ethereum ETFs saw billions flow out.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Gold prices mixed as Fed signals further rate hikes, investors await CPI data",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-mixed-fed-signals-015912115.html?.tsrc=rss",
+   "published": "2026-12-10T01:59:12.000Z",
+   "description": "Investing.com -- Gold prices were mixed on Wednesday as investors weighed the Federal Reserve’s signals for additional interest-rate increases next year against a more measured assessment of inflation from its chairman, while retreating Treasury yields provided some support to bullion.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "published": "2026-12-10T02:00:00.000Z",
+   "description": "&#x201c;This is a luxury problem, I know, but I don&#x2019;t want to blow this opportunity.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Core Scientific (CORZ) Stock Looks Overvalued Following Its 32% Slide",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/core-scientific-corz-stock-looks-021215599.html?.tsrc=rss",
+   "published": "2026-12-10T02:12:15.000Z",
+   "description": "Core Scientific has had a rough stretch on the market, and the share price pressure is putting fresh attention on what investors are really paying for its sales today. With the business leaning harder into AI data centers and away from Bitcoin mining, the key issue is whether the current US$11.84 price lines up with the revenue behind it. The stock has fallen 31.7% over the past year. This raises the question of whether that drop now better reflects or still misstates what its sales are...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "As Bitcoin Cracks $50,000 Long Positions Approach Record Highs",
+   "link": "https://beincrypto.com/bitcoin-long-positions-record-high-futures/?.tsrc=rss",
+   "published": "2026-12-10T02:28:00.000Z",
+   "description": "Speculative Bitcoin futures longs hit 12% of open interest, near a record, as BTC trades around $50,000 after the sell-off.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The S&P 500 Has Fallen 2 Decembers in a Row. A Third Would Be a First.",
+   "link": "https://www.fool.com/investing/2026/12/09/the-s-and-p-500-has-fallen-2-decembers-in-a-row-a-third-would-be-a-first/?.tsrc=rss",
+   "published": "2026-12-10T02:41:02.000Z",
+   "description": "December has a long record of rewarding stock investors, which makes the past two years stand out. Here's what the streak does and doesn't tell you.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "This hair loss stock is up 600% since its IPO. Here's why Cramer sees more upside",
+   "link": "https://www.cnbc.com/2026/12/09/this-stock-is-up-600percent-since-its-ipo-why-cramer-sees-more-upside.html",
+   "published": "2026-12-10T02:49:19.000Z",
+   "description": "CNBC's Jim Cramer cited promising clinical trial results for the company's hair-loss treatment, but cautioned that the stock is a speculative investment.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Midweek Oil Wrap: Brent Crude Holds Below $90 Despite Iran’s Hormuz Threats As US Oil Inventories Climb",
+   "link": "https://stocktwits.com/news-articles/markets/equity/midweek-oil-wrap-brent-crude-holds-below-90-despite-iran-s-hormuz-threats-as-us-oil-inventories-climb/cN5Zn6gR9Di?.tsrc=rss",
+   "published": "2026-12-10T02:50:01.000Z",
+   "description": "Brent crude prices were trading 0.01% lower at $89.69 per barrel at the time of writing even as tensions in the Strait of Hormuz have been growing.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Coinbase Global Calls Quantum Security ‘Code Red’ as It Plans for 2027 Growth",
+   "link": "https://www.marketbeat.com/instant-alerts/event-coinbase-global-calls-quantum-security-code-red-as-it-plans-for-2027-growth-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "published": "2026-12-10T03:12:07.000Z",
+   "description": "Coinbase Global (NASDAQ:COIN) has made protection against quantum computing risks its top internal priority while preparing to scale its trading, payments and other businesses in 2027, Chief Financial Officer Alesia Haas said at a Nasdaq conference. Speaking with Morgan Stanley Senior Fintech Analy",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "‘A New Cyclical Bull Just Started,’ Morgan Stanley’s Mike Wilson Just Said. Here’s How the Last 35 Bounces Like This One Ended for a 67-Year-Old’s $1 Million in an Index Fund",
+   "link": "https://247wallst.com/investing/2026/12/09/a-new-cyclical-bull-just-started-morgan-stanleys-mike-wilson-just-said-heres-how-the-last-35-bounces-like-this-one-ended-for-a-67-year-olds-1-million-in-an-index-fund/?.tsrc=rss",
+   "published": "2026-12-10T03:13:00.000Z",
+   "description": "Morgan Stanley's Mike Wilson told CNBC a new cyclical bull market started in November. The S&P 500 has bounced like this 35 times since 1950, and the low held in 14. Here is what each outcome did to a retiree's $1 million and his withdrawals.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+   "link": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+   "published": "2026-12-10T03:13:46.000Z",
+   "description": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+   "link": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
+   "published": "2026-12-10T03:25:23.000Z",
+   "description": "Trump said \"the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!\"",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates",
+   "link": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+   "published": "2026-12-10T03:29:47.000Z",
+   "description": "The Fed hiked its overnight benchmark rate by a quarter-percentage point, as was expected.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Bitcoin falls back below $50k as post-Fed rebound stalls",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-back-below-50k-035250210.html?.tsrc=rss",
+   "published": "2026-12-10T03:52:50.000Z",
+   "description": "Investing.com-- Bitcoin rose on Thursday, but pared initial gains to trade below key levels after the Federal Reserve hiked interest rates and signaled more monetary tightening next year.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "US stocks set to fall as forecasts show more rate rises to come",
+   "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+   "published": "2026-12-10T04:02:55.000Z",
+   "description": "Futures point to Nasdaq 100 and S&P 500 opening lower following hawkish interest rate projections",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Asia FX: Yen hovers near intervention zone as dollar firms after Fed hike",
+   "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107",
+   "published": "2026-12-10T04:05:06.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Asia markets choppy after Fed hikes, Nvidia files 10-Q",
+   "link": "https://www.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5077961",
+   "published": "2026-12-10T04:06:34.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+   "link": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
+   "published": "2026-12-10T04:08:54.000Z",
+   "description": "The Fed signaled more rate hikes but stocks erased losses. Nvidia filed its 10-Q late and Broadcom reported earnings.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Nvidia slashes Huang’s salary to $1 as chipmaker details mounting legal woes",
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-quarterly-report-as-governance-china-chip-scrutiny-mounts-5077582",
+   "published": "2026-12-10T04:12:15.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why is Samsung Electronics stock rising today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-rising-today-93CH-5078108",
+   "published": "2026-12-10T04:14:04.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why is SK Hynix stock rallying today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-rallying-today-93CH-5078109",
+   "published": "2026-12-10T04:14:06.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "DexCom director Kyle Malady sells $83,534 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/dexcom-director-kyle-malady-sells-83534-in-company-stock-93CH-5078113",
+   "published": "2026-12-10T04:16:04.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "LandBridge director David N. Capobianco sells $120M in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/landbridge-director-david-n-capobianco-sells-120m-in-stock-93CH-5078114",
+   "published": "2026-12-10T04:16:05.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "LandBridge Holdings sells $120 million in LandBridge stock",
+   "link": "https://www.investing.com/news/insider-trading-news/landbridge-holdings-sells-120-million-in-landbridge-stock-93CH-5078115",
+   "published": "2026-12-10T04:16:25.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Ahead of the quantum rush: AI’s security picks now up 457% and 119%",
+   "link": "https://www.investing.com/news/stock-market-news/ahead-of-the-quantum-rush-ais-security-picks-now-up-457-and-119-5078117",
+   "published": "2026-12-10T04:18:25.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
+   "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj?.tsrc=rss",
+   "published": "2026-12-10T04:24:57.000Z",
+   "description": "The Federal Open Market Committee (FOMC) unanimously voted 12–0 to hike benchmark interest rates by 25 basis points, citing elevated inflation and a strong job market.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Honda’s new boss wants to restore ’youthfulness’ at struggling automaker",
+   "link": "https://www.investing.com/news/stock-market-news/hondas-new-boss-wants-to-restore-youthfulness-at-struggling-automaker-5078127",
+   "published": "2026-12-10T04:30:26.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
+   "link": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
+   "published": "2026-12-10T04:38:54.000Z",
+   "description": "Princess Diana’s black “revenge dress,” worn the night Prince Charles admitted to infidelity on TV, sold for a record $7.2 million at Sotheby's.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  }
+ ]
+}

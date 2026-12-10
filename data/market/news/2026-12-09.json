@@ -1793,6 +1793,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
+   "link": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
+   "published": "2026-12-09T23:17:22.000Z",
+   "description": "CNBC's Jim Cramer said the short-term pain of higher interest rates is worth enduring if it means bringing inflation under control.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
    "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
    "link": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
    "published": "2026-12-09T23:20:02.000Z",
@@ -1824,6 +1833,24 @@
    "link": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
    "published": "2026-12-09T23:24:29.000Z",
    "description": "Congressional Republicans are racing to advance legislation to curb members of Congress and other government officials from profiting off the stock market.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "PKF accounting firms in US and UK in advanced talks to merge",
+   "link": "https://www.ft.com/content/1c1a266e-b087-4d2f-8f2a-b3aae820f065?syn-25a6b1a6=1",
+   "published": "2026-12-09T23:41:30.000Z",
+   "description": "Expected deal involving PKF O’Connor Davies and PKF Littlejohn highlights how private equity is reshaping the industry",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "IBM to show off its quantum progress as cyberattacks rekindle interest in Big Blue",
+   "link": "https://www.cnbc.com/2026/12/09/ibm-quantum-day-post-quantum-security.html",
+   "published": "2026-12-09T23:42:28.000Z",
+   "description": "The view of IBM as an early winner in quantum is gaining traction.",
    "source": "CNBC (top news)",
    "sourceId": "cnbc_top",
    "tier": "major"

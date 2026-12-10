@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T23:29:08.504Z",
+ "generated_at": "2026-12-10T04:42:14.736Z",
  "alerts": [
   {
    "kind": "news",
@@ -16,42 +16,6 @@
     "IDX_NDX",
     "ZN",
     "ES"
-   ]
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost",
-   "detail": "Yahoo Finance (headlines) · https://www.fool.com/coverage/stock-market-today/2026/12/09/1-crypto-market-today-dec-9-bitcoin-climbs-past-usd50-000-as-fed-raises-rates-and-wall-street-gets-a-major-crypto-policy-boost/?.tsrc=rss",
-   "instruments": [
-    "EURUSD",
-    "USDJPY",
-    "GBPUSD",
-    "USDCAD",
-    "GC",
-    "IDX_GSPC",
-    "IDX_NDX",
-    "ZN",
-    "ES",
-    "BTC"
-   ]
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Bitcoin Slips Below $50,000 After Fed Raises Rates by a Quarter Point",
-   "detail": "Yahoo Finance (headlines) · https://www.cryptoprowl.com/releases/bitcoin-slips-below-50000-after-fed-raises-rates-by-a-quarter-point-8319?.tsrc=rss",
-   "instruments": [
-    "EURUSD",
-    "USDJPY",
-    "GBPUSD",
-    "USDCAD",
-    "GC",
-    "IDX_GSPC",
-    "IDX_NDX",
-    "ZN",
-    "ES",
-    "BTC"
    ]
   },
   {
