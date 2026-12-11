@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T08:05:04.246Z",
+ "updated": "2026-12-11T11:12:08.866Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
    "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
    "ok": true,
-   "events": 105
+   "events": 103
   },
   {
    "url": "https://nfs.faireconomy.media/ff_calendar_nextweek.json",

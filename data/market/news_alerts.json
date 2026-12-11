@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-11T08:05:04.246Z",
+ "generated_at": "2026-12-11T11:12:08.866Z",
  "alerts": [
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
+   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+   "instruments": []
+  },
   {
    "kind": "central_bank",
    "severity": "warning",
