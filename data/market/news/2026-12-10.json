@@ -470,6 +470,15 @@
    "tier": "official"
   },
   {
+   "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
+   "link": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
+   "published": "2026-12-10T07:55:47.000Z",
+   "description": "Nipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
    "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
    "link": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
    "published": "2026-12-10T09:16:23.000Z",
@@ -1163,6 +1172,15 @@
    "tier": "major"
   },
   {
+   "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+   "link": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+   "published": "2026-12-10T19:04:09.000Z",
+   "description": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
    "title": "Here's the inflation breakdown for November 2026 — in one chart",
    "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
    "published": "2026-12-10T19:05:08.000Z",
@@ -1415,6 +1433,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now",
+   "link": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html",
+   "published": "2026-12-10T20:58:39.000Z",
+   "description": "We're reshaping our AI exposure as parts of the data center buildout that we once viewed as secular growth stories start to look more cyclical.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
    "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
    "link": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
    "published": "2026-12-10T20:59:16.000Z",
@@ -1476,6 +1503,15 @@
    "source": "Yahoo Finance (headlines)",
    "sourceId": "yahoo",
    "tier": "aggregator"
+  },
+  {
+   "title": "Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
+   "link": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
+   "published": "2026-12-10T21:03:54.000Z",
+   "description": "Jensen Huang's sudden rehiring at Nvidia last month sent the stock soaring. Less than three weeks later, that rally has been erased.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
   },
   {
    "title": "Revival Gold Completes CA$11.7 Million Private Placement With Strategic Investment",
@@ -1637,6 +1673,78 @@
    "description": "Nvidia&#x2019;s delayed 10-Q included a more expansive discussion of governance and regulatory risks, and analysts are split on how manageable these issues will be.",
    "source": "MarketWatch (top stories)",
    "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+   "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+   "published": "2026-12-10T21:39:00.000Z",
+   "description": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI&#x2019;s debt lifeline.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "These investors didn&#x2019;t blink when their retirement accounts fell 30%",
+   "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+   "published": "2026-12-10T22:13:00.000Z",
+   "description": "Lessons about whether to &#x201c;sell or stay&#x201d; as prices fall off a cliff.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+   "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+   "published": "2026-12-10T22:26:00.000Z",
+   "description": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them &#x2014; usually for good reason.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang&#x2019;s return",
+   "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+   "published": "2026-12-10T22:41:00.000Z",
+   "description": "The chip maker&#x2019;s stock has basically erased all of the gains it racked up following its CEO&#x2019;s reinstatement.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Clearing out my parents&#x2019; house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+   "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+   "published": "2026-12-10T22:45:00.000Z",
+   "description": "The Moneyist shares his five rules for downsizing.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "US regulators to scale back systemic risk designations for non-banks",
+   "link": "https://www.ft.com/content/a3bd3025-d6b1-4991-8272-c3a21265e5fa?syn-25a6b1a6=1",
+   "published": "2026-12-10T23:29:57.000Z",
+   "description": "Trump administration to shift focus from individual institutions to risky practices across markets",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Costco says it&#x2019;s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+   "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+   "published": "2026-12-10T23:32:00.000Z",
+   "description": "Costco said it had received $489 million so far in refunds from Trump&#x2019;s emergency-powers tariffs, or 90% of the refunds expected.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Cramer's lightning round: Buy Nextpower",
+   "link": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
+   "published": "2026-12-10T23:50:58.000Z",
+   "description": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
    "tier": "major"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:26:45.711Z",
+ "updated": "2026-12-11T08:05:04.246Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
@@ -2222,6 +2222,17 @@
    "impact": "low",
    "forecast": null,
    "previous": "54.9",
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
+   "date": "2026-12-10T21:30:00.000Z",
+   "currency": "AUD",
+   "country": "Australia",
+   "title": "Mid-Year Economic and Fiscal Outlook",
+   "impact": "low",
+   "forecast": null,
+   "previous": null,
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
   },

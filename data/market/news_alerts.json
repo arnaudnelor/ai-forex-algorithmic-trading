@@ -1,18 +1,11 @@
 {
- "generated_at": "2026-12-10T21:26:45.711Z",
+ "generated_at": "2026-12-11T08:05:04.246Z",
  "alerts": [
   {
    "kind": "central_bank",
    "severity": "warning",
    "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
    "detail": "Federal Reserve (press releases) · https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-   "instruments": []
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Frank Elderson: Interview with Milano Finanza",
-   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
    "instruments": []
   }
  ]
