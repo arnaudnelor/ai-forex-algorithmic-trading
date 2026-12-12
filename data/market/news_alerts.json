@@ -1,6 +1,17 @@
 {
- "generated_at": "2026-12-12T01:33:08.430Z",
+ "generated_at": "2026-12-12T04:33:17.591Z",
  "alerts": [
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Breaking Bitcoin requires computing power that doesn’t exist yet",
+   "detail": "Yahoo Finance (headlines) · https://finance.yahoo.com/markets/crypto/articles/breaking-bitcoin-requires-computing-power-021304790.html?.tsrc=rss",
+   "instruments": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ]
+  },
   {
    "kind": "news",
    "severity": "critical",
