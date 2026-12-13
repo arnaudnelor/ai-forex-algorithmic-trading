@@ -1,46 +1,11 @@
 {
- "generated_at": "2026-12-12T04:33:17.591Z",
+ "generated_at": "2026-12-13T04:51:15.930Z",
  "alerts": [
   {
    "kind": "news",
    "severity": "critical",
-   "title": "Breaking Bitcoin requires computing power that doesn’t exist yet",
-   "detail": "Yahoo Finance (headlines) · https://finance.yahoo.com/markets/crypto/articles/breaking-bitcoin-requires-computing-power-021304790.html?.tsrc=rss",
-   "instruments": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ]
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Meta soars in a tough week for the market. What's going right there",
-   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html",
-   "instruments": []
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-   "detail": "Federal Reserve (press releases) · https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-   "instruments": [
-    "EURUSD",
-    "USDJPY",
-    "GBPUSD",
-    "USDCAD",
-    "GC",
-    "IDX_GSPC",
-    "IDX_NDX",
-    "ZN",
-    "ES"
-   ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
-   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+   "title": "5 urgent governance challenges AI must answer",
+   "detail": "Investing.com (news) · https://www.investing.com/news/stock-market-news/5-urgent-governance-challenges-ai-must-answer-5083781",
    "instruments": []
   }
  ]
