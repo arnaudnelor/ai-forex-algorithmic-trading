@@ -1,12 +1,4 @@
 {
- "generated_at": "2026-12-13T04:51:15.930Z",
- "alerts": [
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "5 urgent governance challenges AI must answer",
-   "detail": "Investing.com (news) · https://www.investing.com/news/stock-market-news/5-urgent-governance-challenges-ai-must-answer-5083781",
-   "instruments": []
-  }
- ]
+ "generated_at": "2026-12-14T03:58:42.408Z",
+ "alerts": []
 }
