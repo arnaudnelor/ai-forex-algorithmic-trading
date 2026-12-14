@@ -1,4 +1,14 @@
 {
- "generated_at": "2026-12-14T03:58:42.408Z",
- "alerts": []
+ "generated_at": "2026-12-14T14:10:54.971Z",
+ "alerts": [
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Emerging Growth Research Highlights Granada Gold Mine's Ocean Partners Offtake Term Sheet",
+   "detail": "Yahoo Finance (headlines) · https://finance.yahoo.com/markets/commodities/articles/emerging-growth-research-highlights-granada-140000019.html?.tsrc=rss",
+   "instruments": [
+    "GC"
+   ]
+  }
+ ]
 }

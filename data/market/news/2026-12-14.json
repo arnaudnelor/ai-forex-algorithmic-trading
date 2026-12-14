@@ -297,6 +297,627 @@
    "source": "CNBC (top news)",
    "sourceId": "cnbc_top",
    "tier": "major"
+  },
+  {
+   "title": "Pipeline Politics: Canada's oil and Trump's trade war | FT Film",
+   "link": "https://www.ft.com/video/dcf4d992-11e3-4658-8f48-8bc3cb91934d?syn-25a6b1a6=1",
+   "published": "2026-12-14T05:00:00.000Z",
+   "description": "The FT's Canada correspondent Ilya Gridneff travels to the heart of Canada's oil sands to investigate the divisive politics of pipelines amid the country's trade war with the US",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks",
+   "link": "https://www.ft.com/content/4349e327-add7-47de-bdfe-8de83ab09af1?syn-25a6b1a6=1",
+   "published": "2026-12-14T05:00:10.000Z",
+   "description": "Big lenders bet that tech sell-off has run its course with bullish forecasts",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Pipeline politics weigh on Carney’s plans for Canada’s oil sands",
+   "link": "https://www.ft.com/content/4edce59e-7db6-45f3-80a6-0fde6a2d6e68?syn-25a6b1a6=1",
+   "published": "2026-12-14T05:00:19.000Z",
+   "description": "Prime minister faces strong opposition to his push to turbocharge country’s fossil fuel industry",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "China keeps disappointing even the pessimists",
+   "link": "https://www.ft.com/content/aa930e3b-a67f-4e36-8bf4-41514d1b7e58?syn-25a6b1a6=1",
+   "published": "2026-12-14T05:00:19.000Z",
+   "description": "The world’s worst-performing major stock market reveals a lot about the country’s problems",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "How rating agencies raised grades",
+   "link": "https://www.ft.com/content/bec17da3-9c66-4251-a1e6-48d1f7f8e517?syn-25a6b1a6=1",
+   "published": "2026-12-14T06:00:10.000Z",
+   "description": "Plus, Hong Kong lures hedge funds, that vital number and Mozart at Covent Garden",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Hyperscaler valuations are not OK",
+   "link": "https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff",
+   "published": "2026-12-14T06:00:10.000Z",
+   "description": "The depreciation illusion that suppresses big-tech’s PE ratios",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Global regulators intensify scrutiny of hedge fund trading in government bonds",
+   "link": "https://www.ft.com/content/00792056-c554-4dae-8ec5-12309e6fc409?syn-25a6b1a6=1",
+   "published": "2026-12-14T06:00:10.000Z",
+   "description": "Financial Stability Board presents plan to collect data on leveraged trades seen as key risk to financial system",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+   "link": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+   "published": "2026-12-14T06:27:40.000Z",
+   "description": "The trade wins with Canada and the EU have strengthened Modi's position in the run-up to the finalization of a trade deal with the U.S.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Markets are not scared enough",
+   "link": "https://www.ft.com/content/3bac88d9-d504-4993-a8c6-8f86d4f58540?syn-25a6b1a6=1",
+   "published": "2026-12-14T06:30:09.000Z",
+   "description": "Fear is spreading but capitulation is a ways off",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+   "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+   "published": "2026-12-14T06:49:05.000Z",
+   "description": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Watchdog warns private equity not to interfere in auditors’ work",
+   "link": "https://www.ft.com/content/09dad2bf-b8bb-4bd9-b1bb-cd2f5d6a3079?syn-25a6b1a6=1",
+   "published": "2026-12-14T07:00:08.000Z",
+   "description": "Comments by securities regulatory group Iosco come as concerns rise over buyout firms’ expansion into accountancy",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Rio Tinto raises $7bn to turbocharge copper investment",
+   "link": "https://www.ft.com/content/ae7c9005-435a-445a-8f85-6f9682b3294c?syn-25a6b1a6=1",
+   "published": "2026-12-14T07:59:59.000Z",
+   "description": "Miner announces three asset sales in push to boost copper business and return cash to investors",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+   "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+   "published": "2026-12-14T10:08:57.000Z",
+   "description": "The impact of the cyberattack was limited and did not threaten Britain's energy supply, but \"the hostile intent was clear,\" the U.K. government said.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;I&#x2019;m so stressed&#x2019;: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who&#x2019;s right?",
+   "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "published": "2026-12-14T10:15:00.000Z",
+   "description": "&#x201c;She makes $40,000 a year, and I make close to $150,000.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stocks rise as traders hold out hope for ‘Santa rally’",
+   "link": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
+   "published": "2026-12-14T10:36:26.000Z",
+   "description": "Asian equities are in positive territory and Wall Street is poised to gain at start of last full trading week of 2026",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
+   "link": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+   "published": "2026-12-14T10:45:51.000Z",
+   "description": "Altana Wealth is betting against U.S. life insurers, with founder Lee Robinson warning that their private credit bets could force a fire sale in 2027.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Morgan Stanley strategist says peak hawkishness is serving up a second &#x2018;fat pitch&#x2019; for stocks",
+   "link": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
+   "published": "2026-12-14T11:04:00.000Z",
+   "description": "Morgan Stanley&#x2019;s Mike Wilson thinks he can already see signs, from falling 2-year yields to reserve banking operations, that suggest the top is in for hawkish Fed expectations.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+   "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+   "published": "2026-12-14T11:07:32.000Z",
+   "description": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "My mother left me her jewelry 10 years ago. My sister now wants proof it&#x2019;s mine. How can I fight back?",
+   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "published": "2026-12-14T11:15:00.000Z",
+   "description": "&#x2018;I left the jewelry box at my father&#x2019;s house for personal reasons&#x2019;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Bill Ackman is steering clear of Nvidia&#x2019;s stock &#x2014; and says these three tech giants are easier to bet on",
+   "link": "https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c?mod=mw_rss_topstories",
+   "published": "2026-12-14T11:15:00.000Z",
+   "description": "The billionaire hedge-fund manager said predicting Nvidia&#x2019;s gross margin over the next five years is likely to become challenging.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
+   "link": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories",
+   "published": "2026-12-14T11:22:00.000Z",
+   "description": "Citadel Securities is watching out for a major options event as strategist Scott Redler points to weakening market internals and one group of buyers that is stalling out.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "The Triple-A slice of a bond is supposed to be Wall Street&#x2019;s safest bet. A struggling Syracuse mall proves otherwise.",
+   "link": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
+   "published": "2026-12-14T11:57:00.000Z",
+   "description": "All five principal-bearing classes of the $430 million commercial property bond backed by the Destiny USA mall in Syracuse were wiped out by its developer, Pyramid Management Group.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
+   "link": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+   "published": "2026-12-14T11:57:02.000Z",
+   "description": "Rio Tinto plans to invest an extra $4 billion in copper projects as CEO Simon Trott sees opportunity in data center demand despite the AI sell-off.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "The Anthropic post-IPO quiet period is over. Here&#x2019;s how Wall Street banks are valuing the AI giant.",
+   "link": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
+   "published": "2026-12-14T12:07:00.000Z",
+   "description": "The Wall Street banks that underwrote Anthropic&#x2019;s stock-market offering are now giving one word of advice now that the post-IPO quiet period is over: buy.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+   "link": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+   "published": "2026-12-14T12:13:32.000Z",
+   "description": "The deal comes ahead of BP’s Strategy Day, where investors will look for clues on how CEO Meg O’Neill plans to invest the company’s Iran war windfall.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
+   "link": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories",
+   "published": "2026-12-14T12:15:00.000Z",
+   "description": "Plus, Micron could take Nvidia&#x2019;s profit-growth crown, and Wall Street wonders whether Netflix&#x2019;s World Cup bet will pay off.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Bristol Myers, J&J drug fails to prevent repeat strokes in late-stage trial",
+   "link": "https://www.cnbc.com/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial.html",
+   "published": "2026-12-14T12:19:28.000Z",
+   "description": "The trial tested ‌the drug, milvexian, ‌alongside standard care in patients who had ⁠recently suffered a stroke ⁠or a mini-stroke.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+   "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+   "published": "2026-12-14T13:08:19.000Z",
+   "description": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "published": "2026-12-14T13:08:20.000Z",
+   "description": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+   "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+   "published": "2026-12-14T13:10:49.000Z",
+   "description": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "The S&P 500 will rise 21% next year, according to these strategists. Here&#x2019;s what investors are getting wrong about tech stocks.",
+   "link": "https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories",
+   "published": "2026-12-14T13:11:00.000Z",
+   "description": "A team at Oppenheimer see the benchmark index reaching 8,550 points by the end of next year on strong fundamentals.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+   "link": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
+   "published": "2026-12-14T13:14:07.000Z",
+   "description": "Goldman Sachs found hedge funds mainly adopt generative AI for efficiency. About half of managers surveyed in November used it to broaden research coverage.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Mega rich Americans are silently leaving Trump’s stock market. Here’s where their money’s going instead",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mega-rich-americans-silently-leaving-131500180.html?.tsrc=rss",
+   "published": "2026-12-14T13:15:00.000Z",
+   "description": "Stocks and bonds just don’t cut it anymore.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "A ‘Wave’ of Costly AI Data-Center Financing Needs Could Test the Market in 2027",
+   "link": "https://finance.yahoo.com/m/343e21fe-666e-3400-b375-8ceb1bf1b1f8/a-%E2%80%98wave%E2%80%99-of-costly-ai.html?.tsrc=rss",
+   "published": "2026-12-14T13:16:00.000Z",
+   "description": "AI data-center projects in early 2027 are in need of debt financing. Anthropic and other AI labs may have to backstop the projects, according to analysts at Needham.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Indices Claw Back Some Losses Friday After a Rough Week of Selling",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/indices-claw-back-losses-friday-131800347.html?.tsrc=rss",
+   "published": "2026-12-14T13:18:00.000Z",
+   "description": "Stock Preachers News Commentary - Stocks closed out a bruising week with Friday's session bringing a rebound off the lows. The S&P 500 rose 19.60 points (0.28%) on the day but still finished down 230.90 points (3.16%) on the week. The Nasdaq Composite jumped 253.62 points (1.09%) on the day while remaining down 598.82 points (2.48%) on the week, leaving traders a ladder of levels to watch as the new week opens. Active Companies from around the markets with current developments this week include:",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Turkey starts gold production at Niger's Inci mine, its first abroad through a state institution (recommended, straight news)",
+   "link": "http://www.intellinews.com/turkey-starts-gold-production-at-nigers-inci-mine-its-first-abroad-through-a-state-institution-recommended-straight-news/?.tsrc=rss",
+   "published": "2026-12-14T13:21:20.000Z",
+   "description": "Turkey has commenced gold production at the Inci mine in Niger's western Tillabéri region, marking what the Turkish energy ministry described as the country's first gold production abroad through a public institution. Turkish Energy and Natural Resources Minister Alparslan Bayraktar and Nigerien Mines Minister Ousmane Abarchi inaugurated the gold processing facility at Dargol on December 10, witnessing its first gold pour, the Turkish energy ministry said.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Iran’s crude oil certificate launch delayed by Oil Ministry procedures",
+   "link": "http://www.intellinews.com/irans-crude-oil-certificate-launch-delayed-by-oil-ministry-procedures/?.tsrc=rss",
+   "published": "2026-12-14T13:21:20.000Z",
+   "description": "Iran’s planned sale of crude oil through deposit certificates on its energy exchange has been delayed by considerations at the Oil Ministry and administrative procedures, a securities regulator official said. Hamid Yari, deputy for exchange supervision at the Securities and Exchange Organization, said the launch had been expected “one to two weeks earlier,” IRNA reported on December 14.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why Did Teradyne Stock Rise?",
+   "link": "https://www.trefis.com/stock/ter/articles/634665/why-did-teradyne-stock-rise/2026-12-14?.tsrc=rss",
+   "published": "2026-12-14T13:25:08.000Z",
+   "description": "Teradyne stock rose 6.8% on Friday, December 11. The S&P 500 gained 0.3% that day. The earnings calendar and S&P index announcements showed nothing for Teradyne from December 8 to December 11, yet all 16 other companies in its sub-industry, semiconductor materials and equipment, with a market value of $2 billion or more rose too. What lifted the group, and how much of the gain was Teradyne's own.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
+   "link": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings?.tsrc=rss",
+   "published": "2026-12-14T13:28:36.000Z",
+   "description": "It also spent $307 million buying back its STRC preferred stock, nearly 13 times as much, and raised its buyback program's cap to $5 billion.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "CEO.CA's Inside the Boardroom: Galantas Gold is Funded to Pour First Gold in 2027",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/ceo-cas-inside-boardroom-galantas-133000031.html?.tsrc=rss",
+   "published": "2026-12-14T13:30:00.000Z",
+   "description": "Toronto, Ontario--(Newsfile Corp. - December 14, 2026) - CEO.CA (\"CEO.CA\"), the leading investor social network in junior resource and venture stocks, shares exclusive updates with CEOs of junior mining explorers.Founded in 2012, CEO.CA, a wholly owned subsidiary of EarthLabs, Inc., is one of the most popular free financial websites and apps in Canada and for investors globally - with industry leading audience engagement and mobile functionality. Millions of people visit CEO.CA each year to...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Monday Amid Recovery in Global Stocks",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-equity-133033447.html?.tsrc=rss",
+   "published": "2026-12-14T13:30:33.000Z",
+   "description": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.2%, and the actively tra",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Oil prices rebound from 4-month lows on renewed attacks in the Middle East region",
+   "link": "https://finance.yahoo.com/markets/commodities/article/oil-rebounds-from-four-month-lows-133259064.html?.tsrc=rss",
+   "published": "2026-12-14T13:32:59.000Z",
+   "description": "Oil prices rebounded from four-month lows amid growing prospects of more Middle East attacks.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "What Are Boeing Stock Bears Missing?",
+   "link": "https://www.trefis.com/stock/ba/articles/634084/what-are-boeing-stock-bears-missing-2/2026-12-14?.tsrc=rss",
+   "published": "2026-12-14T13:35:39.000Z",
+   "description": "If you own or are weighing Boeing stock, look closely at its defense and space business, which builds fighter jets and missile parts for the U.S. military. You may still think of Boeing as an airliner maker struggling to speed up its factories, and the shares have lost about a fifth of their value over the past year while the S&P 500 gained about 4%. Yet the defense side has kept winning large contracts. So how much does defense now matter to Boeing.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
+   "link": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html",
+   "published": "2026-12-14T13:36:32.000Z",
+   "description": "Follow along as CNBC highlights the biggest stock moves of the day.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "If the Stock Market Crashes in 2027, History Says These Investors Will Be the Biggest Winners",
+   "link": "https://www.fool.com/investing/2026/12/14/if-the-stock-market-crashes-in-2027-history-says-these-investors-will-be-the-biggest-winners/?.tsrc=rss",
+   "published": "2026-12-14T13:41:02.000Z",
+   "description": "The market has wobbled recently, and the right strategy is more important than ever.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "We're selling more shares of a big 2026 winner to protect profits",
+   "link": "https://www.cnbc.com/investingclub/2026/12/14/were-selling-more-shares-of-a-big-2026-winner-to-protect-profits-.html",
+   "published": "2026-12-14T13:41:04.000Z",
+   "description": "We don't want to let our big gains slip away.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "The &#x2018;stunning&#x2019; failure of a stroke-prevention drug is rippling across several biopharma stocks",
+   "link": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
+   "published": "2026-12-14T13:42:00.000Z",
+   "description": "Shares of Bristol-Myers Squibb and Johnson & Johnson tumbled in premarket trade.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+   "link": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
+   "published": "2026-12-14T13:43:44.000Z",
+   "description": "CNBC is now accepting nominations for its 15th annual Disruptor 50 list.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Strategy Buys Another 500 Bitcoin As Price Crumbles",
+   "link": "https://www.cryptoprowl.com/releases/strategy-buys-another-500-bitcoin-as-price-crumbles-8360?.tsrc=rss",
+   "published": "2026-12-14T13:45:00.000Z",
+   "description": "Serial cryptocurrency acquirer Strategy (NASDAQ: $MSTR) bought another 500 Bitcoin (CRYPTO: $BTC) for $23.8 million...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bankwell Financial director Eric J. Dale buys $35,568 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/bankwell-financial-director-eric-j-dale-buys-35568-in-stock-93CH-5085395",
+   "published": "2026-12-14T13:46:06.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bankwell Financial director buys $17,515 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/bankwell-financial-director-buys-17515-in-company-stock-93CH-5085396",
+   "published": "2026-12-14T13:46:09.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Texas gave Musk’s companies $1.9 billion. Democrats have questions",
+   "link": "https://www.investing.com/news/stock-market-news/texas-gave-musks-companies-19-billion-democrats-have-questions-5085388",
+   "published": "2026-12-14T13:48:18.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Apple has more room to run as resilient iPhone demand overcomes sluggish smartphone market",
+   "link": "https://www.cnbc.com/2026/12/14/apple-to-gain-as-resilient-iphone-demand-overcomes-sluggish-smartphone-sales.html",
+   "published": "2026-12-14T13:49:49.000Z",
+   "description": "Apple will benefit even as the wider market for smartphone sales shows signs of slowing down in 2027, according to Citigroup.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Copa Holdings In Buy Zone After Airline Stocks Surge On Oil Prices",
+   "link": "https://finance.yahoo.com/m/9eee1f09-99eb-3670-ba23-435c4167ad3b/copa-holdings-in-buy-zone.html?.tsrc=rss",
+   "published": "2026-12-14T13:50:24.000Z",
+   "description": "Copa Holdings broke out last week. The stock is up more than 30% this year.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Here are Monday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Meta, Amazon, Apple, Abbott Labs & more",
+   "link": "https://www.cnbc.com/2026/12/14/big-monday-wall-street-analyst-calls-like-anthropic.html",
+   "published": "2026-12-14T13:51:22.000Z",
+   "description": "Here are Monday's biggest calls on Wall Street.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Canada November inflation cools more than expected to 2.4% as gas prices ease",
+   "link": "https://www.investing.com/news/economy-news/canada-november-inflation-cools-more-than-expected-to-24-as-gas-prices-ease-5085405",
+   "published": "2026-12-14T13:52:12.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "CoastalSouth Bancshares announces blackout period for 401(k) plan transactions",
+   "link": "https://www.investing.com/news/sec-filings/coastalsouth-bancshares-announces-blackout-period-for-401k-plan-transactions-93CH-5085406",
+   "published": "2026-12-14T13:52:42.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Update: US Equity Futures Rise Slightly Pre-Bell as Traders Assess Last Week's AI-Related Selloff",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-slightly-135249790.html?.tsrc=rss",
+   "published": "2026-12-14T13:52:49.000Z",
+   "description": "(Updates with economic data, recent oil price movement, world markets' overview and corporate stock",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Macron’s government survives 4 more no-confidence votes over budget",
+   "link": "https://www.investing.com/news/economy-news/french-government-survives-latest-noconfidence-vote-5084785",
+   "published": "2026-12-14T13:54:18.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Canada’s annual inflation rate falls sharply to 2.4% in November",
+   "link": "https://www.investing.com/news/economy-news/canadas-annual-inflation-rate-falls-sharply-to-24-in-november-5085378",
+   "published": "2026-12-14T13:54:31.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Futures rise after the worst December start since the 1980s",
+   "link": "https://finance.yahoo.com/video/futures-rise-after-the-worst-december-start-since-the-1980s-135558297.html?.tsrc=rss",
+   "published": "2026-12-14T13:55:58.000Z",
+   "description": "December got off to its worst start since the 1980s. \"The 8:30\" hosts break down the market as stock futures point higher, kicking off a busy week. Earnings from Oracle (ORCL) and Micron (MU) are on deck, and the G20 summit begins today in Miami.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Renforth Resources finds new surface gold at Parbec as 2026 field season wraps",
+   "link": "https://www.proactiveinvestors.com/companies/news/1103493/renforth-resources-finds-new-surface-gold-at-parbec-as-2026-field-season-wraps-1103493.html?.tsrc=rss",
+   "published": "2026-12-14T13:58:00.000Z",
+   "description": "Renforth Resources Inc (CSE:RFR, OTCQB:RFHRF) wrapped its 2026 field season with fresh surface gold at its Parbec deposit in Quebec, including 0.31 g/t Au over 3.9 metres from ground never sampled before. The result came from the wholly owned Parbec Gold Deposit in Malartic, where the same...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock Market Today: Dow Rises But Anthropic Tumbles Ahead Of Firm's IPO Lockup Expiration (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/32c1ddf2-7aa5-3449-a8c2-a2e159308967/stock-market-today%3A-dow-rises.html?.tsrc=rss",
+   "published": "2026-12-14T13:59:37.000Z",
+   "description": "The Dow Jones index rises Monday, but Anthropic stock tumbles ahead of its IPO lockup expiration Tuesday.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Selling a Rolex Before the New Year? What Rolex's Annual Price Rise Could Mean for Owners",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/selling-rolex-rolexs-annual-price-140000031.html?.tsrc=rss",
+   "published": "2026-12-14T14:00:00.000Z",
+   "description": "Rolex usually changes its UK prices in January, and in 2026 it raised them twice. Here is what that pattern means for owners deciding whether to sell a Rolex now or wait.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Emerging Growth Research Highlights Granada Gold Mine's Ocean Partners Offtake Term Sheet",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/emerging-growth-research-highlights-granada-140000019.html?.tsrc=rss",
+   "published": "2026-12-14T14:00:00.000Z",
+   "description": "Proposed Annual Shipments of 60,000 Wet Metric Tonnes Establish a Potential Pathway to Revenue in 2027NEW YORK CITY, NY / ACCESS Newswire / December 14, 2026 / Emerging Growth Research today announced the release of a Flash Report on (TSXV:GGM)(OTC PINK:GBBFF)(FSE:B6DA).The Flash Report highlights Granada's December 10, 2026 offtake term sheet with Ocean Partners USA, Inc.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "China’s new yuan loans rebound more than expected on policy support",
+   "link": "https://www.investing.com/news/economy-news/chinas-newyuan-loans-rebound-more-than-expected-on-policy-support-5084780",
+   "published": "2026-12-14T14:00:23.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Anthropic falls as lockup expiry overshadows bullish Wall Street calls",
+   "link": "https://www.investing.com/news/stock-market-news/wall-street-bullish-on-anthropic-as-analysts-initiate-coverage-after-ipo-5084729",
+   "published": "2026-12-14T14:00:36.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+   "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+   "published": "2026-12-14T14:00:44.000Z",
+   "description": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Friday’s top insider buys and sells: Agora, TXO, Navan, Carvana",
+   "link": "https://www.investing.com/news/stock-market-news/fridays-top-insider-buys-and-sells-agora-txo-navan-carvana-93CH-5085422",
+   "published": "2026-12-14T14:01:07.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
   }
  ]
 }
