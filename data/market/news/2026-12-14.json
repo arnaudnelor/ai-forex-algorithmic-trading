@@ -542,6 +542,15 @@
    "tier": "major"
   },
   {
+   "title": "Biggest Middle Eastern oil producers lift output to prewar levels, says Opec",
+   "link": "https://www.ft.com/content/b2d8c075-6bcd-4dce-ae3f-0cd249a975e1?syn-25a6b1a6=1",
+   "published": "2026-12-14T13:00:05.000Z",
+   "description": "Saudi Arabia, UAE and Iraq have raised production despite continued attacks on shipping",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
    "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
    "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
    "published": "2026-12-14T13:08:19.000Z",
@@ -917,6 +926,420 @@
    "description": "",
    "source": "Investing.com (news)",
    "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
+   "link": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+   "published": "2026-12-14T14:15:49.000Z",
+   "description": "Futures are modestly in the green, pointing to a higher open after last week's rough ride.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+   "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+   "published": "2026-12-14T14:32:45.000Z",
+   "description": "Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+   "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+   "published": "2026-12-14T14:35:08.000Z",
+   "description": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 &#x2014; and now even Apple is showing signs of breakdown",
+   "link": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
+   "published": "2026-12-14T14:38:00.000Z",
+   "description": "The Nasdaq-100 has done this before &#x2014; and it meant a selloff each time.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "North Sea oil is now in the hands of the B-team",
+   "link": "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e?syn-25a6b1a6=1",
+   "published": "2026-12-14T14:45:07.000Z",
+   "description": "After BP’s deal with Serica, the second line-up has a chance to outperform the big guns",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Tech stocks triggered a signal that could mean more selling into year-end, BTIG says",
+   "link": "https://www.cnbc.com/2026/12/14/tech-stocks-triggered-a-signal-that-could-mean-more-selling-into-year-end-btig-says.html",
+   "published": "2026-12-14T14:52:23.000Z",
+   "description": "It’ll likely get worse for tech before it gets better.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Inside Marc Benioff&#x2019;s race to save Salesforce from existential software doom",
+   "link": "https://www.marketwatch.com/story/inside-marc-benioffs-race-to-save-salesforce-from-existential-software-doom-822cb488?mod=mw_rss_topstories",
+   "published": "2026-12-14T14:55:00.000Z",
+   "description": "&#x2018;We are bigger and better&#x2019;: As the AI labs threaten traditional enterprise software, Benioff is reshaping his business.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "They landed jobs in one of the worst markets for new grads in years. Here&#x2019;s how they did it.",
+   "link": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
+   "published": "2026-12-14T15:00:00.000Z",
+   "description": "Tech has made it easy to apply to hundreds of jobs. But it&#x2019;s a mistake to approach the process as a numbers game, recent hires say. Here&#x2019;s what they did instead.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+   "published": "2026-12-14T15:00:00.000Z",
+   "description": "",
+   "source": "European Central Bank (press)",
+   "sourceId": "ecb",
+   "tier": "official"
+  },
+  {
+   "title": "Oura CEO Tom Hale on $625M Counsel Health deal, IPO plans",
+   "link": "https://www.cnbc.com/video/2026/12/14/oura-ceo-tom-hale-on-625m-counsel-health-deal-ipo-plans.html",
+   "published": "2026-12-14T15:26:37.000Z",
+   "description": "Oura CEO Tom Hale joins 'Squawk Box' to discuss details of the company's acquisition of Counsel Health, the company's health strategy, IPO plans, and more.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Accelerant Holdings (ARX): Is the $20.25 Buyout Creating an Attractive M&A Opportunity?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/accelerant-holdings-arx-20-25-152840154.html?.tsrc=rss",
+   "published": "2026-12-14T15:28:40.000Z",
+   "description": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. The Comstock Capital Value Fund focuses on mergers and acquisition opportunities, offering low correlation to the broader equity market. In the quarter, the Comstock Capital Value Fund returned 1.05% compared to the S&P 500 Index’s […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Wall Street’s Grand Bitcoin Experiment Is Showing Its Cracks",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/wall-street-grand-bitcoin-experiment-152959912.html?.tsrc=rss",
+   "published": "2026-12-14T15:29:59.000Z",
+   "description": "Wall Street’s push to carve out a place for Bitcoin in conventional investment portfolios is looking increasingly ill-timed.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
+   "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+   "published": "2026-12-14T15:30:36.000Z",
+   "description": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stock Market Today: Dow Up, Anthropic Reverses Higher; Telecom, Software Stocks Shine (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/32c1ddf2-7aa5-3449-a8c2-a2e159308967/stock-market-today%3A-dow-up%2C.html?.tsrc=rss",
+   "published": "2026-12-14T15:31:04.000Z",
+   "description": "Stock Market Today: The Dow Jones index gains Monday. Anthropic stock reverses higher. Software stocks and telecom plays shine.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "MSTY vs MSTU: 2 Ways to Play Strategy, 2 Different Ways to Lose",
+   "link": "https://247wallst.com/investing/etf/2026/12/14/msty-vs-mstu-2-ways-to-play-strategy-2-different-ways-to-lose/?.tsrc=rss",
+   "published": "2026-12-14T15:32:40.000Z",
+   "description": "Strategy's slide is testing two funds built on the same stock, one that pays weekly and one that doubles every move. Each hides a flaw that hits hardest for anyone near retirement. Which trap is worse?",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Oracle Moves Ahead of Earnings; Anthropic Shares Edge Lower | Stock Movers",
+   "link": "https://finance.yahoo.com/video/oracle-moves-ahead-earnings-anthropic-153414776.html?.tsrc=rss",
+   "published": "2026-12-14T15:34:14.000Z",
+   "description": "- Oracle (ORCL) shares are moving as the company's set to report earnings after the close of regular trading. The stock is on pace for its worst annual performance in 25 years. The software and cloud-computing company shares have tumbled 50% this year. - Meta (META) and Microsoft (MSFT) are a couple of stocks moving on AI-related headlines. One headline we're following is OpenAI's latest Astra model delivered strong benchmark results and elicited praise from early users, recovering from a disappointing launch just weeks earlier. - Anthropic (ANT) shares are lower this morning with a couple of ",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "S&P/TSX Composite Index Flat in Choppy Trade Mid-Morning, Base Metals Shares Post Biggest Losses",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-flat-153453349.html?.tsrc=rss",
+   "published": "2026-12-14T15:34:53.000Z",
+   "description": "The S&P/TSX Composite Index was flat in choppy trade mid-morning Monday, with steep losses in base m",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "MarketAxess (MKTX) Agrees to $6 Billion Acquisition by Intercontinental Exchange",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/marketaxess-mktx-agrees-6-billion-153550117.html?.tsrc=rss",
+   "published": "2026-12-14T15:35:50.000Z",
+   "description": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. The Comstock Capital Value Fund focuses on mergers and acquisition opportunities, offering low correlation to the broader equity market. In the quarter, the Comstock Capital Value Fund returned 1.05% compared to the S&P 500 Index’s […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin Nears a Weekly Death Cross: What Happened the Last Time It Flashed?",
+   "link": "https://beincrypto.com/bitcoin-weekly-death-cross-what-happened-last-time/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-14T15:37:46.000Z",
+   "description": "Bitcoin is nearing a weekly death cross. Here is what happened the last time and which levels traders are watching.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Rich TV stocks to watch: Bitcoin rebounds as quantum fears grow",
+   "link": "https://investorshub.advfn.com/market-news/article/41791/stocks-to-watch-bitcoin-quantum-computing-december-2026?.tsrc=rss",
+   "published": "2026-12-14T15:38:22.000Z",
+   "description": "Key highlights Bitcoin’s recent sell-off has renewed interest in cryptocurrency stocks, including Coinbase, MARA Holdings and Strategy. Quantum computing and cybersecurity stocks are attracting attention amid growing concerns about blockchain security.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Riot Platforms Slid 7.5% Friday. Its $573 Million Bridge Loan Comes Due December 31",
+   "link": "https://www.tikr.com/blog/riot-platforms-slid-7-5-friday-its-573-million-bridge-loan-comes-due-december-31?ref=yahoofinance&tlnk=yf-261214-jmvcf4j2&.tsrc=rss",
+   "published": "2026-12-14T15:38:26.000Z",
+   "description": "Key TakeawaysRiot Platforms fell 7. 5% to $16.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Nvidia could be at &#x2018;higher risk&#x2019; as neoclouds struggle with financing, an analyst says",
+   "link": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+   "published": "2026-12-14T15:39:00.000Z",
+   "description": "An analyst cut his estimates for the chip maker&#x2019;s future revenue as its neocloud partners face challenges with financing.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Energy stocks 2027 outlook: Weighing oil surplus risks against supply shocks",
+   "link": "https://finance.yahoo.com/energy/articles/energy-stocks-2027-outlook-weighing-154124891.html?.tsrc=rss",
+   "published": "2026-12-14T15:41:24.000Z",
+   "description": "Investing.com -- The energy sector enters 2027 with a tug-of-war. A forecast supply surplus pulls prices down, while war-related disruption pushes them up. Brent Oil (LCO) trades at $85.55 (as of Dec 14, 2026, 4:10 PM CET). That is down 10.76% over one month and 19.07% over three months, yet still up 40.56% year to date. The 52-week range is $58.72–$119.50.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Invest in gold?: The pricing outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
+   "link": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
+   "published": "2026-12-14T15:45:32.000Z",
+   "description": "A strong dollar and higher interest rates can weigh on gold prices. Here’s what investors should consider before adding gold to their portfolios.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
+   "link": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
+   "published": "2026-12-14T15:46:07.000Z",
+   "description": "Falling energy prices and weak economic data have prompted traders to decrease their bets on interest rate rises",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Wall St up as megacaps, chip stocks recoup losses",
+   "link": "https://www.investing.com/news/economy-news/us-stock-futures-muted-as-ai-stocks-steady-after-selloff-5084882",
+   "published": "2026-12-14T15:48:18.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Worried About the Next Bear Market? Here's the 1 ETF That History Says Has Always Come Back Stronger.",
+   "link": "https://www.fool.com/investing/2026/12/14/worried-about-the-next-bear-market-heres-the-1-etf-that-history-says-has-always-come-back-stronger/?.tsrc=rss",
+   "published": "2026-12-14T15:50:02.000Z",
+   "description": "The Vanguard Information Technology ETF returned 245% in the most recent bull market.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Greece stocks lower at close of trade; Athens General Composite down 3.33%",
+   "link": "https://www.investing.com/news/stock-market-news/greece-stocks-lower-at-close-of-trade-athens-general-composite-down-333-5085627",
+   "published": "2026-12-14T15:50:03.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Dentsply Sirona stock hits 52-week low at 7.77 USD",
+   "link": "https://www.investing.com/news/company-news/dentsply-sirona-stock-hits-52week-low-at-777-usd-93CH-5085628",
+   "published": "2026-12-14T15:50:52.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "‘Bitcoin’s Elliptic Curve Encryption Is Secure,’ Says Michael Saylor. Strategy Just Rose 3% After Raising Its Preferred Buyback Cap to $5 Billion",
+   "link": "https://247wallst.com/investing/2026/12/14/bitcoins-elliptic-curve-encryption-is-secure-says-michael-saylor-strategy-just-rose-3-after-raising-its-preferred-buyback-cap-to-5-billion/?.tsrc=rss",
+   "published": "2026-12-14T15:52:23.000Z",
+   "description": "While Michael Saylor dismisses the quantum panic rattling crypto, Strategy quietly made a filing move aimed at its own capital structure. Why that matters more to shareholders than Bitcoin's price, and what could strain it next, may surprise you.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Surging demand for office space gives new life to the Chrysler Building",
+   "link": "https://www.cnbc.com/2026/12/14/surging-demand-for-office-space-gives-new-life-to-chrysler-building.html",
+   "published": "2026-12-14T15:54:20.000Z",
+   "description": "The Chrysler Building is getting a $100 million glow-up under its new owner, with hopes that soaring demand for office space restores the building's glory.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stocks rise, euro extends decline as G20 summit gets under way",
+   "link": "https://www.investing.com/news/stock-market-news/asia-stocks-bounce-eyes-on-central-banks-and-nvidia-5084159",
+   "published": "2026-12-14T15:54:22.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Chipotle’s new AI-powered tool predicts how much food to cook at restaurants",
+   "link": "https://www.investing.com/news/stock-market-news/chipotles-new-aipowered-tool-predicts-how-much-food-to-cook-at-restaurants-5085610",
+   "published": "2026-12-14T15:54:36.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Oruka Therapeutics stock price target raised to $180 by Stifel on psoriasis data",
+   "link": "https://www.investing.com/news/analyst-ratings/oruka-therapeutics-stock-price-target-raised-to-180-by-stifel-on-psoriasis-data-93CH-5085630",
+   "published": "2026-12-14T15:54:53.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Israel stocks higher at close of trade; TA 35 up 1.93%",
+   "link": "https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-193-5085631",
+   "published": "2026-12-14T15:55:03.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Norway stocks higher at close of trade; Oslo OBX up 1.01%",
+   "link": "https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-101-5085632",
+   "published": "2026-12-14T15:55:29.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Strive Adds Another 100 BTC to Its Growing Bitcoin Stash",
+   "link": "https://www.cryptoprowl.com/releases/strive-adds-another-100-btc-to-its-growing-bitcoin-stash-8379?.tsrc=rss",
+   "published": "2026-12-14T15:59:00.000Z",
+   "description": "Bitcoin (CRYPTO: $BTC) treasury company Strive (NASDAQ: $ASST) added roughly 100 more Bitcoin to its holdings last ...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Before the bell: Bitcoin slips as the dollar flexes",
+   "link": "https://www.thestreet.com/crypto/markets/before-the-bell-bitcoin-slips-as-the-dollar-flexes?.tsrc=rss",
+   "published": "2026-12-14T15:59:39.000Z",
+   "description": "Bitcoin started the week lower as the dollar hit a new high for the year and Wall Street analysts cut their crypto targets.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Boeing shares slide as GE engine fix raises fresh 777X delay fears",
+   "link": "https://www.investing.com/news/stock-market-news/boeing-shares-slide-as-ge-engine-fix-raises-fresh-777x-uncertainty-5085572",
+   "published": "2026-12-14T16:00:28.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Strategy Keeps Up Its Weekly Bitcoin Buying, Adding 500 BTC for a Second Straight Week",
+   "link": "https://unchainedcrypto.com/strategy-keeps-up-its-weekly-bitcoin-buying-adding-500-btc-for-a-second-straight-week/?.tsrc=rss",
+   "published": "2026-12-14T16:00:34.000Z",
+   "description": "Strategy has reported a bitcoin purchase in each of its last four weekly filings, 2,652 BTC in all by Unchained’s math, and its average cost per coin has slipped to $75,392.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "PepsiCo shares climb as potential CEO shakeup fuels turnaround hopes",
+   "link": "https://www.investing.com/news/stock-market-news/pepsico-shares-climb-as-potential-ceo-shakeup-fuels-turnaround-hopes-5085634",
+   "published": "2026-12-14T16:00:42.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Transformer Oil Market Forecast to Grow from $2.18 Billion (2026) to $2.87 Billion by 2031, Profiling Nynas, Ergon, APAR Industries, Shell, Cargill & Other Key Players",
+   "link": "https://finance.yahoo.com/energy/articles/transformer-oil-market-forecast-grow-160400787.html?.tsrc=rss",
+   "published": "2026-12-14T16:04:00.000Z",
+   "description": "Grid expansion, renewable integration and transformer replacement programs are sustaining demand, with mineral oil the largest segment and bio-based and ester fluids gaining ground where fire safety matters.Dublin, Dec. 14, 2026 (GLOBE NEWSWIRE) -- \"Transformer Oil Market: Global Forecast to 2031\" has been added to ResearchAndMarkets.com's offering. The global transformer oil market is projected to grow from USD 2.18 billion in 2026 to USD 2.87 billion by 2031, registering a CAGR of 5.6%. Growth",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why Did Snowflake Stock Fall On Friday?",
+   "link": "https://www.trefis.com/stock/snow/articles/634661/why-did-snowflake-stock-fall-on-friday/2026-12-14?.tsrc=rss",
+   "published": "2026-12-14T16:05:16.000Z",
+   "description": "Snowflake stock fell 5.2% on Friday, December 11. The S&P 500 rose 0.3% the same day. The earnings calendar and S&P index changes showed nothing for the company from December 8 to December 11. Most other large application software companies fell that day too, but only a handful fell 5% or more.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
+   "link": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
+   "published": "2026-12-14T16:09:06.000Z",
+   "description": "Companies including Darden Restaurants and Stanley Black & Decker have filed blackout notices for the Principal Financial Group outage. Here's what to know.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Bitcoin Ends 9-Week Slide as Strategy Spends Big on STRC",
+   "link": "https://finance.yahoo.com/video/bitcoin-ends-9-week-slide-as-strategy-spends-big-on-strc-161701325.html?.tsrc=rss",
+   "published": "2026-12-14T16:17:01.000Z",
+   "description": "Michael Saylor is buying Bitcoin, but Strategy is spending five times more on STRC buybacks this quarter, totaling $2.3 billion. What does that say about the company's capital strategy? Plus, Bitcoin finally breaks its nine-week losing streak. Is the worst behind us, or is this just a temporary reprieve? Scott Melker breaks down these stories and the latest developments moving crypto markets on The Daily Wolf.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The S&P 500 is Nearly 10% Below Its Peak. Analysts Said There Could be More Pain Ahead.",
+   "link": "https://www.ibtimes.com/wall-street-strategists-warn-more-sp500-selling-3810857?.tsrc=rss",
+   "published": "2026-12-14T16:17:59.000Z",
+   "description": "November's midterm elections, Anthropic's historic stock market debut, Jensen Huang's return to the helm of Nvidia and last week's Federal Reserve meeting have all failed to deliver the breakthrough investors were anticipating.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
    "tier": "aggregator"
   }
  ]

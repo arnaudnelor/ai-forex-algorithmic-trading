@@ -1,13 +1,20 @@
 {
- "generated_at": "2026-12-14T14:10:54.971Z",
+ "generated_at": "2026-12-14T16:25:03.771Z",
  "alerts": [
   {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Emerging Growth Research Highlights Granada Gold Mine's Ocean Partners Offtake Term Sheet",
-   "detail": "Yahoo Finance (headlines) · https://finance.yahoo.com/markets/commodities/articles/emerging-growth-research-highlights-granada-140000019.html?.tsrc=rss",
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
    "instruments": [
-    "GC"
+    "EURUSD",
+    "EURGBP",
+    "EURJPY",
+    "EURCHF",
+    "IDX_GDAXI",
+    "IDX_STOXX50E",
+    "IDX_FCHI",
+    "6E"
    ]
   }
  ]
