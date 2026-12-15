@@ -1341,6 +1341,186 @@
    "source": "Yahoo Finance (headlines)",
    "sourceId": "yahoo",
    "tier": "aggregator"
+  },
+  {
+   "title": "ECB selects design for new euro banknotes",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+   "published": "2026-12-14T16:40:00.000Z",
+   "description": "",
+   "source": "European Central Bank (press)",
+   "sourceId": "ecb",
+   "tier": "official"
+  },
+  {
+   "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+   "published": "2026-12-14T16:45:00.000Z",
+   "description": "The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting support fee.The 2027 PCAOB budget totals $349.9 million. The 2027 budget reflects a 3.4% ($12.2…",
+   "source": "US SEC (press releases)",
+   "sourceId": "sec",
+   "tier": "official"
+  },
+  {
+   "title": "How Melrose might wring more out of its private equity suitors",
+   "link": "https://www.ft.com/content/02b92c7f-ef98-4ad1-bab0-3e2b2e48c10a?syn-25a6b1a6=1",
+   "published": "2026-12-14T17:28:42.000Z",
+   "description": "Aerospace group expects its free cash flow to quadruple to £600mn by 2029",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Wall Street banks bullish on Anthropic as quiet period ends",
+   "link": "https://www.ft.com/content/4a3c8979-9f9e-4fe6-9953-5224e02bf491?syn-25a6b1a6=1",
+   "published": "2026-12-14T18:30:36.000Z",
+   "description": "A total of 46 out of 50 lenders and research groups open coverage with ‘buy’ ratings",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Boeing to cut more than 800 workers in Washington state",
+   "link": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+   "published": "2026-12-14T19:25:52.000Z",
+   "description": "The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+   "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+   "published": "2026-12-14T19:41:38.000Z",
+   "description": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Don't look now: Nasdaq-100 nears ‘death cross’ technical pattern",
+   "link": "https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html",
+   "published": "2026-12-14T19:51:28.000Z",
+   "description": "The tech-heavy Nasdaq-100 index is nearing a technical price chart pattern called a 'death cross.'",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+   "link": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+   "published": "2026-12-14T20:12:47.000Z",
+   "description": "OpenAI introduced a new interface called Skydive that lets users control a computer by speaking to it.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+   "link": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
+   "published": "2026-12-14T20:12:53.000Z",
+   "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Use the market’s fourth-quarter slide to make these smart tax moves",
+   "link": "https://www.cnbc.com/2026/12/14/2026-year-end-tax-moves-stock-market-sell-off.html",
+   "published": "2026-12-14T20:36:11.000Z",
+   "description": "The S&P 500 is down 8% in the fourth quarter, but the news isn't all bad for investors.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Credit Karma Tax review 2026: Plans, pricing, early refunds and more",
+   "link": "https://www.cnbc.com/select/credit-karma-tax-review/",
+   "published": "2026-12-14T20:51:47.000Z",
+   "description": "Credit Karma Tax combines free federal filing with a low flat rate for state returns.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Should you skip your employer's 401(k)? Here's what financial planners say",
+   "link": "https://www.cnbc.com/make-it/2026/12/14/should-you-contribute-to-your-employers-401k.html",
+   "published": "2026-12-14T21:13:38.000Z",
+   "description": "The recent Principal outage may have some savers questioning their 401(k) plan administrator. Money pros say it's probably still worth contributing.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
+   "link": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
+   "published": "2026-12-14T21:13:44.000Z",
+   "description": "Principal Financial Group on Monday said customers can now log in and view their accounts after an outage lasting more than one week.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
+   "link": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
+   "published": "2026-12-14T21:28:44.000Z",
+   "description": "The audit was ordered by outgoing Republican Gov. Greg Abbott.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Why this stock-market correction still hasn&#x2019;t hit bottom",
+   "link": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
+   "published": "2026-12-14T21:59:00.000Z",
+   "description": "A contrarian analysis of stock-market timers&#x2019; sentiment indicates things need to get worse before they&#x2019;ll get better",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "A new Social Security proposal would raise taxes &#x2014; but also benefits for the &#x2018;most vulnerable&#x2019;",
+   "link": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
+   "published": "2026-12-14T22:12:00.000Z",
+   "description": "Sen. Jeff Merkley&#x2019;s proposal could extend program&#x2019;s solvency another 50 years, one analysis says",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+   "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+   "published": "2026-12-14T22:27:41.000Z",
+   "description": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Judge dismisses criminal leak case against James Comey",
+   "link": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+   "published": "2026-12-14T22:42:01.000Z",
+   "description": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+   "link": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+   "published": "2026-12-14T23:29:10.000Z",
+   "description": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+   "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+   "published": "2026-12-14T23:51:05.000Z",
+   "description": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
   }
  ]
 }

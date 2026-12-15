@@ -1,0 +1,536 @@
+{
+ "date": "2026-12-15",
+ "items": [
+  {
+   "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+   "link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+   "published": "2026-12-15T00:06:26.000Z",
+   "description": "It comes after the Commodity Futures Trading Commission finalized a rule related to prediction markets earlier this month.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+   "link": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+   "published": "2026-12-15T00:30:14.000Z",
+   "description": "The internet may get a lot scarier before it gets safer, according to Cloudflare CEO Matthew Prince.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;I&#x2019;m so stressed&#x2019;: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who&#x2019;s right?",
+   "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "published": "2026-12-15T01:15:00.000Z",
+   "description": "&#x201c;She makes $40,000 a year, and I make close to $150,000.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it&#x2019;s mine. What can I do?",
+   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "published": "2026-12-15T02:15:00.000Z",
+   "description": "&#x2018;I left the jewelry box at my father&#x2019;s house for personal reasons&#x2019;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+   "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+   "published": "2026-12-15T03:30:00.000Z",
+   "description": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Scotland’s financial sector seeks to return to the top table",
+   "link": "https://www.ft.com/content/037f5b13-df26-45b1-9aa7-25bf8c6d3588?syn-25a6b1a6=1",
+   "published": "2026-12-15T05:00:09.000Z",
+   "description": "Despite remaining home to managers such as Baillie Gifford and Aberdeen, Edinburgh has struggled with industry consolidation",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "The factors driving ‘le spread’ ahead of French elections",
+   "link": "https://www.ft.com/content/fb4051ac-8f6f-4e57-bcc3-42f17c1594b7?syn-25a6b1a6=1",
+   "published": "2026-12-15T05:00:17.000Z",
+   "description": "Betting markets on presidential candidates are proving influential on bond yields",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Chinese borrowing costs sink to record lows as investors bet on deflation",
+   "link": "https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df?syn-25a6b1a6=1",
+   "published": "2026-12-15T05:00:17.000Z",
+   "description": "Ten-year yields have hit 1.5% as China defies global bond sell-off",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Partners Group blames State Street for fund reporting error",
+   "link": "https://www.ft.com/content/36793eb0-1add-4ad6-8307-dac69b9f07e6?syn-25a6b1a6=1",
+   "published": "2026-12-15T05:00:17.000Z",
+   "description": "Swiss buyout group suffered share price fall on the back of investor withdrawals",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "UK ‘regulating a world which doesn’t exist any more’ after blocking £2bn merger",
+   "link": "https://www.ft.com/content/0425a13e-1361-4278-a3fd-98d20500cc38?syn-25a6b1a6=1",
+   "published": "2026-12-15T05:00:18.000Z",
+   "description": "Telefónica boss says Britain is behind EU in addressing its dependence on US tech",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Caribbean leader alleges ‘hysteria’ over bitcoin investor’s libertarian enclave",
+   "link": "https://www.ft.com/content/d5b1dfb6-aea2-4bda-b8f3-ec628a3b488a?syn-25a6b1a6=1",
+   "published": "2026-12-15T05:00:18.000Z",
+   "description": "Premier of Nevis defends plans to grant private development its own court and legal code amid backlash",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Masa Son’s AI stress test",
+   "link": "https://www.ft.com/content/28a8f10a-e0d0-45af-b111-14c6f3314020?syn-25a6b1a6=1",
+   "published": "2026-12-15T05:00:28.000Z",
+   "description": "The SoftBank boss has been forced on to the defensive",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Australian central bank sells almost half its gold reserves",
+   "link": "https://www.ft.com/content/e19a5cff-e247-4a2f-abde-8952abe9addb?syn-25a6b1a6=1",
+   "published": "2026-12-15T05:39:48.000Z",
+   "description": "First divestment in nearly 30 years comes as weak currency prompts redistribution of forex holdings",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "How governments finance themselves at stale prices",
+   "link": "https://www.ft.com/content/48d84e6f-cca5-4280-96c1-056009da5b46",
+   "published": "2026-12-15T06:00:08.000Z",
+   "description": "Tricks of the trade",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "The rise of the chip-dollar",
+   "link": "https://www.ft.com/content/4528dfb5-4061-4600-88ee-2ae4cc3f2235?syn-25a6b1a6=1",
+   "published": "2026-12-15T06:30:07.000Z",
+   "description": "De-dollarisation, postponed",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+   "link": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+   "published": "2026-12-15T08:33:48.000Z",
+   "description": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "A winning European hedge fund shares its top five stock picks &#x2014; and the high-flying pharma it&#x2019;s betting against",
+   "link": "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories",
+   "published": "2026-12-15T08:51:00.000Z",
+   "description": "This fund manager will avoid sectors whose revenues are determined by externalities &#x2014; and bet against the stocks his firm has researched on the long side.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+   "link": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+   "published": "2026-12-15T08:58:13.000Z",
+   "description": "The countries have a trade \"truce\" that had been extended through Jan. 10, though that date is fast approaching.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+   "link": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+   "published": "2026-12-15T09:10:31.000Z",
+   "description": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "UK regulator ditches £9.1bn car finance compensation scheme",
+   "link": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
+   "published": "2026-12-15T09:30:12.000Z",
+   "description": "Financial Conduct Authority will no longer defend legal challenges to under-fire scheme",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Why Oracle&#x2019;s earnings beat could bring good news for the AI trade",
+   "link": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+   "published": "2026-12-15T09:34:00.000Z",
+   "description": "Oracle&#x2019;s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+   "link": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
+   "published": "2026-12-15T10:00:01.000Z",
+   "description": "CNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Oracle Earnings Suggest Its Massive AI Bet Is Paying Off",
+   "link": "https://finance.yahoo.com/m/30090c53-d59f-3023-89ab-99fe0f7a083f/oracle-earnings-suggest-its.html?.tsrc=rss",
+   "published": "2026-12-15T10:02:00.000Z",
+   "description": "Oracle reported solid fiscal second-quarter financial results on Monday suggesting its continuing AI spending is paying off.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "US Stock Futures Rise After Oracle Earnings Beat as Investors Await Inflation Data and Bitcoin Falls: Dow Jones, S&P, Nasdaq, Wall Street",
+   "link": "https://investorshub.advfn.com/market-news/article/41836/us-stock-futures-rise-after-oracle-earnings-beat-as-investors-await-inflation-data-and-bitcoin-falls-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+   "published": "2026-12-15T10:02:15.000Z",
+   "description": "US stock futures advanced on Tuesday following stronger-than-expected quarterly results from Oracle (NYSE:ORCL), supported by growing demand for artificial intelligence infrastructure. Meanwhile, Nvidia (NASDAQ:NVDA) has reportedly extended payment terms for major customers, including Amazon (NASDAQ:AMZN), while investors await November’s US producer price data for further indications of inflationary pressures.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Oil Prices Decline as Global Supply Surplus Expectations Offset Saudi Production Cuts",
+   "link": "https://investorshub.advfn.com/market-news/article/41838/oil-prices-decline-as-global-supply-surplus-expectations-offset-saudi-production-cuts?.tsrc=rss",
+   "published": "2026-12-15T10:04:33.000Z",
+   "description": "Oil prices moved lower on Tuesday as expectations of excess global supplies in 2027 outweighed the impact of substantial production cuts by Saudi Arabia and continued disruptions to shipping in the Middle East. At 09:10 GMT, Brent crude futures fell 61 cents, or 0.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Gold Rebounds as Lower Oil Prices Ease Inflation Concerns, While Strong Dollar Limits Gains",
+   "link": "https://investorshub.advfn.com/market-news/article/41842/gold-rebounds-as-lower-oil-prices-ease-inflation-concerns-while-strong-dollar-limits-gains?.tsrc=rss",
+   "published": "2026-12-15T10:11:27.000Z",
+   "description": "Gold prices advanced on Tuesday as declining crude oil prices helped moderate inflation concerns, although continued US dollar strength and expectations of further Federal Reserve interest rate increases limited gains. At 06:42 GMT, spot gold was trading 0.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "&#x2018;We&#x2019;ll never run out of money&#x2019;: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+   "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+   "published": "2026-12-15T10:15:00.000Z",
+   "description": "&#x201c;My career was in finance, so I am savvier than many about money.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stifel keeps 'buy' rating on Endeavour as Houndé gold resource jumps",
+   "link": "https://www.proactiveinvestors.com/companies/news/1103566/stifel-keeps-buy-rating-on-endeavour-as-hounde-gold-resource-jumps-1103566.html?.tsrc=rss",
+   "published": "2026-12-15T10:15:00.000Z",
+   "description": "Stifel has maintained its 'buy' rating and 4,800p price target on Endeavour Mining PLC (LSE:EDV, TSX:EDV, OTCQX:EDVMF), West Africa's largest gold producer, after the company announced a maiden indicated resource at its Houndé mine in Burkina Faso. The Vindaloo Deeps deposit contains an...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+   "link": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+   "published": "2026-12-15T10:15:42.000Z",
+   "description": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh&#x2019;s Fed clouds the outlook",
+   "link": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
+   "published": "2026-12-15T10:16:00.000Z",
+   "description": "The year hasn&#x2019;t even ended and the first of the big Wall Street investment banks&#x2019; S&P 500 target prices for 2027 are starting to buckle already.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Read the email threatening to end the Lakers' TV deal",
+   "link": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
+   "published": "2026-12-15T10:29:23.000Z",
+   "description": "Charter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Warren Buffett left 99% of his estate to charity, but that&#x2019;s not the most surprising part",
+   "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "published": "2026-12-15T10:30:00.000Z",
+   "description": "The final tally of his estate reads much like his investment decisions.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Onyx Gold Caps Breakthrough Campaign at Munro-Croesus with Expanded Argus Gold System and Multiple New Targets",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/onyx-gold-caps-breakthrough-campaign-103000612.html?.tsrc=rss",
+   "published": "2026-12-15T10:30:00.000Z",
+   "description": "109,000 Meters Drilled, Gold Identified Along a 4 km Trend and 66 Drill Holes Still to ReportVancouver, British Columbia--(Newsfile Corp. - December 15, 2026) - Onyx Gold Corp. (TSXV: ONYX) (OTCQX: ONXGF) (\"Onyx\" or the \"Company\") is pleased to provide a year-end update on exploration at its 100%-owned Munro-Croesus Project (\"Munro-Croesus\" or the \"Project\"), located 75 kilometers (\"km\") east of Timmins, Ontario. The Company has completed approximately 109,000 meters (\"m\") of drilling since May.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Spanish Mountain Gold Intercepts 19.8 metres Grading 5.6 g/t Gold Within the Main Deposit",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/spanish-mountain-gold-intercepts-19-103000569.html?.tsrc=rss",
+   "published": "2026-12-15T10:30:00.000Z",
+   "description": "VANCOUVER, B.C., December 15, 2026--Spanish Mountain Gold Ltd. (the \"Company\" or \"Spanish Mountain Gold\") (TSX-V: SPA) (FSE: S3Y) (OTCQB: SPAUF) is pleased to provide assay results for 11 diamond drill holes on the Spanish Mountain Gold project (the \"Project\").",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "GGL Resources Corp. Board Changes",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ggl-resources-corp-board-changes-103000007.html?.tsrc=rss",
+   "published": "2026-12-15T10:30:00.000Z",
+   "description": "VANCOUVER, BC / ACCESS Newswire / December 15, 2026 / (TSXV:GGL) (\"GGL\" or the \"Company\") announces the resignation of Bill Barclay, a Director of the Company.\"On behalf of the GGL Board and Shareholders, I want to sincerely thank Bill for his work over the past two decades as a Director and advisor for GGL and wish him the best in his future endeavors,\" stated Matthew Turner, GGL's Interim CEO.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "30.8% of Berkshire Hathaway's $342 Billion Portfolio Is Parked in 2 Artificial Intelligence (AI) Stocks",
+   "link": "https://www.fool.com/investing/2026/12/15/30-8-berkshire-hathaway-s-usd342-billion-portfolio-parked-2-artificial-intelligence-ai-stocks/?.tsrc=rss",
+   "published": "2026-12-15T10:39:02.000Z",
+   "description": "Warren Buffett's successor, Greg Abel, has piled into one particular AI stock in 2026.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+   "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto?.tsrc=rss",
+   "published": "2026-12-15T10:40:27.000Z",
+   "description": "Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock Futures Rise Ahead Of PPI Data — NVDA, ORCL, AZN, ZEC In Focus",
+   "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-rise-ahead-of-ppi-data-nvda-orcl-azn-zec-in-focus/cN5Uz1BRaGx?.tsrc=rss",
+   "published": "2026-12-15T10:48:40.000Z",
+   "description": "Oil prices edged lower as concerns over a global supply surplus outweighed Saudi Arabia’s production cuts and fresh attacks in the Middle East.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Charles Barkley says he was an 'idiot' for owning 3 or 4 luxury cars when he got rich",
+   "link": "https://finance.yahoo.com/markets/articles/charles-barkley-says-idiot-owning-094500941.html?.tsrc=rss",
+   "published": "2026-12-15T10:50:00.000Z",
+   "description": "Americans are driving themselves into debt.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed.",
+   "link": "https://www.fool.com/investing/2026/12/15/buy-bitcoin-after-a-fed-rate-hike-history-says-look-beyond-the-fed/?.tsrc=rss",
+   "published": "2026-12-15T10:50:02.000Z",
+   "description": "Fed rate increases might not be as bearish as some investors think.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Doubling oil exports would supercharge living standards",
+   "link": "https://financialpost.com/opinion/doubling-oil-exports-would-supercharge-living-standards/?.tsrc=rss",
+   "published": "2026-12-15T11:00:00.000Z",
+   "description": "If we want to end a decade and more of economic stagnation, big increases in oil and gas exports would do the trick",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+   "link": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+   "published": "2026-12-15T11:00:01.000Z",
+   "description": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Can Johnson & Johnson Stock Jump 30%?",
+   "link": "https://www.trefis.com/stock/jnj/articles/634862/can-johnson-johnson-stock-jump-30/2026-12-15?.tsrc=rss",
+   "published": "2026-12-15T11:02:45.000Z",
+   "description": "If you own Johnson & Johnson stock, you've had a good year. It returned about 26% with dividends, far more than the S&P 500. If you're thinking of buying now, you'd pay about 39 times the past year's earnings, a year in which a large legal settlement held profit down. After a run like that, could the stock still climb another 30% over three years.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "How Much More Could Occidental Stock Fall?",
+   "link": "https://www.trefis.com/stock/oxy/articles/634876/how-much-more-could-occidental-stock-fall/2026-12-15?.tsrc=rss",
+   "published": "2026-12-15T11:04:55.000Z",
+   "description": "If you own Occidental Petroleum (OXY) stock, or you're waiting for a lower price, the past month has been hard to watch. The shares lost about 15%, more than Chevron or Exxon Mobil, and they now sit about a quarter below their highest close of the past year. If a full market sell-off came next, how much further could they fall.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "AstraZeneca to buy obesity drugmaker Rhythm in $11.2 billion deal",
+   "link": "https://www.cnbc.com/2026/12/15/astrazeneca-to-buy-obesity-drugmaker-rhythm.html",
+   "published": "2026-12-15T11:07:02.000Z",
+   "description": "AstraZeneca has agreed to buy obesity drugmaker Rhythm Pharmaceuticals for up to $11.2 billion, ⁠bolstering its rare-disease portfolio.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Gold Price Today on December 15, 2026",
+   "link": "https://www.usatoday.com/story/money/investing/2026/12/15/gold-price-on-december-15-2026/93242320007/?.tsrc=rss",
+   "published": "2026-12-15T11:08:31.000Z",
+   "description": "As of December 15, 2026, the price of gold is $3,699.99 per ounce. See updated daily gold price, historical gold price charts, percentage changes and gold trends at USA TODAY Money.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Wall St futures gain after Oracle cloud sales surge; Bitcoin drops",
+   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-advance-after-tech-losses-dent-wall-st-oracle-rises-5086091",
+   "published": "2026-12-15T11:11:37.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Australia says Big Tech failing to tackle AI-generated child sexual abuse material",
+   "link": "https://www.investing.com/news/stock-market-news/australia-says-big-tech-failing-to-tackle-aigenerated-child-sexual-abuse-material-5087016",
+   "published": "2026-12-15T11:12:38.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Strive raises SATA preferred dividend rate, declares dividends for SATA and SATS",
+   "link": "https://www.investing.com/news/sec-filings/strive-raises-sata-preferred-dividend-rate-declares-dividends-for-sata-and-sats-93CH-5087017",
+   "published": "2026-12-15T11:12:52.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Republican lawmaker urges Trump administration to extend crackdown on Chinese access to US chips",
+   "link": "https://www.investing.com/news/stock-market-news/republican-lawmaker-urges-trump-administration-to-extend-crackdown-on-chinese-access-to-us-chips-5086993",
+   "published": "2026-12-15T11:12:54.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Aureka dispatches first concentrate shipment from Fiddlers Creek mine",
+   "link": "https://www.mining-technology.com/news/aureka-dispatches-first-concentrate-fiddlers-creek/?.tsrc=rss",
+   "published": "2026-12-15T11:15:00.000Z",
+   "description": "Processed at Aureka’s Wedderburn mill, the cargo departed Melbourne for delivery to its overseas offtake customer.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Rabobank and Cognizant sign 10-year mortgage tech deal",
+   "link": "https://www.investing.com/news/company-news/rabobank-and-cognizant-sign-10year-mortgage-tech-deal-93CH-5087028",
+   "published": "2026-12-15T11:16:31.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Cloudflare stock price target raised to $430 by BTIG on $8.65B AI deals",
+   "link": "https://www.investing.com/news/analyst-ratings/cloudflare-stock-price-target-raised-to-430-by-btig-on-865b-ai-deals-93CH-5087029",
+   "published": "2026-12-15T11:16:58.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Europe just cleared Tesla&#x2019;s assisted-driving software &#x2014; with a few notable catches",
+   "link": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
+   "published": "2026-12-15T11:17:00.000Z",
+   "description": "Tesla&#x2019;s stock got a boost in premarket trading on Tuesday after a European Union vote to allow assisted driving on the Continent.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "News Corp updates on $1 billion share repurchase program",
+   "link": "https://www.investing.com/news/sec-filings/news-corp-updates-on-1-billion-share-repurchase-program-93CH-5087031",
+   "published": "2026-12-15T11:17:13.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+   "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+   "published": "2026-12-15T11:20:30.000Z",
+   "description": "",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "KRAKacquisition Corp announces director resignation and plans ticker symbol change",
+   "link": "https://www.investing.com/news/sec-filings/krakacquisition-corp-announces-director-resignation-and-plans-ticker-symbol-change-93CH-5087035",
+   "published": "2026-12-15T11:20:44.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why is Lloyds Banking stock sliding today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-lloyds-banking-stock-sliding-today-93CH-5087036",
+   "published": "2026-12-15T11:22:13.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Raymond James initiates HCI Group stock with Outperform, $210 target",
+   "link": "https://www.investing.com/news/analyst-ratings/raymond-james-initiates-hci-group-stock-with-outperform-210-target-93CH-5087038",
+   "published": "2026-12-15T11:22:42.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  }
+ ]
+}

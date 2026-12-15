@@ -1,6 +1,29 @@
 {
- "generated_at": "2026-12-14T16:25:03.771Z",
+ "generated_at": "2026-12-15T11:29:29.518Z",
  "alerts": [
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
+   "instruments": []
+  },
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "ECB selects design for new euro banknotes",
+   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+   "instruments": [
+    "EURUSD",
+    "EURGBP",
+    "EURJPY",
+    "EURCHF",
+    "IDX_GDAXI",
+    "IDX_STOXX50E",
+    "IDX_FCHI",
+    "6E"
+   ]
+  },
   {
    "kind": "central_bank",
    "severity": "warning",
