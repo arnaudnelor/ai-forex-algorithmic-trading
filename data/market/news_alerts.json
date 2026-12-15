@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-12-15T11:29:29.518Z",
+ "generated_at": "2026-12-15T13:30:28.023Z",
  "alerts": [
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+   "detail": "MarketWatch (top stories) · https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+   "instruments": [
+    "IDX_GSPC",
+    "IDX_NDX",
+    "IDX_DJI",
+    "ES",
+    "NQ"
+   ]
+  },
   {
    "kind": "news",
    "severity": "critical",

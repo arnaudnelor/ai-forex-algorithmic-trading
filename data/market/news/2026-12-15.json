@@ -272,6 +272,15 @@
    "tier": "major"
   },
   {
+   "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters",
+   "link": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+   "published": "2026-12-15T10:17:58.000Z",
+   "description": "Nvidia has told Chinese customers it is suspending shipments of several AI chips it is permitted to sell to China under U.S. export controls, Reuters reports.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
    "title": "Read the email threatening to end the Lakers' TV deal",
    "link": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
    "published": "2026-12-15T10:29:23.000Z",
@@ -377,6 +386,15 @@
    "description": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
    "source": "CNBC (top news)",
    "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "US probes food and agricultural producers over surging prices",
+   "link": "https://www.ft.com/content/9dee9393-969e-438e-bc1d-5d38dcf11190?syn-25a6b1a6=1",
+   "published": "2026-12-15T11:00:07.000Z",
+   "description": "Republicans are under pressure to make groceries cheaper, but few believe the actions will have an impact",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
    "tier": "major"
   },
   {
@@ -527,6 +545,402 @@
    "title": "Raymond James initiates HCI Group stock with Outperform, $210 target",
    "link": "https://www.investing.com/news/analyst-ratings/raymond-james-initiates-hci-group-stock-with-outperform-210-target-93CH-5087038",
    "published": "2026-12-15T11:22:42.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Despite the stock-market selloff, fund managers are bullish. And that&#x2019;s why Bank of America is still bearish.",
+   "link": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
+   "published": "2026-12-15T11:53:00.000Z",
+   "description": "Some 85% of fund managers think the Fed&#x2019;s done tightening by the end of the first half. If the Fed isn&#x2019;t, this could spell trouble.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "CNBC's Becky Quick on Warren Buffett's will: 'I'm not getting any money'",
+   "link": "https://www.cnbc.com/video/2026/12/15/cnbcs-becky-quick-on-warren-buffetts-will.html",
+   "published": "2026-12-15T11:57:47.000Z",
+   "description": "CNBC's Becky Quick reports on the new information about Warren Buffett's will. The will includes instructions to create a $20 million emergency medical trust fund that 28 have access to if trustees approve the request. Quick is among the 28 people, but will not take any money from that fund or the will.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
+   "link": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+   "published": "2026-12-15T12:00:01.000Z",
+   "description": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
+   "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+   "published": "2026-12-15T12:13:43.000Z",
+   "description": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Nvidia reportedly gives Amazon extra time to pay billions for AI chips &#x2014; testing the AI boom",
+   "link": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
+   "published": "2026-12-15T12:18:00.000Z",
+   "description": "The chip giant gave Amazon 364 days to pay for deliveries of its graphics processing units, according to a published report.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+   "link": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
+   "published": "2026-12-15T12:24:43.000Z",
+   "description": "Why everything in the stock market eventually ends up in a boring place... and inevitably so will AI.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the &#x2018;store of value&#x2019; debate is shifting.",
+   "link": "https://www.marketwatch.com/story/gold-and-bitcoin-buckled-in-2026-as-bond-yields-rose-here-is-how-the-store-of-value-debate-is-shifting-291c9e52?mod=mw_rss_topstories",
+   "published": "2026-12-15T12:30:00.000Z",
+   "description": "Purchasing power has been a dominant economic theme, and gold and bitcoin both failed to preserve it in 2026.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+   "link": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+   "published": "2026-12-15T12:30:00.000Z",
+   "description": "The latest bout of weakness in the U.S. stock market Monday pushed major indexes like the S&P 500 and the Nasdaq Composite past a critical, make-or-break threshold.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stocks are in correction. A recession signal is close.",
+   "link": "https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories",
+   "published": "2026-12-15T12:31:00.000Z",
+   "description": "The rebound for stocks is on a slippery slope, plus Oracle results, why the Fed will look past cheaper oil and more.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+   "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+   "published": "2026-12-15T12:34:00.000Z",
+   "description": "The drug company expects lower-than-expected sales next year as it grapples with top-selling therapies losing patent protection.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Oracle earnings beat the Street. What analysts are saying",
+   "link": "https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html",
+   "published": "2026-12-15T12:45:05.000Z",
+   "description": "Oracle topped Wall Street’s fiscal second-quarter earnings and revenue estimates as cloud sales surged, but analysts differed on whether the stock’s sell-off offers a buying opportunity.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+   "link": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+   "published": "2026-12-15T12:45:08.000Z",
+   "description": "It marks the Reserve Bank of Australia’s first gold divestment in almost 30 years.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "UBS 2027 precious metals outlook: Here are the targets for gold and silver prices",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/ubs-2027-precious-metals-outlook-125243680.html?.tsrc=rss",
+   "published": "2026-12-15T12:52:43.000Z",
+   "description": "Investing.com -- UBS reiterated its end-2027 gold target at $5,000 an ounce and sees silver rising to $90 by the end of next year, saying the yellow metal should lead a recovery after a period of consolidation.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "What Just Happened To Expedia Stock?",
+   "link": "https://www.trefis.com/stock/expe/articles/635009/what-just-happened-to-expedia-stock/2026-12-15?.tsrc=rss",
+   "published": "2026-12-15T12:53:20.000Z",
+   "description": "Expedia (EXPE) stock fell 6.0% on Monday, December 14. The S&P 500 lost 1.2%. The earnings calendar and S&P index releases showed nothing for the company from December 9 to December 14, and it filed nothing with the SEC on December 14. But all 13 other hotel, resort and cruise line companies with a market value of $2 billion or more fell too. What matters more if you own the stock is that Expedia itself forecast in November that its revenue growth would slow by more than half as the year ends.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "BP Targets Double-Digit EPS Growth Through 2030; Plans to Resume Share Buybacks",
+   "link": "https://finance.yahoo.com/energy/articles/bp-targets-double-digit-eps-125404179.html?.tsrc=rss",
+   "published": "2026-12-15T12:54:04.000Z",
+   "description": "BP (BP) outlined plans to strengthen its integrated oil and gas businesses and grow shareholder retu",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "US Equity Futures Rise Pre-Bell as Traders Await Major Inflation Report",
+   "link": "https://finance.yahoo.com/economy/articles/us-equity-futures-rise-pre-125544271.html?.tsrc=rss",
+   "published": "2026-12-15T12:55:44.000Z",
+   "description": "US equity futures were higher pre-bell Tuesday as traders awaited the release of another major infla",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Is Currency Really Alphabet's Biggest Problem?",
+   "link": "https://www.trefis.com/stock/googl/articles/634978/is-currency-really-alphabet-s-biggest-problem/2026-12-15?.tsrc=rss",
+   "published": "2026-12-15T12:57:33.000Z",
+   "description": "If you own Alphabet, the past year has been frustrating. You've lost about 14%, dividends included, while the S&P 500 gained about 2.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
+   "link": "https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html",
+   "published": "2026-12-15T12:58:42.000Z",
+   "description": "A CNBC poll found 71% of registered voters saw or expected higher holiday gift prices. Among those planning to spend more, 46% cited higher costs as the reason.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stock futures are higher as investors await wholesale inflation report: Live updates",
+   "link": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+   "published": "2026-12-15T12:59:31.000Z",
+   "description": "Stocks are coming off a losing session, with the Dow Industrials falling almost 500 points on Monday.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "NORTH SHIELD MINERALS STRENGTHENS TECHNICAL TEAM WITH APPOINTMENT OF TECHNICAL ADVISOR AND VICE PRESIDENT OF EXPLORATION",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/north-shield-minerals-strengthens-technical-130000850.html?.tsrc=rss",
+   "published": "2026-12-15T13:00:00.000Z",
+   "description": "North Shield Minerals Ltd. (formerly Copper Lake Resources Ltd.) (TSXV: NSR) (OTC: WTCZF) (the \"Company\") is pleased to announce the appointment of Mr. Gernot Wober as Technical Advisor and Mr. Graham Giles, P.Geo., as Vice President of Exploration.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Contango Provides Corporate Update and 2027 Production Guidance",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/contango-provides-corporate-2027-production-130000807.html?.tsrc=rss",
+   "published": "2026-12-15T13:00:00.000Z",
+   "description": "Fairbanks, Alaska--(Newsfile Corp. - December 15, 2026) - Contango Silver & Gold Inc. (NYSE American: CTGO) (TSX: CTGO) (\"Contango\" or the \"Company\") provides 2026 year-end corporate updates, and production guidance for Manh Choh operations and planned programs at our development stage projects for 2027. Contango expects 65,000-70,000 oz of attributable gold production in 2027 at all-in-sustaining costs (\"AISC\") of $1,650-$1,750/oz. Rick Van Nieuwenhuyse, the Company's Chief Executive Officer,..",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "North Atlantic Titanium Strengthens Its Advisory Board With the Appointment of Gordana Slepcev P.Eng., M.Sc., CDI",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/north-atlantic-titanium-strengthens-advisory-130000118.html?.tsrc=rss",
+   "published": "2026-12-15T13:00:00.000Z",
+   "description": "VANCOUVER, BC - December 15, 2026 (NEWMEDIAWIRE) - North Atlantic Titanium Corp. (CSE: NATO) (OTCQB: NATQF) (FSE: Y33) (\"North Atlantic Titanium\" or the \"Company\") is pleased to announce the appointment of Gordana Slepcev to its Advisory Board. This ...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "World’s First Middle East Sulphur Futures Begin Trading on ICE as Customers Manage Supply Risk around the Strait of Hormuz",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/world-first-middle-east-sulphur-130000532.html?.tsrc=rss",
+   "published": "2026-12-15T13:00:00.000Z",
+   "description": "LONDON, December 15, 2026--Intercontinental Exchange, Inc. (NYSE: ICE), one of the world's leading providers of financial market technology and data powering global capital markets, and home to the largest and most liquid markets to trade energy derivatives, today announced that ICE’s Sulphur Outright - Argus FOB Middle East futures, the world’s first futures for Middle East sulphur, have traded.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock Market Today: Dow Rises Ahead Of Critical Inflation Report; Oracle Jumps On Earnings News (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-rises.html?.tsrc=rss",
+   "published": "2026-12-15T13:00:19.000Z",
+   "description": "The Dow Jones index rises Tuesday ahead of the PPI inflation report. Oracle stock jumps on earnings.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes",
+   "link": "https://www.fool.com/investing/2026/12/15/contrarian-case-for-bitcoin-regardless-of-fed-rate-hikes/?.tsrc=rss",
+   "published": "2026-12-15T13:04:02.000Z",
+   "description": "While fears about quantum and AI security are justified, they could also galvanize much-needed action.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock Futures Rise as Investors Assess Oracle Results, Await Wholesale Inflation Data",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-investors-assess-130643382.html?.tsrc=rss",
+   "published": "2026-12-15T13:06:43.000Z",
+   "description": "US stock futures pointed higher on Tuesday as traders digested better-than-expected quarterly result",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Do HPQ's Dividends Make Up For A Lagging Stock?",
+   "link": "https://www.trefis.com/stock/hpq/articles/634991/do-hpq-s-dividends-make-up-for-a-lagging-stock/2026-12-15?.tsrc=rss",
+   "published": "2026-12-15T13:08:20.000Z",
+   "description": "HP Inc. sells PCs, printers and printer supplies, and it has raised its dividend every year since it became a separate company in 2015. That's a record an income investor can appreciate. But over the past five years, the share price has fallen well behind the market. If you had held on and counted every dividend, do you think you'd be ahead today.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Washington Claimed Iran is Not Selling Any Oil Under its Blockade. Tehran Says Otherwise.",
+   "link": "https://www.ibtimes.com/iran-continues-selling-oil-despite-us-blockade-3810895?.tsrc=rss",
+   "published": "2026-12-15T13:08:48.000Z",
+   "description": "Iran says it continues to sell oil despite the U.S. blockade, as falling global demand, attacks on energy infrastructure and pressure on Tehran intensify concerns over its economy.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130852032.html?.tsrc=rss",
+   "published": "2026-12-15T13:08:52.000Z",
+   "description": "The Morning Bull - US Market Morning Update Tuesday, Dec, 15 2026 US stocks are set for a rebound at the open, with S&P 500 and Nasdaq futures pointing higher after Monday’s broad selloff. The tone is being reset by interest rate expectations, as investors refocus on the Federal Reserve path. Reports indicate the Fed lifted its policy rate by 25 basis points in December and may signal more increases while inflation stays elevated. The 10 year Treasury yield sits near 4.86%, a level that keeps...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "If You Ran Pinterest, What Would You Fix First?",
+   "link": "https://www.trefis.com/stock/pins/articles/634997/if-you-ran-pinterest-what-would-you-fix-first/2026-12-15?.tsrc=rss",
+   "published": "2026-12-15T13:10:28.000Z",
+   "description": "If you own Pinterest (PINS), you own a business that has nearly doubled its sales in five years and a stock that has lost about half its value. The S&P 500 returned 63% over the same stretch. Pinterest brings in far more money than it did in 2021, yet its operating profit is smaller.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "UK oil giant BP aims to slash costs 30% by 2030",
+   "link": "https://finance.yahoo.com/energy/articles/uk-oil-giant-bp-aims-131058858.html?.tsrc=rss",
+   "published": "2026-12-15T13:10:58.000Z",
+   "description": "British energy giant BP announced plans Tuesday to cut costs by 30 percent from 2025 levels by the end of the decade, as it sharpens focus on its core oil and gas business.\"With oil and gas demand expected to grow by around 5-10 percent over the next decade, and increased market volatility, the case for our integrated oil and gas business is more compelling than ever,\" she said.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Robert Kiyosaki says he’s ‘100% out of crypto’ with a ‘massive crash’ to come. Here’s what he’s betting on instead",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/robert-kiyosaki-says-100-crypto-131500095.html?.tsrc=rss",
+   "published": "2026-12-15T13:15:00.000Z",
+   "description": "Real money for real assets.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "TSX futures edge up as gold firms ahead of U.S. producer price gauge",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-futures-edge-gold-firms-131809578.html?.tsrc=rss",
+   "published": "2026-12-15T13:18:09.000Z",
+   "description": "Investing.com - Futures linked to Canada’s main stock index rose on Tuesday, buoyed by a climb in gold prices as investors awaited the release of fresh U.S. inflation data.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday Ahead of Producer Price Inflation Data Release",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-131910577.html?.tsrc=rss",
+   "published": "2026-12-15T13:19:10.000Z",
+   "description": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.8% and the actively trad",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "U.S. private hiring slows to 1,250 jobs/week in late November",
+   "link": "https://www.investing.com/news/company-news/us-private-hiring-slows-to-1250-jobsweek-in-late-november-93CH-5087428",
+   "published": "2026-12-15T13:20:23.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Scienture Holdings approves $5M stock repurchase program",
+   "link": "https://www.investing.com/news/company-news/scienture-holdings-approves-5m-stock-repurchase-program-93CH-5087429",
+   "published": "2026-12-15T13:20:23.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Horizon Aircraft and Sensata partner on VTOL pilot controls",
+   "link": "https://www.investing.com/news/company-news/horizon-aircraft-and-sensata-partner-on-vtol-pilot-controls-93CH-5087430",
+   "published": "2026-12-15T13:20:24.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Celldex names Robert Mecca as CFO, effective January 2027",
+   "link": "https://www.investing.com/news/company-news/celldex-names-robert-mecca-as-cfo-effective-january-2027-93CH-5087431",
+   "published": "2026-12-15T13:20:26.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Marwynn unit signs scrap metal trade deal with South Korea’s HYNOS",
+   "link": "https://www.investing.com/news/company-news/marwynn-unit-signs-scrap-metal-trade-deal-with-south-koreas-hynos-93CH-5087432",
+   "published": "2026-12-15T13:20:27.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Pinnacle Food signs LOI to acquire ginsenoside IP from Bioboost",
+   "link": "https://www.investing.com/news/company-news/pinnacle-food-signs-loi-to-acquire-ginsenoside-ip-from-bioboost-93CH-5087433",
+   "published": "2026-12-15T13:20:27.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Olenox reports asset growth and 2026 operational milestones",
+   "link": "https://www.investing.com/news/company-news/olenox-reports-asset-growth-and-2026-operational-milestones-93CH-5087434",
+   "published": "2026-12-15T13:20:27.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Turbo Energy shareholders approve IM2 and Greentech acquisition",
+   "link": "https://www.investing.com/news/company-news/turbo-energy-shareholders-approve-im2-and-greentech-acquisition-93CH-5087435",
+   "published": "2026-12-15T13:20:28.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "KULR wins $600K battery screening order for space application",
+   "link": "https://www.investing.com/news/company-news/kulr-wins-600k-battery-screening-order-for-space-application-93CH-5087436",
+   "published": "2026-12-15T13:20:30.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "India-US agree to trade deal, targeting $500 billion trade by 2030",
+   "link": "https://www.investing.com/news/stock-market-news/india-us-likely-to-sign-trade-deal-on-monday-afternoon-ani-reports-5085641",
+   "published": "2026-12-15T13:24:28.000Z",
    "description": "",
    "source": "Investing.com (news)",
    "sourceId": "investing",
