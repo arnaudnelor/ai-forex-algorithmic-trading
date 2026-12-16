@@ -47,6 +47,15 @@
    "tier": "major"
   },
   {
+   "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+   "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+   "published": "2026-12-15T04:43:03.000Z",
+   "description": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
    "title": "Scotland’s financial sector seeks to return to the top table",
    "link": "https://www.ft.com/content/037f5b13-df26-45b1-9aa7-25bf8c6d3588?syn-25a6b1a6=1",
    "published": "2026-12-15T05:00:09.000Z",
@@ -578,6 +587,15 @@
    "tier": "major"
   },
   {
+   "title": "Europe’s power solidarity put to the test",
+   "link": "https://www.ft.com/content/14e73304-ea6a-46d6-b638-52a7d205f52f?syn-25a6b1a6=1",
+   "published": "2026-12-15T12:00:07.000Z",
+   "description": "Also in today’s newsletter: Silicon Valley goes big on LNG",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
    "title": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
    "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
    "published": "2026-12-15T12:13:43.000Z",
@@ -945,6 +963,267 @@
    "source": "Investing.com (news)",
    "sourceId": "investing",
    "tier": "aggregator"
+  },
+  {
+   "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+   "link": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+   "published": "2026-12-15T13:30:01.000Z",
+   "description": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Punting on a Santa rally?",
+   "link": "https://www.ft.com/content/c72d8afa-3b3f-46ad-a738-8876381d3fcf",
+   "published": "2026-12-15T13:39:08.000Z",
+   "description": "All I want for Christmas is equities",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+   "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+   "published": "2026-12-15T15:45:12.000Z",
+   "description": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "BP to shrink oil output in chief O’Neill’s strategy overhaul",
+   "link": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
+   "published": "2026-12-15T16:54:25.000Z",
+   "description": "CEO lays out plans for restoring investor confidence in UK oil major",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Mercuria loses court claim against ‘Dow Jones of shipping’ over Hormuz losses",
+   "link": "https://www.ft.com/content/0dfa0c53-0383-49e6-823b-84b350960e45?syn-25a6b1a6=1",
+   "published": "2026-12-15T17:00:25.000Z",
+   "description": "High Court judge dismisses trading house’s case against Baltic Exchange but says there is ‘realistically arguable’ room for appeal",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "The economy isn't doing Main Street many favors",
+   "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+   "published": "2026-12-15T17:00:32.000Z",
+   "description": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+   "published": "2026-12-15T18:00:14.000Z",
+   "description": "As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Industry Regulatory…",
+   "source": "US SEC (press releases)",
+   "sourceId": "sec",
+   "tier": "official"
+  },
+  {
+   "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+   "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+   "published": "2026-12-15T18:04:42.000Z",
+   "description": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Principal’s 401(k) accounts are back online after outage. What to check when you log in",
+   "link": "https://www.cnbc.com/2026/12/15/principal-401k-outage-what-to-check.html",
+   "published": "2026-12-15T19:13:23.000Z",
+   "description": "Principal says 401(k) access is back after a roughly 12-day outage. Experts say to check payroll contributions and withdrawals, transfers and pending requests.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+   "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+   "published": "2026-12-15T19:25:23.000Z",
+   "description": "There is a seven-in-10 chance that the S&P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Nigeria conducting ‘witch-hunt’ against ex-petroleum minister, UK court told",
+   "link": "https://www.ft.com/content/0049aa96-7352-4714-a0df-0029c54f281c?syn-25a6b1a6=1",
+   "published": "2026-12-15T19:47:49.000Z",
+   "description": "Barrister for former official says Abuja ultimately wants to charge him over an alleged coup attempt in 2025",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "How falling oil prices can take pressure off the Fed and help stocks",
+   "link": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
+   "published": "2026-12-15T19:55:58.000Z",
+   "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
+   "link": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
+   "published": "2026-12-15T20:10:10.000Z",
+   "description": "Julia Spina compares Apple’s implied and realized volatility with the S&P 500 and explains the payoff and risks of a January iron condor.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+   "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+   "published": "2026-12-15T20:25:57.000Z",
+   "description": "The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia and Apple.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
+   "link": "https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html",
+   "published": "2026-12-15T20:28:45.000Z",
+   "description": "IRS Taxpayer Assistance Centers have been \"consistently understaffed\" since at least fiscal year 2022, according to the Government Accountability Office.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+   "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+   "published": "2026-12-15T20:34:26.000Z",
+   "description": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "We wish you a miserable Christmas",
+   "link": "https://www.ft.com/content/d4057925-6f9e-44a5-9596-9017963f7dd1?syn-25a6b1a6=1",
+   "published": "2026-12-15T21:00:00.000Z",
+   "description": "Why markets must feel more pain for the good times to return",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Doubts around Oracle reflect uncertainty across the entire AI trade",
+   "link": "https://www.cnbc.com/2026/12/15/doubts-around-oracle-reflect-uncertainty-across-the-entire-ai-trade.html",
+   "published": "2026-12-15T21:05:38.000Z",
+   "description": "Patchwork funding and data center construction hurdles are dogging the indebted hyperscaler.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Investors can pick up extra yield in a 'quintessential' tax-free bond",
+   "link": "https://www.cnbc.com/2026/12/15/get-extra-yield-with-toll-road-munis.html",
+   "published": "2026-12-15T21:14:32.000Z",
+   "description": "These investment-grade municipal bonds are backed by stable revenue and offer solid yields, according to Nuveen.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Trump talks up fusion&#x2019;s &#x2018;tremendous potential&#x2019; a day after Trump Media shareholders OK fusion-company merger",
+   "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
+   "published": "2026-12-15T21:24:00.000Z",
+   "description": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is &#x201c;going to be huge.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Rand Paul&#x2019;s new proposal: No Social Security for the children of rich people",
+   "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
+   "published": "2026-12-15T21:44:00.000Z",
+   "description": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
+   "link": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
+   "published": "2026-12-15T21:46:32.000Z",
+   "description": "H&R Block will pay $5 million in a multi-state settlement for sending eligible customers away from free tax filing services. Here's what to know.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
+   "link": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
+   "published": "2026-12-15T21:48:51.000Z",
+   "description": "Every single demographic has increased its use of artificial intelligence in the past year, a new CNBC survey finds",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+   "link": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
+   "published": "2026-12-15T22:25:03.000Z",
+   "description": "Kalshi's briefs come after the CFTC's finalized rule earlier this month that would decide whether event contracts are contrary to the public interest.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Principal Financial&#x2019;s 401(k) plans are back online following cybersecurity outage",
+   "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
+   "published": "2026-12-15T22:30:00.000Z",
+   "description": "Retirement customers are now able to conduct transactions after a cybersecurity incident locked thousands out of their accounts.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Warren Buffett&#x2019;s will: Radical transparency or TMI?",
+   "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+   "published": "2026-12-15T22:48:00.000Z",
+   "description": "When you&#x2019;re planning for yourself, you might choose a trust instead to protect your heirs.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "New York becomes second U.S. city to ban personalized pricing",
+   "link": "https://www.cnbc.com/2026/12/15/new-york-bans-personalized-pricing.html",
+   "published": "2026-12-15T22:58:33.000Z",
+   "description": "New York City banned companies from using personal information to set different prices for different shoppers on Monday.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
+   "link": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
+   "published": "2026-12-15T23:05:19.000Z",
+   "description": "Mandi Woodruff-Santos writes about leading with honesty and the challenges facing Black female founders in the wake of the Uncle Nearest case.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
+   "link": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
+   "published": "2026-12-15T23:30:07.000Z",
+   "description": "Starbucks CEO Brian Niccol said his turnaround strategy is paying off.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
   }
  ]
 }
