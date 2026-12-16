@@ -1,22 +1,29 @@
 {
- "generated_at": "2026-12-16T06:48:33.983Z",
+ "generated_at": "2026-12-16T17:16:28.388Z",
  "alerts": [
   {
-   "kind": "news",
-   "severity": "critical",
-   "title": "How falling oil prices can take pressure off the Fed and help stocks",
-   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Index-linked Treasury Stock",
+   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
    "instruments": [
-    "EURUSD",
-    "USDJPY",
-    "GBPUSD",
-    "USDCAD",
-    "GC",
     "IDX_GSPC",
     "IDX_NDX",
-    "ZN",
+    "IDX_DJI",
     "ES",
-    "CL"
+    "NQ"
+   ]
+  },
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Announcement of the publication of the Governor's interview transcript",
+   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+   "instruments": [
+    "GBPUSD",
+    "EURGBP",
+    "GBPJPY",
+    "IDX_FTSE"
    ]
   }
  ]

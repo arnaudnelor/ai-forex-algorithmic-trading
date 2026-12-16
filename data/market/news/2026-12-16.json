@@ -506,6 +506,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "A little Christmas cheer for stocks",
+   "link": "https://www.ft.com/content/23b80ef5-7937-4d0b-bc19-03f0ff35d9ab?syn-25a6b1a6=1",
+   "published": "2026-12-16T06:30:04.000Z",
+   "description": "Plus, betting on sports in prediction markets",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
    "title": "Ten Holdings CEO Virgilio Torres buys $20,638 in company stock",
    "link": "https://www.investing.com/news/insider-trading-news/ten-holdings-ceo-virgilio-torres-buys-20638-in-company-stock-93CH-5088994",
    "published": "2026-12-16T06:30:53.000Z",
@@ -558,6 +567,663 @@
    "source": "Investing.com (news)",
    "sourceId": "investing",
    "tier": "aggregator"
+  },
+  {
+   "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+   "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+   "published": "2026-12-16T07:58:06.000Z",
+   "description": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Announcement of the publication of the Governor's interview transcript",
+   "link": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+   "published": "2026-12-16T10:00:00.000Z",
+   "description": "Statement from the Bank of England",
+   "source": "Bank of England (news)",
+   "sourceId": "boe",
+   "tier": "official"
+  },
+  {
+   "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+   "link": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+   "published": "2026-12-16T10:12:03.000Z",
+   "description": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+   "link": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+   "published": "2026-12-16T10:21:11.000Z",
+   "description": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "The world should tell China to strengthen its currency",
+   "link": "https://www.ft.com/content/805a508b-e611-4828-8f6d-f88eb74dea27",
+   "published": "2026-12-16T11:44:07.000Z",
+   "description": "The G20 summit was a missed opportunity to address the rising distortions caused by the country’s economic model",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Amid rising interest rates, here are 3 reasons I use the Wealthfront Cash Account for everyday banking",
+   "link": "https://www.cnbc.com/select/why-i-love-my-wealthfront-cash-account/",
+   "published": "2026-12-16T12:00:01.000Z",
+   "description": "The Wealthfront Cash Account offers an excellent APY, out-of-network ATM fee reimbursements and no monthly maintenance fees, which is why I use it for my everyday banking.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
+   "link": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html",
+   "published": "2026-12-16T12:35:53.000Z",
+   "description": "AstraZeneca is betting up to $11 billion on Rhythm’s drugs for rare forms of obesity, a far smaller market than the one driving today’s boom in GLP-1 drugs.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+   "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+   "published": "2026-12-16T12:44:33.000Z",
+   "description": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+   "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+   "published": "2026-12-16T13:52:39.000Z",
+   "description": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
+   "link": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
+   "published": "2026-12-16T14:00:01.000Z",
+   "description": "American Airlines customers will have to spend more to earn some frequent flyer status levels in the upcoming earning year.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Index-linked Treasury Stock",
+   "link": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
+   "published": "2026-12-16T14:30:00.000Z",
+   "description": "Index-linked treasury stocks are gilts issued by the UK Government. They pay out twice a year, with the amount indexed to the Retail Prices Index.",
+   "source": "Bank of England (news)",
+   "sourceId": "boe",
+   "tier": "official"
+  },
+  {
+   "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+   "published": "2026-12-16T14:30:24.000Z",
+   "description": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
+   "source": "US SEC (press releases)",
+   "sourceId": "sec",
+   "tier": "official"
+  },
+  {
+   "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+   "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "published": "2026-12-16T14:37:13.000Z",
+   "description": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+   "link": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+   "published": "2026-12-16T14:45:46.000Z",
+   "description": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "The stock market has a new biggest worry heading into 2027 that has replaced tech valuations",
+   "link": "https://www.cnbc.com/2026/12/16/deutsche-bank-2027-cyber-risk-survey.html",
+   "published": "2026-12-16T14:49:21.000Z",
+   "description": "Cyber risk topped Deutsche Bank’s 2027 markets survey at 55.2%, up from 7% a year earlier and just ahead of tech valuation and AI fears.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+   "link": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+   "published": "2026-12-16T14:58:27.000Z",
+   "description": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services business.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Property Play: Major technology partnership announced to make buildings healthier",
+   "link": "https://www.cnbc.com/2026/12/16/major-technology-partnership-announced-to-make-buildings-healthier.html",
+   "published": "2026-12-16T15:14:09.000Z",
+   "description": "The International WELL Building Institute, or IWBI, just announced a new partnership with 50 technology and testing companies to help make spaces healthier.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+   "link": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+   "published": "2026-12-16T15:27:07.000Z",
+   "description": "Homebuilder sentiment in December dropped to a 15-year low, as builders struggle with higher interest rates, economic uncertainty and higher costs.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
+   "link": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
+   "published": "2026-12-16T15:41:00.000Z",
+   "description": "The European Central Bank, Bank of England and Bank of Japan are all expected to raise interest rates this week.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Nvidia&#x2019;s stock rallies, but the company&#x2019;s challenges are mounting",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+   "published": "2026-12-16T15:55:00.000Z",
+   "description": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an &#x201c;already heavy&#x201d; backdrop for Nvidia investors.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Wall Street’s Biggest Warning About the Economy Isn’t Coming From Stocks",
+   "link": "https://finance.yahoo.com/m/dec63d0b-cfa5-35df-a285-a35a08136571/wall-street%E2%80%99s-biggest-warning.html?.tsrc=rss",
+   "published": "2026-12-16T15:55:00.000Z",
+   "description": "Treasury yields, widening credit spreads, and falling bank stocks are flashing warning signs about economic growth that could undermine Wall Street’s bullish forecasts for 2027.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+   "link": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+   "published": "2026-12-16T15:57:09.000Z",
+   "description": "Samsung ups Texas spend to $133 billion for three new U.S. chip plants as Texas fab race heats up.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Vizsla Copper completes 40,000m exploration programme across Alaska and British Columbia",
+   "link": "https://www.mining-technology.com/news/vizsla-copper-completes-40000m-exploration-programme-across-alaska-and-british-columbia/?.tsrc=rss",
+   "published": "2026-12-16T15:59:52.000Z",
+   "description": "Drilling at four projects expanded copper and polymetallic targets, while acquisitions strengthened the company's Alaska portfolio ahead of further exploration in 2027.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Riyadex Announces Its Integrated Forex and CFD Brokerage Services",
+   "link": "https://finance.yahoo.com/markets/currencies/articles/riyadex-announces-integrated-forex-cfd-160200559.html?.tsrc=rss",
+   "published": "2026-12-16T16:02:00.000Z",
+   "description": "Riyadex Announces Its Integrated Forex and CFD Brokerage Services Riyadex Announces Its Integrated Forex and CFD Brokerage Services Cape Town, South Africa, Dec. 16, 2026 (GLOBE NEWSWIRE) -- With forex, gold and other CFD markets on MetaTrader 5, the brokerage brings the infrastructure around a trade into the brand conversation. Riyadex has announced its integrated brokerage offering, providing traders with access to forex and CFD markets through the MetaTrader 5 platform, alongside account mana",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
+   "link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
+   "published": "2026-12-16T16:03:55.000Z",
+   "description": "The 18,000-seat venue will sit next to Universal's newest theme park, Epic Universe, in Orlando.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Google unveils new AI cybersecurity model that it says is so powerful you aren&#x2019;t allowed to use it",
+   "link": "https://www.marketwatch.com/story/google-unveils-new-ai-cybersecurity-model-that-it-says-is-so-powerful-you-arent-allowed-to-use-it-614789e0?mod=mw_rss_topstories",
+   "published": "2026-12-16T16:04:00.000Z",
+   "description": "Google&#x2019;s latest cybersecurity model is capable of finding software vulnerabilities much faster than its other Gemini offerings, the company says.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Value per Security",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/value-per-security-160400883.html?.tsrc=rss",
+   "published": "2026-12-16T16:04:00.000Z",
+   "description": "LONDON, December 16, 2026-- DB ETC PLC",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "WNBA MVP A'ja Wilson says the league needs a ‘player-first’ commissioner",
+   "link": "https://www.cnbc.com/2026/12/16/wnba-mvp-aja-wilson-says-league-needs-a-player-first-commissioner.html",
+   "published": "2026-12-16T16:04:56.000Z",
+   "description": "The WNBA is searching for a new commissioner. Five-time MVP A'ja Wilson has some ideas.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Don't Put Out the Milk and Cookies Just Yet",
+   "link": "https://finance.yahoo.com/m/22533a41-bcb2-36d3-a301-ad9dec0ea4ce/don%27t-put-out-the-milk-and.html?.tsrc=rss",
+   "published": "2026-12-16T16:05:41.000Z",
+   "description": "The S&P 500 is back in the green, snapping back from its brief dip into negative territory.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Morocco Strategic Minerals Announces Results of Annual and Special Meeting of Shareholders",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/morocco-strategic-minerals-announces-results-160600395.html?.tsrc=rss",
+   "published": "2026-12-16T16:06:00.000Z",
+   "description": "MONTRÉAL, Dec. 16, 2026 (GLOBE NEWSWIRE) -- Morocco Strategic Minerals Corp. (TSXV: MCC) (“MCC” or the “Company”) is pleased to announce that shareholders approved all matters submitted to a vote at its annual and special meeting of shareholders held on December 16, 2026. Election of Directors Shareholders elected the following five directors to the Company’s Board of Directors: John G. Booth, René Branchaud, Guy Goulet, David A. Shaw and Pierre-Olivier Goulet. Each nominee received at least 98.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Is Shell (LSE:SHEL) Cheap After Oil Price Swings And Upgrade Hopes?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/shell-lse-shel-cheap-oil-160946151.html?.tsrc=rss",
+   "published": "2026-12-16T16:09:46.000Z",
+   "description": "Shell has seen its share price move sharply in recent years, and the latest swings in oil prices and sector sentiment put a fresh spotlight on whether the current level fairly reflects what the company earns. With the stock coming off both a strong multi year run and recent pullbacks, the key issue for you is how today’s valuation lines up against Shell’s earnings power. Shell has delivered a return of 162.8% over 5 years, which puts a lot of accumulated optimism and past profit strength on...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Rubber Process Oil Market Forecast to Grow from $3.3 Billion (2026) to $3.94 Billion by 2031, Profiling Sinopec, Exxon Mobil, Shell & 32 Other Key Players",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/rubber-process-oil-market-forecast-161700184.html?.tsrc=rss",
+   "published": "2026-12-16T16:17:00.000Z",
+   "description": "Low-PAH oils such as TDAE are gaining ground as regulations restrict high-PAH aromatic oils, while rising tire production and replacement demand support growth.Dublin, Dec. 16, 2026 (GLOBE NEWSWIRE) -- \"Rubber Process Oil Market: Global Forecast to 2031\" has been added to ResearchAndMarkets.com's offering. Global Rubber Process Oil Market to Reach USD 3.94 Billion by 2031 The global rubber process oil market is projected to grow from USD 3.30 billion in 2026 to USD 3.94 billion by 2031, register",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market?.tsrc=rss",
+   "published": "2026-12-16T16:18:09.000Z",
+   "description": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Coinbase gives Wall St. the crypto treatment, Bank of England puts stablecoins on a leash",
+   "link": "https://finance.yahoo.com/video/coinbase-gives-wall-st-the-crypto-treatment-bank-of-england-puts-stablecoins-on-a-leash-161843088.html?.tsrc=rss",
+   "published": "2026-12-16T16:18:43.000Z",
+   "description": "The Daily Wolf host Scott Melker breaks down the latest headlines in the world of cryptocurrency, including two quiet catalysts getting lost in the chaos: Coinbase (COIN) launching crypto-style perpetual futures on 57 US stocks and the SEC clearing WisdomTree (WCBR) to issue tokenized ETF stock. Plus, the Bank of England's stablecoin cap, senators grilling the OCC over Trump-backed World Liberty's bank charter, the official death of the Clarity Act, and new data showing more bitcoin holders are underwater than at any bear-market bottom since 2015. Disclosure: Yahoo Finance has a partnership wi",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+   "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+   "published": "2026-12-16T16:20:01.000Z",
+   "description": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Strategy Sinks 7% as Bitcoin Slides Below $45,000: Jim Cramer Blames a “Double Whammy”",
+   "link": "https://www.tikr.com/blog/strategy-sinks-7-as-bitcoin-slides-below-45000-jim-cramer-blames-a-double-whammy?ref=yahoofinance&tlnk=yf-261216-r3gr4rvw&.tsrc=rss",
+   "published": "2026-12-16T16:21:51.000Z",
+   "description": "Key TakeawaysStrategy shares fell 7% as bitcoin slid back below $45,000 and wallets linked to the company moved 26,967 bitcoin, worth about $1. 18 billion.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Your doctor is probably distracted. How to make them listen to you anyway.",
+   "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
+   "published": "2026-12-16T16:23:00.000Z",
+   "description": "I&#x2019;m an ER doctor. When I needed care, I felt gaslit in the exam room.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Jim Cramer's key to this oversold market and the chip stock 'you want to own'",
+   "link": "https://www.cnbc.com/investingclub/2026/12/16/cramers-key-to-oversold-market-and-the-chip-stock-you-want-to-own.html",
+   "published": "2026-12-16T16:27:45.000Z",
+   "description": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Top Fed official warns of threat to financial stability from AI boom",
+   "link": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
+   "published": "2026-12-16T16:29:09.000Z",
+   "description": "Michelle Bowman, vice-chair for supervision, warns equities could tumble if returns on tech investments fall short",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Can the Santa Claus Rally Break Its Three-Year Losing Streak?",
+   "link": "https://www.marketbeat.com/articles/can-the-santa-claus-rally-break-its-three-year-losing-streak/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "published": "2026-12-16T16:30:00.000Z",
+   "description": "After three straight misses, investors watch for a 2026 Santa Claus rally amid Fed rate hikes and AI concerns. SPY, RSP and IWM ETFs may reveal how broad any rally truly is.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Own the S&P 500 and the Nasdaq-100? You Might Be Taking More Risk Than You Realize.",
+   "link": "https://www.fool.com/investing/2026/12/16/own-sp-500-and-nasdaq-100-you-might-be-taking-more-risk-than-you-realize/?.tsrc=rss",
+   "published": "2026-12-16T16:35:02.000Z",
+   "description": "A 50/50 mix of two big ETFs looks like diversification. In the case of these two funds, you're just making your concentration problem worse.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+   "link": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
+   "published": "2026-12-16T16:36:33.000Z",
+   "description": "Ships suffer one of the heaviest weeks of attacks since US and Israel launched the latest war",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "S&P 500 intraday reversals point to fragile rotation as downtrend holds",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-intraday-reversals-point-163735075.html?.tsrc=rss",
+   "published": "2026-12-16T16:37:35.000Z",
+   "description": "Investing.com -- Intraday reversals show the market is being pulled both ways. They don’t show that a trend has turned. Right now the pattern leans more cautious than constructive.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin hovers above $42,000 as Fed rate hikes and AI jitters hit crypto",
+   "link": "https://finance.yahoo.com/markets/article/bitcoin-sinks-further-to-42000-163840678.html?.tsrc=rss",
+   "published": "2026-12-16T16:38:40.000Z",
+   "description": "Bitcoin fell further on Wednesday as a shaky AI trade and tighter monetary policy weighed on the cryptocurrency.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+   "link": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+   "published": "2026-12-16T16:39:42.000Z",
+   "description": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Salesforce&#x2019;s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+   "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+   "published": "2026-12-16T16:41:00.000Z",
+   "description": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Fed rate hikes may not quickly bring down inflation &#x2014; and could damage the economy instead",
+   "link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
+   "published": "2026-12-16T16:42:00.000Z",
+   "description": "The policy cannot act on the supply factors &#x2014; military conflicts, trade wars, resource shortages &#x2014; behind inflationary pressures.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Flat Market? Rule Breakers Want Stocks That Ran!",
+   "link": "https://www.fool.com/investing/2026/12/16/flat-market-rule-breakers-want-stocks-that-ran/?.tsrc=rss",
+   "published": "2026-12-16T16:42:01.000Z",
+   "description": "A rising price usually means the market likes what the business is doing.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Is It Too Late For a Santa Claus Rally?",
+   "link": "https://www.fool.com/investing/2026/12/16/is-it-too-late-for-a-santa-claus-rally/?.tsrc=rss",
+   "published": "2026-12-16T16:42:23.000Z",
+   "description": "The Santa Claus rally is a time-honored tradition that examines market performance over a seven-day period starting at the very end of the year.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Apple announces $8.5 billion deal with Micron for memory",
+   "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+   "published": "2026-12-16T16:42:26.000Z",
+   "description": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;I cannot get my head around spending&#x2019;: I retired at 45 with $5 million and no kids &#x2014; yet I only splurge on business-class flights",
+   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "published": "2026-12-16T16:45:00.000Z",
+   "description": "It&#x2019;s not cheap to live without a care in the world.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Coinbase’s $11B Tokenized Stock Bet Lands Its Biggest Test Yet: BlackRock ETFs",
+   "link": "https://beincrypto.com/coinbase-blackrock-etf-tokens-base/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-16T16:49:35.000Z",
+   "description": "Coinbase adds BlackRock ETF tokens to its $11B tokenized stock business. Two catches could decide if buyers show up.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "SCHD's Top Consumer Holdings Look Like Buys for 2027",
+   "link": "https://www.fool.com/investing/2026/12/16/schds-top-consumer-holdings-look-like-buys-for-2027/?.tsrc=rss",
+   "published": "2026-12-16T16:52:01.000Z",
+   "description": "P&G, Coca-Cola, and Target will hold up well even if the rest of the market crumbles.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Micron&#x2019;s stock pops as the company reveals an $8.5 billion chip deal with Apple",
+   "link": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
+   "published": "2026-12-16T16:54:00.000Z",
+   "description": "The iPhone maker has said that rising memory-chip costs have weighed on profitability.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+   "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+   "published": "2026-12-16T16:57:30.000Z",
+   "description": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
+   "link": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
+   "published": "2026-12-16T16:59:29.000Z",
+   "description": "Cox Automotive forecasts 16.2 million U.S. new vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Bitcoin's pain gauge revisits an old extreme",
+   "link": "https://finance.yahoo.com/video/bitcoins-pain-gauge-revisits-old-170000268.html?.tsrc=rss",
+   "published": "2026-12-16T17:00:00.000Z",
+   "description": "Scott Melker discusses how less than two-thirds of bitcoin (BTC-USD) supply is currently being held at a loss, according to K33. \"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
+   "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
+   "published": "2026-12-16T17:00:01.000Z",
+   "description": "United Airlines is appointing Vasu Raja, who was ousted from American in 2024, to run its loyalty program.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Finland stocks lower at close of trade; OMX Helsinki 25 down 0.83%",
+   "link": "https://www.investing.com/news/stock-market-news/finland-stocks-lower-at-close-of-trade-omx-helsinki-25-down-083-5090609",
+   "published": "2026-12-16T17:00:04.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts",
+   "link": "https://www.investing.com/news/stock-market-news/canadian-oil-and-gas-ma-surges-in-2026-boosted-by-high-crude-prices-policy-shifts-5089521",
+   "published": "2026-12-16T17:00:25.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Sweden stocks lower at close of trade; OMX Stockholm 30 down 1.11%",
+   "link": "https://www.investing.com/news/stock-market-news/sweden-stocks-lower-at-close-of-trade-omx-stockholm-30-down-111-5090613",
+   "published": "2026-12-16T17:00:29.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Exclusive-Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "link": "https://www.investing.com/news/stock-market-news/exclusivegoogle-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement-5090532",
+   "published": "2026-12-16T17:00:42.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
+   "link": "https://www.investing.com/news/stock-market-news/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight-5089889",
+   "published": "2026-12-16T17:00:58.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Toro Q4 FY2026 slides: beat estimates, shares slip on 2027 outlook",
+   "link": "https://www.investing.com/news/company-news/toro-q4-fy2026-slides-beat-estimates-shares-slip-on-2027-outlook-93CH-5090618",
+   "published": "2026-12-16T17:01:31.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Las Vegas Sands stock hits 52-week low at $34.81",
+   "link": "https://www.investing.com/news/company-news/las-vegas-sands-stock-hits-52week-low-at-3481-93CH-5090619",
+   "published": "2026-12-16T17:02:00.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "European shares fall for 5th session to 3-week lows amid AI woes",
+   "link": "https://www.investing.com/news/stock-market-news/european-shares-slide-for-5th-session-to-2week-lows-amid-ai-woes-5089106",
+   "published": "2026-12-16T17:02:03.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
+   "link": "https://www.cnbc.com/2026/12/16/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-16T17:02:45.000Z",
+   "description": "Follow along as CNBC highlights the biggest moves of the day.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "H.C. Wainwright raises Krystal Biotech stock price target to $404 on KB111 inclusion",
+   "link": "https://www.investing.com/news/analyst-ratings/hc-wainwright-raises-krystal-biotech-stock-price-target-to-404-on-kb111-inclusion-93CH-5090620",
+   "published": "2026-12-16T17:02:55.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Truist reiterates Harmony Bio stock Hold rating amid narcolepsy competition",
+   "link": "https://www.investing.com/news/analyst-ratings/truist-reiterates-harmony-bio-stock-hold-rating-amid-narcolepsy-competition-93CH-5090621",
+   "published": "2026-12-16T17:02:58.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+   "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
+   "published": "2026-12-16T17:04:36.000Z",
+   "description": "President Trump was found liable for defaming the writer E. Jean Carroll when he denied her allegation that he raped her in a New York City department store.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Buy these underperforming dogs for a new year ‘bounce trade,’ says Wolfe Research",
+   "link": "https://www.cnbc.com/2026/12/16/buy-these-underperforming-dogs-for-a-new-year-bounce-trade-says-wolfe-research.html",
+   "published": "2026-12-16T17:11:48.000Z",
+   "description": "Wolfe says this year’s beaten down small- and mid-cap stocks could stage a seasonal rebound as tax-loss selling fades.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Pound sinks after inflation data casts doubt on extent of rate rises",
+   "link": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
+   "published": "2026-12-16T17:12:06.000Z",
+   "description": "Figure of 3.6% for November comes ahead of Bank of England decision this week",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;We want to avoid costly mistakes&#x2019;: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
+   "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "published": "2026-12-16T17:15:00.000Z",
+   "description": "&#x201c;He currently rents and has $30,000 in debt, which isn&#x2019;t unusual for someone his age.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:48:33.983Z",
+ "updated": "2026-12-16T17:16:28.388Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
@@ -3463,7 +3463,7 @@
    "country": "Australia",
    "title": "Employment Change",
    "impact": "high",
-   "forecast": "23.0K",
+   "forecast": "21.5K",
    "previous": "-43.5K",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -3496,7 +3496,7 @@
    "country": "Euro area",
    "title": "German ifo Business Climate",
    "impact": "low",
-   "forecast": "90.7",
+   "forecast": "90.9",
    "previous": "90.6",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
