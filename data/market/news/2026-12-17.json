@@ -891,6 +891,528 @@
    "source": "Investing.com (news)",
    "sourceId": "investing",
    "tier": "aggregator"
+  },
+  {
+   "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+   "link": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+   "published": "2026-12-17T08:01:06.000Z",
+   "description": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+   "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+   "published": "2026-12-17T08:56:23.000Z",
+   "description": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+   "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+   "published": "2026-12-17T09:51:00.000Z",
+   "description": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;I can afford it&#x2019;: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
+   "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "published": "2026-12-17T10:15:00.000Z",
+   "description": "&#x201c;My wife thinks I would be foolish to give him the money.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
+   "link": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
+   "published": "2026-12-17T10:30:01.000Z",
+   "description": "Trump and Scott Bessent’s involvement in Nvidia, Jensen Huang’s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+   "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+   "published": "2026-12-17T11:08:12.000Z",
+   "description": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "These bank accounts pay up to 10% APY on smaller balances. Here’s how they work",
+   "link": "https://www.cnbc.com/select/credit-union-accounts-up-to-10-percent-apy/",
+   "published": "2026-12-17T11:17:01.000Z",
+   "description": "Good things do come in small packages. We compare the caps and requirements for reverse-tier accounts from credit unions that pay huge returns on low balances.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Amazon&#x2019;s CEO says AWS can become a $1 trillion business &#x2014; if it can stomach a $220 billion bill first",
+   "link": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
+   "published": "2026-12-17T11:26:00.000Z",
+   "description": "Andy Jassy, chief executive of Amazon said AWS and the company&#x2019;s retail business could both deliver annual revenue of $1 trillion in the next 10 to 20 years.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Bond investors aren&#x2019;t getting paid enough for deficit risks and the AI debt market is &#x2018;shaky,&#x2019; warns the founder of a $21 billion hedge fund",
+   "link": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
+   "published": "2026-12-17T11:26:00.000Z",
+   "description": "Investors in bonds are getting far too little compensation for the risks they&#x2019;re taking given ballooning deficits and sticky inflation, the founder of a $21 billion hedge-fund manager says.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
+   "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+   "published": "2026-12-17T11:40:02.000Z",
+   "description": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+   "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "published": "2026-12-17T12:00:00.000Z",
+   "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+   "source": "Bank of England (news)",
+   "sourceId": "boe",
+   "tier": "official"
+  },
+  {
+   "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+   "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+   "published": "2026-12-17T12:00:00.000Z",
+   "description": "Exchange of letters between the Governor and the Chancellor",
+   "source": "Bank of England (news)",
+   "sourceId": "boe",
+   "tier": "official"
+  },
+  {
+   "title": "Monetary Policy Committee dates for 2028",
+   "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+   "published": "2026-12-17T12:00:00.000Z",
+   "description": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
+   "source": "Bank of England (news)",
+   "sourceId": "boe",
+   "tier": "official"
+  },
+  {
+   "title": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+   "published": "2026-12-17T12:00:01.000Z",
+   "description": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+   "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+   "published": "2026-12-17T12:00:01.000Z",
+   "description": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+   "published": "2026-12-17T12:00:01.000Z",
+   "description": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Is the market too bearish on oil?",
+   "link": "https://www.ft.com/content/9e4dd02c-427a-4efd-b92a-b1d263303ad2?syn-25a6b1a6=1",
+   "published": "2026-12-17T12:00:02.000Z",
+   "description": "Brent crude prices have fallen to a four-month low, but traders may be underestimating the potential for another supply shock",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "This solar stock has struggled in 2026, but is on the verge of a comeback, Morgan Stanley says",
+   "link": "https://www.cnbc.com/2026/12/17/array-has-struggled-in-2026-it-may-bounce-back-morgan-stanley-says.html",
+   "published": "2026-12-17T12:01:45.000Z",
+   "description": "Array Technologies is poised to rally as it positions itself to benefit from several tailwinds for the solar industry in 2027, according to Morgan Stanley.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Moderna&#x2019;s stock soars as cancer vaccine developed with Merck shows &#x2018;encouraging&#x2019; results in bladder cancer",
+   "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+   "published": "2026-12-17T12:11:00.000Z",
+   "description": "The companies shared an update about the Phase 2 trial on Thursday morning",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "The two months that could shape Jensen Huang&#x2019;s future at Nvidia. Here&#x2019;s why Lutnick&#x2019;s testimony matters.",
+   "link": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
+   "published": "2026-12-17T12:15:00.000Z",
+   "description": "What did Washington tell Nvidia before it cut off a chip customer in Singapore? Plus, why Wall Street is jittery about Micron&#x2019;s earnings and the retirement mistake costing Americans more than a billion a year.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Dave Ramsey: Kids’ money mistakes at 18 cost ‘a few thousand.’ 4 lessons to teach before they leave home. Do yours know?",
+   "link": "https://finance.yahoo.com/markets/articles/dave-ramsey-kids-money-mistakes-121500381.html?.tsrc=rss",
+   "published": "2026-12-17T12:15:00.000Z",
+   "description": "Teaching these habits early could help your kids avoid costly mistakes as adults.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Could You Have Held United Rentals Stock Through Its Falls?",
+   "link": "https://www.trefis.com/stock/uri/articles/635859/could-you-have-held-united-rentals-stock-through-its-falls/2026-12-17?.tsrc=rss",
+   "published": "2026-12-17T12:15:23.000Z",
+   "description": "If you had put $10,000 into United Rentals (URI) stock ten years ago, you would have had about $97,000 by December 16. The same money in the S&P 500 would be about $32,000, both before dividends. Holding on looks easy now, but it wasn't. How many times would you guess the stock fell 20% or more from a new high along the way.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "&#x2018;We were basically flying blind&#x2019; &#x2014; Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+   "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+   "published": "2026-12-17T12:17:00.000Z",
+   "description": "Options traders who favor the platform said the outage made it difficult to manage their positions",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+   "link": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+   "published": "2026-12-17T12:17:23.000Z",
+   "description": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Do Smurfit WestRock's Dividends Make Up For A Lagging Stock?",
+   "link": "https://www.trefis.com/stock/sw/articles/635855/do-smurfit-westrock-s-dividends-make-up-for-a-lagging-stock/2026-12-17?.tsrc=rss",
+   "published": "2026-12-17T12:21:46.000Z",
+   "description": "Smurfit WestRock (SW) makes corrugated boxes, consumer packaging and paper bags, and its dividend yield was about 4.8% at the December 16 close. Income like that can make it easier to live with a share price that has trailed the market. Once every dividend is counted, would you guess the stock made money or lost it.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "What Is Behind Royal Caribbean's Lead Over Its Industry?",
+   "link": "https://www.trefis.com/stock/rcl/articles/635858/what-is-behind-royal-caribbean-s-lead-over-its-industry/2026-12-17?.tsrc=rss",
+   "published": "2026-12-17T12:23:52.000Z",
+   "description": "Over the past five years, one stock has beaten all 18 of its peers in hotels, resorts and cruises. It's Royal Caribbean (RCL), the cruise company. But over the past year it has slipped to the middle of that group, so if you own it, it's worth knowing where the long lead came from. Was it the industry, or the company.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "What Next For 10x Genomics Stock After The Jump?",
+   "link": "https://www.trefis.com/stock/txg/articles/635862/what-next-for-10x-genomics-stock-after-the-jump/2026-12-17?.tsrc=rss",
+   "published": "2026-12-17T12:26:10.000Z",
+   "description": "10x Genomics stock jumped 17.5% on Wednesday, December 16. The company announced a new cancer research collaboration that day, and nearly every other company in its industry also rose, as did the S&P 500, by 1.2%. If you own the shares after a gain like that, the next thing to know is how quickly the company can get Atera, its new lab instrument, to customers.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Kincora Completes Shares for Debt Settlement",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/kincora-completes-shares-debt-settlement-123000637.html?.tsrc=rss",
+   "published": "2026-12-17T12:30:00.000Z",
+   "description": "Vancouver, British Columbia--(Newsfile Corp. - December 17, 2026) - Copper-gold explorer and hybrid project generator Kincora Copper Limited (ASX: KCC) (TSXV: KCC) (\"Kincora\" or the \"Company\") is pleased to announce that, further to its news release dated October 13, 2026, it has completed the settlement of an aggregate of C$319,438 of indebtedness (the \"Debt\") owing to certain current and former directors and members of management of the Company (the \"Creditors\") in respect of certain...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Scottie Resources Initiates Formal Permitting Process for Scottie Gold Mine Project",
+   "link": "https://finance.yahoo.com/energy/articles/scottie-resources-initiates-formal-permitting-123000490.html?.tsrc=rss",
+   "published": "2026-12-17T12:30:00.000Z",
+   "description": "Vancouver, British Columbia--(Newsfile Corp. - December 17, 2026) - Scottie Resources Corp. (TSXV: SCOT) (OTCQB: SCTSF) (FSE: SR80) (\"Scottie\" or the \"Company\") is pleased to report that it has submitted its pre-application package for the Scottie Gold Mine Project (the \"Project\") to the British Columbia Major Mines Office (\"MMO\") of the Ministry of Mining and Critical Minerals. The pre-application package consists of an Intake Project Description, a draft Joint Information Requirements Table...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Galleon Gold Reports High-Grade Gold Intercepts Above Planned Zone #9 Bulk Sample Stopes",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/galleon-gold-reports-high-grade-123000522.html?.tsrc=rss",
+   "published": "2026-12-17T12:30:00.000Z",
+   "description": "Toronto, Ontario--(Newsfile Corp. - December 17, 2026) - Galleon Gold Corp. (TSXV: GGO) (OTCQX: GGOXF) (the \"Company\" or \"Galleon Gold\") is pleased to announce high-grade gold assay results from three drill holes completed up-dip of the planned Zone #9 bulk sample stopes at its West Cache Gold Project in Timmins, Ontario.The results confirm high-grade gold mineralization above the planned bulk sample area and provide additional geological information to support ongoing resource modelling and...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Kiyosaki warns Americans: Historic crash ‘coming true NOW,’ and the unprepared may be ‘wiped out.’ Is your 401(k) ready?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/kiyosaki-warns-americans-historic-crash-123000066.html?.tsrc=rss",
+   "published": "2026-12-17T12:30:00.000Z",
+   "description": "The timing is especially bad for older Americans.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "What Sent Alkermes Stock Higher?",
+   "link": "https://www.trefis.com/stock/alks/articles/635856/what-sent-alkermes-stock-higher/2026-12-17?.tsrc=rss",
+   "published": "2026-12-17T12:32:29.000Z",
+   "description": "Alkermes (ALKS) stock rose 27.2% on Wednesday, December 16, 2026, the day the company reported good results from a mid-stage trial of its sleep drug. The S&P 500 rose 1.2%. If you own the shares, the catch is that Alkermes can't sell this drug yet, and it doesn't expect the first late-stage results, which will be in a different sleep disorder, before mid-2027.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Gold prices today, Thursday, December 17, 2026: Gold prices move lower on a host of economic pressures",
+   "link": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-thursday-december-17-2026-gold-prices-move-lower-on-a-host-of-economic-pressures-123256062.html?.tsrc=rss",
+   "published": "2026-12-17T12:32:56.000Z",
+   "description": "Gold February futures opened at $3,675.70 per troy ounce on Thursday, December 17, 2026, down 1.3% from Wednesday's open. Gold prices ticked up in early trading this morning to $3,698.50 as of 7:22 a.m. ET.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why the BOE Is Holding Rates in Surprise Break From the Fed",
+   "link": "https://finance.yahoo.com/m/fcc9d33a-98d5-3cd0-975b-f3fd5959d38b/why-the-boe-is-holding-rates.html?.tsrc=rss",
+   "published": "2026-12-17T12:33:00.000Z",
+   "description": "The move comes after the Federal Reserve hiked interest rates by a quarter-point last week.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bank of England holds interest rates at 4%, against expectations",
+   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "published": "2026-12-17T12:34:42.000Z",
+   "description": "The Bank of England surprised markets on Thursday by holding interest rates steady, defying expectations it would follow the Fed with its second hike of 2026.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "Proposed ‘Trump Mortgage’ could save first-time buyers over $100,000, says former FHA chief — how to save now",
+   "link": "https://finance.yahoo.com/real-estate/articles/proposed-trump-mortgage-could-save-124500605.html?.tsrc=rss",
+   "published": "2026-12-17T12:45:00.000Z",
+   "description": "Frank Cassidy’s plan could cut rates up to 1.5 points for this group of buyers.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock Futures Rise Amid Tech Rebound as Traders Await Micron Earnings",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-amid-tech-124641512.html?.tsrc=rss",
+   "published": "2026-12-17T12:46:41.000Z",
+   "description": "US stock futures pointed higher Thursday following a technology-led rebound in the previous session",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "What Just Happened To Seagate Stock?",
+   "link": "https://www.trefis.com/stock/stx/articles/635885/what-just-happened-to-seagate-stock/2026-12-17?.tsrc=rss",
+   "published": "2026-12-17T12:47:14.000Z",
+   "description": "If you own Seagate Technology (STX), you saw it jump 11.1% on Wednesday, December 16. The S&P 500 rose 1.2%. AI stocks rebounded that day, and two other companies in Seagate's industry rose about as much as it did. That makes the results expected in January 2027 a better guide to your shares than this one day.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "U.S. lawmakers overwhelmingly pass aviation safety bill prompted by fatal collision",
+   "link": "https://www.cnbc.com/2026/12/17/us-lawmakers-overwhelmingly-pass-aviation-safety-bill-prompted-by-fatal-collision.html",
+   "published": "2026-12-17T12:48:02.000Z",
+   "description": "The sweeping legislation passed by the House on a 413-9 vote followed months of intensive negotiations and lobbying by relatives of the 67 people killed",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+   "link": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+   "published": "2026-12-17T12:49:14.000Z",
+   "description": "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 0.83%",
+   "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-083-5092445",
+   "published": "2026-12-17T12:50:03.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "What Is Behind The Move In Cerebras Stock?",
+   "link": "https://www.trefis.com/stock/cbrs/articles/635883/what-is-behind-the-move-in-cerebras-stock/2026-12-17?.tsrc=rss",
+   "published": "2026-12-17T12:51:25.000Z",
+   "description": "Cerebras Systems stock rose 17.1% on Wednesday, December 16, 2026, while the S&P 500 gained 1.2%. An analyst firm, Susquehanna, began covering the stock that day with a Positive rating, and other chip stocks went up too. Cerebras itself put out no results that day, so what matters for your money is still whether it can deliver the computing power it has already sold.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Allstate posts net catastrophe benefit of $123M in November",
+   "link": "https://www.investing.com/news/company-news/allstate-posts-net-catastrophe-benefit-of-123m-in-november-93CH-5092461",
+   "published": "2026-12-17T12:52:31.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "New York City Council votes on delivery bill Amazon has fought for months",
+   "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "published": "2026-12-17T12:54:45.000Z",
+   "description": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Troilus Engages Systemex Industrial Consulting for Operational Readiness and Commissioning as Project Advances Toward Construction",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/troilus-engages-systemex-industrial-consulting-125600195.html?.tsrc=rss",
+   "published": "2026-12-17T12:56:00.000Z",
+   "description": "MONTREAL, Dec. 17, 2026 (GLOBE NEWSWIRE) -- Troilus Mining Corp. (“Troilus” or the “Company”) (TSX: TLG; OTCQX: CHXMF; FSE: CM5) is pleased to announce that it has engaged Montreal-based Systemex Industrial Consulting (“Systemex”) to provide operational readiness and commissioning management services for the Troilus Gold-Copper Project (the “Project”) located in north-central Québec. The engagement will support the preparation of the personnel, systems and procedures required to transition the P",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "WULF vs IREN: comparing dilution risk, growth estimates, and valuation",
+   "link": "https://www.investing.com/news/stock-market-news/wulf-vs-iren-comparing-dilution-risk-growth-estimates-and-valuation-93CH-5092464",
+   "published": "2026-12-17T12:57:41.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "NVIDIA and Broadcom: two AI growth stocks compared",
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-and-broadcom-two-ai-growth-stocks-compared-93CH-5092465",
+   "published": "2026-12-17T12:59:12.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "US Equity Futures Rise Pre-Bell as Tech Stocks Continue Rally",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-125937152.html?.tsrc=rss",
+   "published": "2026-12-17T12:59:37.000Z",
+   "description": "US equity futures were higher pre-bell Thursday as technology stocks continued to rally, boosting th",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "NV Gold Announces Appointment of Director and Grant of Options",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nv-gold-announces-appointment-director-130000762.html?.tsrc=rss",
+   "published": "2026-12-17T13:00:00.000Z",
+   "description": "Vancouver, British Columbia--(Newsfile Corp. - December 17, 2026) - NV Gold Corporation (TSXV: NVX) (OTCQB: NVGLF) (\"NV Gold\" or the \"Company\") is pleased to announce the appointment of Phillips S. Baker Jr. to the Company's board of directors, effective December 16, 2026. Phillips S. Baker Jr. has four decades of mining experience, most recently serving as President, Chief Executive Officer and director of Hecla Mining Company (Hecla) from 2003 until his retirement in 2024. At Hecla, Mr. Baker.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "General Mills maintains annual forecasts, says high costs to keep profit at lower end",
+   "link": "https://www.investing.com/news/stock-market-news/general-mills-beats-secondquarter-profit-estimates-5092342",
+   "published": "2026-12-17T13:00:29.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Gix Internet’s Deliverz.AI wins 2026 supply chain award",
+   "link": "https://www.investing.com/news/company-news/gix-internets-deliverzai-wins-2026-supply-chain-award-93CH-5092472",
+   "published": "2026-12-17T13:00:34.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Crescent Biopharma chief medical officer sells $13,961 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/crescent-biopharma-chief-medical-officer-sells-13961-in-stock-93CH-5092473",
+   "published": "2026-12-17T13:01:00.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Crescent Biopharma CFO sells $12,728 in company shares",
+   "link": "https://www.investing.com/news/insider-trading-news/crescent-biopharma-cfo-sells-12728-in-company-shares-93CH-5092474",
+   "published": "2026-12-17T13:01:00.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Crescent Biopharma officer sells $14,745 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/crescent-biopharma-officer-sells-14745-in-stock-93CH-5092475",
+   "published": "2026-12-17T13:01:02.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "U.S. futures gain, bonds retreat amid revived AI optimism",
+   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-upbeat-after-tech-rebound-boosts-wall-st-5091347",
+   "published": "2026-12-17T13:01:15.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
+   "link": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-17T13:03:32.000Z",
+   "description": "Follow along as CNBC highlights the biggest moves of the day.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Why the E.U. just fined TikTok $2 billion for acting like a &#x2018;slot machine&#x2019; &#x2014; and ordered it to kill infinite scroll",
+   "link": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
+   "published": "2026-12-17T13:06:00.000Z",
+   "description": "The social media platform has been ordered to pay the largest fine given under the European Union&#x2019;s Digital Services Act.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
+   "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+   "published": "2026-12-17T13:08:06.000Z",
+   "description": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
   }
  ]
 }

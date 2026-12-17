@@ -1,6 +1,38 @@
 {
- "generated_at": "2026-12-17T07:49:17.972Z",
+ "generated_at": "2026-12-17T13:08:58.754Z",
  "alerts": [
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "instruments": [
+    "GBPUSD",
+    "EURGBP",
+    "GBPJPY",
+    "IDX_FTSE"
+   ]
+  },
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+   "instruments": [
+    "EURUSD",
+    "USDJPY",
+    "GC",
+    "IDX_GSPC",
+    "ZN"
+   ]
+  },
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Monetary Policy Committee dates for 2028",
+   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+   "instruments": []
+  },
   {
    "kind": "central_bank",
    "severity": "warning",
@@ -12,18 +44,6 @@
     "IDX_DJI",
     "ES",
     "NQ"
-   ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Announcement of the publication of the Governor's interview transcript",
-   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
-   "instruments": [
-    "GBPUSD",
-    "EURGBP",
-    "GBPJPY",
-    "IDX_FTSE"
    ]
   }
  ]
