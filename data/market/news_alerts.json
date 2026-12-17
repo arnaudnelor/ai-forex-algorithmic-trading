@@ -1,17 +1,69 @@
 {
- "generated_at": "2026-12-17T13:08:58.754Z",
+ "generated_at": "2026-12-17T16:06:32.934Z",
  "alerts": [
   {
    "kind": "central_bank",
    "severity": "warning",
-   "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "detail": "Federal Reserve (press releases) · https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
    "instruments": [
+    "EURUSD",
+    "USDJPY",
     "GBPUSD",
-    "EURGBP",
-    "GBPJPY",
-    "IDX_FTSE"
+    "USDCAD",
+    "GC",
+    "IDX_GSPC",
+    "IDX_NDX",
+    "ZN",
+    "ES"
    ]
+  },
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "detail": "Federal Reserve (press releases) · https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+   "instruments": [
+    "EURUSD",
+    "USDJPY",
+    "GBPUSD",
+    "USDCAD",
+    "GC",
+    "IDX_GSPC",
+    "IDX_NDX",
+    "ZN",
+    "ES"
+   ]
+  },
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+   "instruments": []
+  },
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "instruments": [
+    "EURUSD",
+    "EURGBP",
+    "EURJPY",
+    "EURCHF",
+    "IDX_GDAXI",
+    "IDX_STOXX50E",
+    "IDX_FCHI",
+    "6E"
+   ]
+  },
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Monetary policy decisions",
+   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "instruments": []
   },
   {
    "kind": "central_bank",
@@ -36,14 +88,13 @@
   {
    "kind": "central_bank",
    "severity": "warning",
-   "title": "Index-linked Treasury Stock",
-   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
+   "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
    "instruments": [
-    "IDX_GSPC",
-    "IDX_NDX",
-    "IDX_DJI",
-    "ES",
-    "NQ"
+    "GBPUSD",
+    "EURGBP",
+    "GBPJPY",
+    "IDX_FTSE"
    ]
   }
  ]

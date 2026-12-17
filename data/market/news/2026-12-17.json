@@ -1289,6 +1289,15 @@
    "tier": "major"
   },
   {
+   "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+   "link": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
+   "published": "2026-12-17T12:55:01.000Z",
+   "description": "\"Avengers: Doomsday,\" from Disney and Marvel, and \"Dune: Part Three\" from Warner Bros. both debut in theaters on Friday.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
    "title": "Troilus Engages Systemex Industrial Consulting for Operational Readiness and Commissioning as Project Advances Toward Construction",
    "link": "https://finance.yahoo.com/markets/stocks/articles/troilus-engages-systemex-industrial-consulting-125600195.html?.tsrc=rss",
    "published": "2026-12-17T12:56:00.000Z",
@@ -1296,6 +1305,15 @@
    "source": "Yahoo Finance (headlines)",
    "sourceId": "yahoo",
    "tier": "aggregator"
+  },
+  {
+   "title": "JPMorgan says Wells Fargo is the best bank to buy at a tough time for the sector",
+   "link": "https://www.cnbc.com/2026/12/17/jpmorgan-says-wells-fargo-is-best-bank-to-buy-as-sector-struggles.html",
+   "published": "2026-12-17T12:57:14.000Z",
+   "description": "Wells Fargo is likely to gain ground, even as a combination of macroeconomic and AI-linked concerns continue to weigh on bank stocks, according to JPMorgan.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
   },
   {
    "title": "WULF vs IREN: comparing dilution risk, growth estimates, and valuation",
@@ -1413,6 +1431,510 @@
    "source": "CNBC (top news)",
    "sourceId": "cnbc_top",
    "tier": "major"
+  },
+  {
+   "title": "You can get Amex Platinum benefits for $0 as an authorized user. Here's what the $195 option adds",
+   "link": "https://www.cnbc.com/select/amex-platinum-authorized-user-benefits/",
+   "published": "2026-12-17T13:09:01.000Z",
+   "description": "There are two card options for Amex Platinum authorized users. We compare and contrast the benefits of both to help you decide which option is best for you.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Monetary policy decisions",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "published": "2026-12-17T13:15:00.000Z",
+   "description": "",
+   "source": "European Central Bank (press)",
+   "sourceId": "ecb",
+   "tier": "official"
+  },
+  {
+   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+   "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "published": "2026-12-17T14:00:00.000Z",
+   "description": "",
+   "source": "European Central Bank (press)",
+   "sourceId": "ecb",
+   "tier": "official"
+  },
+  {
+   "title": "Global seaborne diesel exports recovered in October",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+   "published": "2026-12-17T14:00:00.000Z",
+   "description": "Global seaborne diesel flows increased in October and November following disruptions in the Middle East and Russia that kept diesel flows 11% lower from March to September of this year compared with the same period in 2025. Global diesel exports were at their lowest level this year in June because of reductions in the refinery output of diesel in the Middle East and Russia.",
+   "source": "US EIA (Today in Energy)",
+   "sourceId": "eia",
+   "tier": "official"
+  },
+  {
+   "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+   "link": "https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+   "published": "2026-12-17T14:04:01.000Z",
+   "description": "Nvidia is up big premarket, and Micron reports earnings tonight.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Proptech funding falls in 2026, but construction is a clear winner",
+   "link": "https://www.cnbc.com/2026/12/17/proptech-funding-falls-in-2026-but-construction-is-a-clear-winner.html",
+   "published": "2026-12-17T14:04:29.000Z",
+   "description": "Venture capital investment in property technology fell sharply in 2026, but construction tech attracted funding support.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "The VIP events topping the calendar for the ultra-wealthy in 2027",
+   "link": "https://www.cnbc.com/2026/12/17/the-vip-events-topping-the-calendar-for-the-ultra-wealthy-in-2027.html",
+   "published": "2026-12-17T14:11:33.000Z",
+   "description": "CNBC is launching the Inside Wealth Calendar — your guide to the most intriguing events on the global wealth circuit in 2027.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+   "link": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
+   "published": "2026-12-17T14:25:44.000Z",
+   "description": "Trump Account holders are expected to receive SpaceX shares next week, CEO Elon Musk said in a post on X late Wednesday.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+   "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+   "published": "2026-12-17T14:30:01.000Z",
+   "description": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "published": "2026-12-17T14:32:08.000Z",
+   "description": "The policymaker noted there are growing signs that while price increases from energy and tariffs are beginning to wane",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
+   "link": "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html",
+   "published": "2026-12-17T14:46:22.000Z",
+   "description": "While Chipotle is getting rid of nonstick grill liners, there's no guarantee other chains that use them will follow suit.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+   "link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+   "published": "2026-12-17T15:00:00.000Z",
+   "description": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
+   "source": "Bank of England (news)",
+   "sourceId": "boe",
+   "tier": "official"
+  },
+  {
+   "title": "BC-Crude Oil Futures",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/bc-crude-oil-futures-150016481.html?.tsrc=rss",
+   "published": "2026-12-17T15:00:16.000Z",
+   "description": "NEW YORK (AP) — Prices as of 10:00:00 AM Thursday, December 17.Light Sweet Crude (NYMX)1,000 bbl.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "BC-Gold Futures",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-futures-150025144.html?.tsrc=rss",
+   "published": "2026-12-17T15:00:25.000Z",
+   "description": "NEW YORK (AP) — Prices as of 10:00:00 AM Thursday, December 17.Contract Open High Low Last Change Today's Volume Wednesday's Volume Dec 26 3676.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "2022 Broke the Rule That Bonds Protect You When Stocks Fall. Here’s What Gold Did That Year.",
+   "link": "https://247wallst.com/personal-finance/2026/12/17/2022-broke-the-rule-that-bonds-protect-you-when-stocks-fall-heres-what-gold-did-that-year/?.tsrc=rss",
+   "published": "2026-12-17T15:00:58.000Z",
+   "description": "In 2022, the bond cushion that retirees trusted vanished just when stocks needed it most. One overlooked asset behaved very differently, though it came with its own costs, and the catch matters for anyone planning withdrawals.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Should You Continue to Hold Abbott Stock in Your Portfolio?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/continue-hold-abbott-stock-portfolio-150200928.html?.tsrc=rss",
+   "published": "2026-12-17T15:02:00.000Z",
+   "description": "ABT's Diagnostics and Established Pharmaceuticals businesses are growing, but higher costs and a slower sales outlook shape the case for holding the stock.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Strategy Soars 9% as Bitcoin Rebounds: CEO Says Quantum Threat Fears Have “No Proof”",
+   "link": "https://www.tikr.com/blog/strategy-soars-9-as-bitcoin-rebounds-ceo-says-quantum-threat-fears-have-no-proof?ref=yahoofinance&tlnk=yf-261217-f7f732jc&.tsrc=rss",
+   "published": "2026-12-17T15:02:16.000Z",
+   "description": "Key TakeawaysStrategy stock jumped 9% this morning as Bitcoin climbed back toward $45,000 overnight. CEO Phong Le said there’s no proof quantum computing threatens Bitcoin, and he expects an upgrade by the end of the first quarter of 2027.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "They landed jobs in one of the worst markets for new grads in years. Here&#x2019;s how they did it.",
+   "link": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
+   "published": "2026-12-17T15:04:00.000Z",
+   "description": "Tech has made it easy to apply to hundreds of jobs. But it&#x2019;s a mistake to approach the process as a numbers game, recent hires say. Here&#x2019;s what they did instead.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Elevated Expectations and FCF Concerns Overshadow Solid Operational Quarter at UL Solutions (ULS)",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/elevated-expectations-fcf-concerns-overshadow-150432315.html?.tsrc=rss",
+   "published": "2026-12-17T15:04:32.000Z",
+   "description": "Argent Capital Management, an equity investment firm, released its Q3 2026 investor letter for “Argent Mid Cap Strategy”. The letter can be downloaded here. The third quarter was challenging for mid-cap equities, but the Argent Mid Cap portfolio outperformed, declining 0.56% versus the Russell Midcap Index’s 3.00% drop. Key factors in the quarter included resilient […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The Stock Market Is Flashing Warning Signs. Here's Why I Just Invested $3,000 in This Dividend ETF.",
+   "link": "https://www.fool.com/investing/2026/12/17/the-stock-market-is-flashing-warning-signs-here-s-why-i-just-invested-usd3-000-in-this-dividend-etf/?.tsrc=rss",
+   "published": "2026-12-17T15:06:01.000Z",
+   "description": "The stock market is flashing several warning signs heading into 2027. Rather than trying to time the next downturn, I recently invested more than $3,000 in a dividend-growth ETF that could help strengthen my portfolio for the long haul.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "My best friend paused paying off her $61,000 in student loans for years. Here&#x2019;s what experts say she should do.",
+   "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+   "published": "2026-12-17T15:07:00.000Z",
+   "description": "We know it&#x2019;s scary, but recent changes to federal loans mean now is the time to check on your repayment plan &#x2014; no matter how long it&#x2019;s been",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+   "link": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+   "published": "2026-12-17T15:08:21.000Z",
+   "description": "Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Are you wealthy for your age? Here&#x2019;s the net worth that puts you in the top 10% for your age group.",
+   "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+   "published": "2026-12-17T15:10:00.000Z",
+   "description": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;We&#x2019;ll never run out of money&#x2019;: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+   "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+   "published": "2026-12-17T15:15:00.000Z",
+   "description": "&#x201c;My career was in finance, so I am savvier than many about money.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stock Market Today: Dow Up 500 Points As Lutnick Testifies; Chip Firms, Micron Surge (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-up.html?.tsrc=rss",
+   "published": "2026-12-17T15:19:31.000Z",
+   "description": "The Dow Jones index gains Thursday as Howard Lutnick testifies in front of Congress. Micron earnings are due late.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "JPMorgan says banks are trading like there’s a recession coming",
+   "link": "https://www.cnbc.com/2026/12/17/jpmorgan-says-banks-are-trading-like-theres-a-recession-coming.html",
+   "published": "2026-12-17T15:20:01.000Z",
+   "description": "Worries about a slowdown are growing, but JPMorgan argues that \"markets likely already price in a high probability of recession.\"",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Nvidia Soars 8% as Chip Stocks Rally Before Lutnick Hearing: Trump Reportedly Says Huang Is “Ten Years Ahead”",
+   "link": "https://www.tikr.com/blog/nvidia-soars-8-as-chip-stocks-rally-before-lutnick-hearing-trump-reportedly-says-huang-is-ten-years-ahead?ref=yahoofinance&tlnk=yf-261217-5cj6ghm3&.tsrc=rss",
+   "published": "2026-12-17T15:27:00.000Z",
+   "description": "Key TakeawaysNvidia shares jumped 8% this morning as chip stocks rallied ahead of Commerce Secretary Howard Lutnick’s Senate hearing on chip exports, with MARA Holdings rising alongside it. Anthropic’s reported $17 billion loan talks to buy Nvidia chips and TSMC’s $22.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Chord Energy Corp. (CHRD) Divests Marcellus Assets to Focus on Core Williston Basin Acreage",
+   "link": "https://finance.yahoo.com/energy/articles/chord-energy-corp-chrd-divests-152855239.html?.tsrc=rss",
+   "published": "2026-12-17T15:28:55.000Z",
+   "description": "Argent Capital Management, an equity investment firm, released its Q3 2026 investor letter for “Argent Mid Cap Strategy”. The letter can be downloaded here. The third quarter was challenging for mid-cap equities, but the Argent Mid Cap portfolio outperformed, declining 0.56% versus the Russell Midcap Index’s 3.00% drop. Key factors in the quarter included resilient […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "We planned a trip to Italy on our Social Security budget &#x2014; and saved hundreds of dollars by using AI",
+   "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+   "published": "2026-12-17T15:30:00.000Z",
+   "description": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Bank of England Surprises With 5-4 Hold at 4%",
+   "link": "https://finance.yahoo.com/economy/policy/articles/bank-england-surprises-5-4-153040610.html?.tsrc=rss",
+   "published": "2026-12-17T15:30:40.000Z",
+   "description": "The Bank said another increase as soon as February remains possible",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why is Vanguard S&P 500 ETF rallying today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-vanguard-sp-500-etf-rallying-today-93CH-5093064",
+   "published": "2026-12-17T15:31:44.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Clean Harbors (CLH) Expands Environmental Services to Capitalize on Data Center and PFAS Demand",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/clean-harbors-clh-expands-environmental-153205720.html?.tsrc=rss",
+   "published": "2026-12-17T15:32:05.000Z",
+   "description": "Argent Capital Management, an equity investment firm, released its Q3 2026 investor letter for “Argent Mid Cap Strategy”. The letter can be downloaded here. The third quarter was challenging for mid-cap equities, but the Argent Mid Cap portfolio outperformed, declining 0.56% versus the Russell Midcap Index’s 3.00% drop. Key factors in the quarter included resilient […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Natural gas storage sees unexpected decline, impacting market dynamics",
+   "link": "https://www.investing.com/news/economic-indicators/natural-gas-storage-sees-unexpected-decline-impacting-market-dynamics-93CH-5093065",
+   "published": "2026-12-17T15:32:07.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The Stock Market Just Started December in a Way Seen Only 7 Times in 99 Years. History Says What Comes Next.",
+   "link": "https://www.fool.com/investing/2026/12/17/the-stock-market-just-started-december-in-a-way-seen-only-7-times-in-99-years-history-says-what-comes-next/?.tsrc=rss",
+   "published": "2026-12-17T15:34:01.000Z",
+   "description": "After the six earlier cases, the next year brought everything from a 48% loss to a 25% gain.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Nvidia&#x2019;s stock heads for its biggest gain since the day of Jensen Huang&#x2019;s return",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+   "published": "2026-12-17T15:35:00.000Z",
+   "description": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Hinge Health (HNGE) Leverages Computer Vision and AI to Scale Virtual Musculoskeletal Care",
+   "link": "https://finance.yahoo.com/healthcare/articles/hinge-health-hnge-leverages-computer-153509752.html?.tsrc=rss",
+   "published": "2026-12-17T15:35:09.000Z",
+   "description": "Argent Capital Management, an equity investment firm, released its Q3 2026 investor letter for “Argent Mid Cap Strategy”. The letter can be downloaded here. The third quarter was challenging for mid-cap equities, but the Argent Mid Cap portfolio outperformed, declining 0.56% versus the Russell Midcap Index’s 3.00% drop. Key factors in the quarter included resilient […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Schwab traders scramble as thinkorswim outage stretches into a second day",
+   "link": "https://www.investing.com/news/stock-market-news/schwab-traders-scramble-as-thinkorswim-outage-stretches-into-a-second-day-5093067",
+   "published": "2026-12-17T15:35:33.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Nvidia and AMD among market cap stock movers on Thursday",
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-and-amd-among-market-cap-stock-movers-on-thursday-93CH-5093068",
+   "published": "2026-12-17T15:35:34.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Fed’s Goolsbee warns AI-driven demand is fueling persistent inflation risks",
+   "link": "https://www.investing.com/news/economy-news/feds-goolsbee-warns-aidriven-demand-is-fueling-persistent-inflation-risks-5093069",
+   "published": "2026-12-17T15:35:55.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin rallies to $45.4k with c.bank meetings in focus",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-flat-below-45k-with-cbank-meetings-in-focus-5091553",
+   "published": "2026-12-17T15:36:30.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Moderna and Merck say bladder cancer vaccine trial suggests broader use, shares rise",
+   "link": "https://www.investing.com/news/stock-market-news/moderna-and-merck-say-midstage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump-5092688",
+   "published": "2026-12-17T15:36:39.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Strong Installed Base and Clinical Sequencing Demand Reinforce Illumina’s (ILMN) Competitive Moat",
+   "link": "https://finance.yahoo.com/healthcare/articles/strong-installed-clinical-sequencing-demand-153655274.html?.tsrc=rss",
+   "published": "2026-12-17T15:36:55.000Z",
+   "description": "Argent Capital Management, an equity investment firm, released its Q3 2026 investor letter for “Argent Mid Cap Strategy”. The letter can be downloaded here. The third quarter was challenging for mid-cap equities, but the Argent Mid Cap portfolio outperformed, declining 0.56% versus the Russell Midcap Index’s 3.00% drop. Key factors in the quarter included resilient […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Aramark acquires Spanish procurement firm Coperama",
+   "link": "https://www.investing.com/news/company-news/aramark-acquires-spanish-procurement-firm-coperama-93CH-5093073",
+   "published": "2026-12-17T15:40:26.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+   "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+   "published": "2026-12-17T15:40:36.000Z",
+   "description": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Multiple Compression Resets Onto Innovation (ONTO) Despite Surging Earnings Guidance",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/multiple-compression-resets-onto-innovation-154104089.html?.tsrc=rss",
+   "published": "2026-12-17T15:41:04.000Z",
+   "description": "Argent Capital Management, an equity investment firm, released its Q3 2026 investor letter for “Argent Mid Cap Strategy”. The letter can be downloaded here. The third quarter was challenging for mid-cap equities, but the Argent Mid Cap portfolio outperformed, declining 0.56% versus the Russell Midcap Index’s 3.00% drop. Key factors in the quarter included resilient […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bank of England wrong-foots investors by holding rates but could move in February",
+   "link": "https://www.investing.com/news/economy-news/bank-of-england-wrongfoots-investors-by-holding-rates-but-could-move-in-february-5092380",
+   "published": "2026-12-17T15:42:21.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Market Cap Expansion Prompts Position Reduction in Fortinet (FTNT)",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/market-cap-expansion-prompts-position-154235399.html?.tsrc=rss",
+   "published": "2026-12-17T15:42:35.000Z",
+   "description": "Argent Capital Management, an equity investment firm, released its Q3 2026 investor letter for “Argent Mid Cap Strategy”. The letter can be downloaded here. The third quarter was challenging for mid-cap equities, but the Argent Mid Cap portfolio outperformed, declining 0.56% versus the Russell Midcap Index’s 3.00% drop. Key factors in the quarter included resilient […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Investar Holding stock rises on new 685,000-share buyback plan",
+   "link": "https://www.investing.com/news/stock-market-news/investar-holding-stock-rises-on-new-685000share-buyback-plan-5093076",
+   "published": "2026-12-17T15:43:55.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia&#x2019;s advanced chips at Senate hearing",
+   "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+   "published": "2026-12-17T15:47:00.000Z",
+   "description": "Commerce secretary says an indictment is coming &#x201c;very soon&#x201d; for former Megaspeed executive Alice Huang.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "S&P/TSX Composite Index Rises Mid-Morning Thursday As Commodities Jump",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-rises-155005115.html?.tsrc=rss",
+   "published": "2026-12-17T15:50:05.000Z",
+   "description": "The S&P/TSX Composite Index extended the prior session's modest gains on Thursday and climbed in mid",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Value per Security",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/value-per-security-155100086.html?.tsrc=rss",
+   "published": "2026-12-17T15:51:00.000Z",
+   "description": "LONDON, December 17, 2026-- DB ETC PLC",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+   "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+   "published": "2026-12-17T15:57:00.000Z",
+   "description": "The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment boom in artificial intelligence is making inflation worse.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "published": "2026-12-17T16:00:00.000Z",
+   "description": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "source": "Federal Reserve (press releases)",
+   "sourceId": "fed",
+   "tier": "official"
+  },
+  {
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+   "published": "2026-12-17T16:00:00.000Z",
+   "description": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "source": "Federal Reserve (press releases)",
+   "sourceId": "fed",
+   "tier": "official"
+  },
+  {
+   "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
+   "link": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
+   "published": "2026-12-17T16:00:00.000Z",
+   "description": "Everyday costs and shorter-term goals make saving for the future difficult for Gen Z and millennials",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Grant Cardone reveals his $1 million Bitcoin plan",
+   "link": "https://www.thestreet.com/crypto/bitcoin/grant-cardone-reveals-his-1-million-bitcoin-plan?.tsrc=rss",
+   "published": "2026-12-17T16:00:00.000Z",
+   "description": "The Cardone Capital CEO says he will sell every Bitcoin in his newest real estate fund once the coin reaches $1 million.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
   }
  ]
 }
