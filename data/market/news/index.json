@@ -98,7 +98,7 @@
   "2026-12-16",
   "2026-12-17"
  ],
- "last_run": "2026-12-17T16:06:32.934Z",
+ "last_run": "2026-12-17T19:01:56.203Z",
  "feeds": [
   {
    "id": "boc",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 10,
    "latest": "2026-12-09T09:47:11.000Z",
-   "ms": 222
+   "ms": 181
   },
   {
    "id": "boe",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 50,
    "latest": "2026-12-17T15:00:00.000Z",
-   "ms": 295
+   "ms": 378
   },
   {
    "id": "cnbc_mkts",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 30,
    "latest": "2026-12-17T15:09:51.000Z",
-   "ms": 649
+   "ms": 691
   },
   {
    "id": "cnbc_top",
@@ -133,8 +133,8 @@
    "tier": "major",
    "ok": true,
    "items": 30,
-   "latest": "2026-12-17T16:06:08.000Z",
-   "ms": 616
+   "latest": "2026-12-17T18:54:19.000Z",
+   "ms": 456
   },
   {
    "id": "coindesk",
@@ -142,7 +142,7 @@
    "tier": "specialist",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 854
+   "ms": 418
   },
   {
    "id": "ecb",
@@ -151,7 +151,7 @@
    "ok": true,
    "items": 15,
    "latest": "2026-12-17T14:00:00.000Z",
-   "ms": 561
+   "ms": 367
   },
   {
    "id": "fed",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 20,
    "latest": "2026-12-17T16:00:00.000Z",
-   "ms": 203
+   "ms": 119
   },
   {
    "id": "ft",
@@ -168,8 +168,8 @@
    "tier": "major",
    "ok": true,
    "items": 25,
-   "latest": "2026-12-17T12:00:02.000Z",
-   "ms": 949
+   "latest": "2026-12-17T18:46:09.000Z",
+   "ms": 619
   },
   {
    "id": "investing",
@@ -177,8 +177,8 @@
    "tier": "aggregator",
    "ok": true,
    "items": 10,
-   "latest": "2026-12-17T15:43:55.000Z",
-   "ms": 792
+   "latest": "2026-12-17T18:54:51.000Z",
+   "ms": 462
   },
   {
    "id": "mw_pulse",
@@ -187,7 +187,7 @@
    "ok": true,
    "items": 30,
    "latest": "2025-07-03T12:36:00.000Z",
-   "ms": 665
+   "ms": 320
   },
   {
    "id": "mw_top",
@@ -195,16 +195,17 @@
    "tier": "major",
    "ok": true,
    "items": 10,
-   "latest": "2026-12-17T16:00:00.000Z",
-   "ms": 670
+   "latest": "2026-12-17T18:26:00.000Z",
+   "ms": 318
   },
   {
    "id": "bls",
    "name": "US Bureau of Labor Statistics",
    "tier": "official",
-   "ok": false,
-   "error": "HTTP 403",
-   "ms": 505
+   "ok": true,
+   "items": 1,
+   "latest": "2026-12-17T13:30:36.000Z",
+   "ms": 160
   },
   {
    "id": "eia",
@@ -213,7 +214,7 @@
    "ok": true,
    "items": 19,
    "latest": "2026-12-17T14:00:00.000Z",
-   "ms": 641
+   "ms": 290
   },
   {
    "id": "sec",
@@ -222,7 +223,7 @@
    "ok": true,
    "items": 25,
    "latest": "2026-12-16T14:30:24.000Z",
-   "ms": 317
+   "ms": 165
   },
   {
    "id": "yahoo",
@@ -230,8 +231,8 @@
    "tier": "aggregator",
    "ok": true,
    "items": 20,
-   "latest": "2026-12-17T16:00:00.000Z",
-   "ms": 873
+   "latest": "2026-12-17T18:54:34.000Z",
+   "ms": 437
   }
  ]
 }
