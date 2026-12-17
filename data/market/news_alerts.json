@@ -1,6 +1,32 @@
 {
- "generated_at": "2026-12-17T19:01:56.203Z",
+ "generated_at": "2026-12-17T21:32:01.927Z",
  "alerts": [
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
+   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html",
+   "instruments": [
+    "AMZN"
+   ]
+  },
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the econom",
+   "detail": "Federal Reserve (press releases) · https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "instruments": [
+    "EURUSD",
+    "USDJPY",
+    "GBPUSD",
+    "USDCAD",
+    "GC",
+    "IDX_GSPC",
+    "IDX_NDX",
+    "ZN",
+    "ES"
+   ]
+  },
   {
    "kind": "central_bank",
    "severity": "warning",
@@ -45,7 +71,7 @@
   {
    "kind": "central_bank",
    "severity": "warning",
-   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
    "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
    "instruments": [
     "EURUSD",
