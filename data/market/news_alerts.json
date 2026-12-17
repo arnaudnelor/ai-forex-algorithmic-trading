@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-12-17T21:32:01.927Z",
+ "generated_at": "2026-12-17T23:39:00.141Z",
  "alerts": [
   {
    "kind": "news",
    "severity": "critical",
-   "title": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
-   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html",
-   "instruments": [
-    "AMZN"
-   ]
+   "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here&#x2019;s what it means for Social Security.",
+   "detail": "MarketWatch (top stories) · https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
+   "instruments": []
   },
   {
    "kind": "central_bank",
