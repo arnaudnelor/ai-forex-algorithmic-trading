@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T05:26:07.278Z",
+ "generated_at": "2026-12-18T07:18:19.559Z",
  "alerts": [
   {
    "kind": "news",
    "severity": "critical",
    "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-   "detail": "CNBC (markets) · https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "detail": "CNBC (markets) + 1 source(s) · https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
    "instruments": [
     "USDJPY",
     "EURJPY",
@@ -110,6 +110,18 @@
   {
    "kind": "central_bank",
    "severity": "warning",
+   "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "instruments": [
+    "GBPUSD",
+    "EURGBP",
+    "GBPJPY",
+    "IDX_FTSE"
+   ]
+  },
+  {
+   "kind": "central_bank",
+   "severity": "warning",
    "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
    "detail": "Bank of England (news) · https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
    "instruments": [
@@ -126,18 +138,6 @@
    "title": "Monetary Policy Committee dates for 2028",
    "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
    "instruments": []
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-   "instruments": [
-    "GBPUSD",
-    "EURGBP",
-    "GBPJPY",
-    "IDX_FTSE"
-   ]
   }
  ]
 }
