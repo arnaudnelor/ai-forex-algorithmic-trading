@@ -1,6 +1,38 @@
 {
- "generated_at": "2026-12-18T18:56:53.601Z",
+ "generated_at": "2026-12-18T23:43:35.981Z",
  "alerts": [
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results",
+   "detail": "Yahoo Finance (headlines) · https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/?.tsrc=rss",
+   "instruments": [
+    "IDX_GSPC",
+    "IDX_NDX",
+    "IDX_DJI",
+    "ES",
+    "NQ",
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "TSM",
+    "ASML"
+   ]
+  },
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+   "instruments": [
+    "IDX_GSPC",
+    "IDX_NDX",
+    "IDX_DJI",
+    "ES",
+    "NQ",
+    "MU"
+   ]
+  },
   {
    "kind": "news",
    "severity": "critical",
@@ -88,23 +120,6 @@
     "IDX_STOXX50E",
     "IDX_FCHI",
     "6E"
-   ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the econom",
-   "detail": "Federal Reserve (press releases) · https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-   "instruments": [
-    "EURUSD",
-    "USDJPY",
-    "GBPUSD",
-    "USDCAD",
-    "GC",
-    "IDX_GSPC",
-    "IDX_NDX",
-    "ZN",
-    "ES"
    ]
   }
  ]

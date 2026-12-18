@@ -1766,6 +1766,24 @@
    "tier": "aggregator"
   },
   {
+   "title": "It is back to basics for investors",
+   "link": "https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1",
+   "published": "2026-12-18T18:00:10.000Z",
+   "description": "2026 shows debt matters, sober corporate governance matters, voters matter and exuberance has its limits",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Directors’ Deals: Metlen chair increases family stake",
+   "link": "https://www.ft.com/content/21252d5b-a72b-4a30-b0f7-ae389e4b05ae",
+   "published": "2026-12-18T18:00:10.000Z",
+   "description": "Group works to offset the effect of fluctuating commodity prices",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
    "title": "4 Apartment REITs That Lagged the Market, and Whether Their Payouts Hold",
    "link": "https://247wallst.com/investing/2026/12/18/4-apartment-reits-that-lagged-the-market-and-whether-their-payouts-hold/?.tsrc=rss",
    "published": "2026-12-18T18:00:48.000Z",
@@ -1973,6 +1991,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "Robinhood users trading with Grok AI can opt out of human controls",
+   "link": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
+   "published": "2026-12-18T18:34:38.000Z",
+   "description": "Retail-focused brokerages are competing to make AI available to traders",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
    "title": "Wall Street Advances Intraday Following Strong Consumer Sentiment Report",
    "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-advances-intraday-following-183625905.html?.tsrc=rss",
    "published": "2026-12-18T18:36:25.000Z",
@@ -2067,6 +2094,411 @@
    "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
    "published": "2026-12-18T18:55:03.000Z",
    "description": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+   "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+   "published": "2026-12-18T19:25:48.000Z",
+   "description": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+   "link": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+   "published": "2026-12-18T19:31:31.000Z",
+   "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "U.S. making 'significant oversight changes' after aviation telecom outage",
+   "link": "https://www.cnbc.com/2026/12/18/us-making-significant-oversight-changes-after-aviation-telecom-outage.html",
+   "published": "2026-12-18T19:58:06.000Z",
+   "description": "Duffy reiterated a router installed by government contractor L3Harris Technologies at an FAA facility is believed to have triggered the outage.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+   "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+   "published": "2026-12-18T19:58:58.000Z",
+   "description": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
+   "link": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
+   "published": "2026-12-18T20:10:32.000Z",
+   "description": "Czech steelmaker secretly owned by Russian state-run bank VEB approved as a borrower despite compliance warnings",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Perella Weinberg&#x2019;s stock plunge exposes Wall Street&#x2019;s increasing run-on-the-rainmaker risk",
+   "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+   "published": "2026-12-18T20:47:00.000Z",
+   "description": "You&#x2019;ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead",
+   "link": "https://www.cnbc.com/2026/12/18/stock-market-week-ahead-santa-claus-rally-christmas-2026.html",
+   "published": "2026-12-18T21:04:43.000Z",
+   "description": "The one guarantee for investors in the final trading weeks of 2026 is that things could get very dicey.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "published": "2026-12-18T21:12:39.000Z",
+   "description": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
+   "source": "US SEC (press releases)",
+   "sourceId": "sec",
+   "tier": "official"
+  },
+  {
+   "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+   "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+   "published": "2026-12-18T21:37:00.000Z",
+   "description": "One cannabis ETF finished down by 25% on Friday following the DEA judge&#x2019;s recommendation.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "How Nvidia&#x2019;s stock faded from the market&#x2019;s hottest AI trade to one of its biggest laggards",
+   "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+   "published": "2026-12-18T21:47:00.000Z",
+   "description": "Nvidia&#x2019;s stock performance ranks second-to-last in a major chip index for the year.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "What To Expect From The New Stocks Joining The S&P 500 And Nasdaq-100",
+   "link": "https://finance.yahoo.com/m/3a79c399-b6ea-3dfa-97e5-aab0bafe9ede/what-to-expect-from-the-new.html?.tsrc=rss",
+   "published": "2026-12-18T21:56:20.000Z",
+   "description": "The Nasdaq-100 and S&P 500 will undergo a quarterly rebalancing on Friday. Here's the outlook for the new entrants.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "If a Bear Market Comes, These Defense Dividend Stocks Are the Safe Place to Be",
+   "link": "https://247wallst.com/investing/2026/12/18/if-a-bear-market-comes-these-defense-dividend-stocks-are-the-safe-place-to-be/?.tsrc=rss",
+   "published": "2026-12-18T22:00:53.000Z",
+   "description": "When the S&P 500 sank 19.5% in 2022, four of these five defense giants still finished higher. But in sudden crashes, the picture turned far less comforting, and one name fell harder than the market every time.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why cybersecurity stocks are a &#x2018;contra-AI trade&#x2019; built to win in almost any scenario, according to BofA",
+   "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+   "published": "2026-12-18T22:01:00.000Z",
+   "description": "&#x201c;Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,&#x201d; an analyst says.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stock Market Today, Dec. 18: Nike Falls as Revenue and EPS Continue to Slide",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-nike-falls-as-revenue-and-eps-continue-to-slide/?.tsrc=rss",
+   "published": "2026-12-18T22:06:21.000Z",
+   "description": "Nike shares slid as fiscal 2027 Q2 results came in below estimates, with Greater China revenue down 32%, today, Dec. 18, 2026.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/?.tsrc=rss",
+   "published": "2026-12-18T22:06:54.000Z",
+   "description": "Micron's record-breaking earnings weren't enough to satisfy Wall Street as slowing growth expectations and signs of pressure in the memory market raised fresh questions about the chipmaker's outlook.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Wall Street stocks rally rolls on",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html?.tsrc=rss",
+   "published": "2026-12-18T22:12:14.000Z",
+   "description": "A global stocks rally continued on Friday, a day after reassuring news on the AI front sent Wall Street surging after several turbulent sessions.Asia markets largely tracked the Thursday rally on Wall Street, which saw the Nasdaq surge over four percent.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+   "published": "2026-12-18T22:13:40.000Z",
+   "description": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+   "link": "https://finance.yahoo.com/m/b91280d7-f1ee-3c88-b0d9-853263d2e8c9/micron%2C-sandisk%2C-nvidia%2C.html?.tsrc=rss",
+   "published": "2026-12-18T22:14:00.000Z",
+   "description": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why Bitcoin Holders May Escape Quantum and AI Risk Without a Protocol Upgrade",
+   "link": "https://unchainedcrypto.com/why-bitcoin-holders-may-escape-quantum-and-ai-risk-without-a-protocol-upgrade/?.tsrc=rss",
+   "published": "2026-12-18T22:15:00.000Z",
+   "description": "Wei Dai, partner at 1kx, argues Bitcoin may be the most quantum and AI resilient chain by default, and that holders can migrate their coins without waiting for a protocol upgrade. From Unchained, the no-hype resource for all things crypto.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/?.tsrc=rss",
+   "published": "2026-12-18T22:15:10.000Z",
+   "description": "Apple shares climbed as investors weighed how the memory supply deal could shape costs and margins, today, Dec. 18, 2026.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off/?.tsrc=rss",
+   "published": "2026-12-18T22:23:29.000Z",
+   "description": "Broadcom shares recovered from early selling pressure as strong AI chip demand and an ambitious $125 billion revenue outlook helped investors look past fresh concerns about the semiconductor industry.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Trailbreaker Announces Amendment To Asset Purchase Agreement With Snowline Gold Corp.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/trailbreaker-announces-amendment-asset-purchase-223000678.html?.tsrc=rss",
+   "published": "2026-12-18T22:30:00.000Z",
+   "description": "VANCOUVER, BRITISH COLUMBIA - December 18, 2026 (NEWMEDIAWIRE) - Trailbreaker Resources Ltd. (TBK.V) (\"Trailbreaker\" or \"the Company\") announces that it has amended its asset purchase agreement (\"the Agreement\") with Senoa Gold Corp. (\"Senoa\"), a wh...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue?",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/?.tsrc=rss",
+   "published": "2026-12-18T22:33:01.000Z",
+   "description": "Wall Street extended its powerful rebound despite weakness in semiconductor stocks, but elevated interest rates and questions about AI spending could test the market's momentum heading into 2027.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "This TSX stock may have 75% upside despite a recent rocky run, analyst says",
+   "link": "https://financialpost.com/investing/tsx-stock-75-upside-despite-rocky-run/?.tsrc=rss",
+   "published": "2026-12-18T22:37:06.000Z",
+   "description": "The Week in Stocks: What's in store for AI stocks and gold in 2027, which companies could be Bill C-39 winners and more",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+   "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+   "published": "2026-12-18T22:43:03.000Z",
+   "description": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Standard Chartered sees one crypto delivering nearly 100x returns",
+   "link": "https://www.thestreet.com/crypto/markets/standard-chartered-sees-one-crypto-delivering-nearly-100x-returns?.tsrc=rss",
+   "published": "2026-12-18T22:45:00.000Z",
+   "description": "The British bank maintains its bullish outlook for Arbitrum even after slashing its Bitcoin price forecasts.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Prediction: Could XRP Ever Be Worth $20?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/18/prediction-could-xrp-ever-be-worth-20/?.tsrc=rss",
+   "published": "2026-12-18T22:47:48.000Z",
+   "description": "Standard Chartered still insists XRP can climb to $20, even as the token sinks toward two-month lows. We tested that bold call against four years of price history and a trillion-dollar valuation problem, and the math tells a sobering story.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "A2GOLD GRANTS COMPENSATION SECURITIES",
+   "link": "https://finance.yahoo.com/news/a2gold-grants-compensation-securities-230000386.html?.tsrc=rss",
+   "published": "2026-12-18T23:00:00.000Z",
+   "description": "A2Gold Corp. (\"A2Gold\" or the \"Company\") (TSXV: AUAU) (OTCQX: AUXXF) wishes to announce the Company has granted 2,105,000 stock options to directors, officers and consultants of the Company. The stock options are exercisable at $0.28, vest over a one-year period and expire five years from the date of grant.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett",
+   "link": "https://www.fool.com/investing/2026/12/18/bitcoin-crashes-because-ai-exposed-this-major-flaw-assessing-portfolio-dogs-and-lasting-lessons-from-warren-buffett/?.tsrc=rss",
+   "published": "2026-12-18T23:05:01.000Z",
+   "description": "Encryption standards have been updated many times before, but few calls to update encryption standards have caused cryptocurrencies to plummet as much as 15% in a day.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Anthropic jumps 12%, closes above $2 trillion for first time",
+   "link": "https://nypost.com/2026/12/18/business/anthropic-jumps-12-closes-above-2-trillion-for-first-time/?.tsrc=rss",
+   "published": "2026-12-18T23:08:14.000Z",
+   "description": "The frontier AI lab reached $155.07 a share as investors rushed to buy into discounted tech stocks, capping off a three-day rebound for a sector that has been hit hard by AI fears.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+   "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+   "published": "2026-12-18T23:12:00.000Z",
+   "description": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+   "link": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+   "published": "2026-12-18T23:14:06.000Z",
+   "description": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Telomir Pharmaceuticals receives Nasdaq notice for minimum bid price deficiency",
+   "link": "https://www.investing.com/news/sec-filings/telomir-pharmaceuticals-receives-nasdaq-notice-for-minimum-bid-price-deficiency-93CH-5095894",
+   "published": "2026-12-18T23:23:50.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Cleveland-Cliffs amends and extends $4.3 billion revolving credit facility",
+   "link": "https://www.investing.com/news/sec-filings/clevelandcliffs-amends-and-extends-43-billion-revolving-credit-facility-93CH-5095895",
+   "published": "2026-12-18T23:27:18.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
+   "link": "https://www.investing.com/news/stock-market-news/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification-5095897",
+   "published": "2026-12-18T23:30:21.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+   "link": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
+   "published": "2026-12-18T23:30:31.000Z",
+   "description": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Nvidia board consulted US national security officials before Huang’s return",
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
+   "published": "2026-12-18T23:30:37.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Creative Media & Community Trust director buys $16,378 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/creative-media--community-trust-director-buys-16378-in-stock-93CH-5095900",
+   "published": "2026-12-18T23:30:44.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Revolution Medicines executive sells $200k in company shares",
+   "link": "https://www.investing.com/news/insider-trading-news/revolution-medicines-executive-sells-200k-in-company-shares-93CH-5095901",
+   "published": "2026-12-18T23:30:44.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Rimini Street officer sells over $635,000 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/rimini-street-officer-sells-over-635000-in-common-stock-93CH-5095902",
+   "published": "2026-12-18T23:30:51.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Revolution Medicines executive sells $729,651 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/revolution-medicines-executive-sells-729651-in-stock-93CH-5095903",
+   "published": "2026-12-18T23:30:52.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+   "link": "https://www.investing.com/news/economy-news/inflation-data-headlines-holidayshortened-week-as-investors-hope-for-santa-rally-5094619",
+   "published": "2026-12-18T23:30:56.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin Is Having a Brutal December. What Usually Happens to BTC in January After a December Loss?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/18/bitcoin-is-having-a-brutal-december-what-usually-happens-to-btc-in-january-after-a-december-loss/?.tsrc=rss",
+   "published": "2026-12-18T23:31:31.000Z",
+   "description": "Bitcoin is on pace for one of its ugliest Decembers ever, and only one year in history was worse. Eight earlier losing Decembers left traders facing a very different January each time, and the pattern may surprise you.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Sterling Real Estate Trust amends advisory agreement and announces share price increase",
+   "link": "https://www.investing.com/news/sec-filings/sterling-real-estate-trust-amends-advisory-agreement-and-announces-share-price-increase-93CH-5095904",
+   "published": "2026-12-18T23:32:14.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+   "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+   "published": "2026-12-18T23:35:23.000Z",
+   "description": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
    "source": "CNBC (top news)",
    "sourceId": "cnbc_top",
    "tier": "major"
