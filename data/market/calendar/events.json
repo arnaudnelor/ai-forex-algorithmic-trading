@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:01:53.686Z",
+ "updated": "2026-12-18T05:26:07.278Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
@@ -3795,6 +3795,28 @@
    "impact": "low",
    "forecast": "-21",
    "previous": "-22",
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
+   "date": "2026-12-18T02:53:00.000Z",
+   "currency": "JPY",
+   "country": "Japan",
+   "title": "BOJ Policy Rate",
+   "impact": "high",
+   "forecast": "<1.50%",
+   "previous": "<1.25%",
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
+   "date": "2026-12-18T02:53:00.000Z",
+   "currency": "JPY",
+   "country": "Japan",
+   "title": "Monetary Policy Statement",
+   "impact": "high",
+   "forecast": null,
+   "previous": null,
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
   },
