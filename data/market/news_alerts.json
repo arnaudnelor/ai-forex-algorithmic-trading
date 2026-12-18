@@ -1,6 +1,31 @@
 {
- "generated_at": "2026-12-18T07:18:19.559Z",
+ "generated_at": "2026-12-18T12:49:46.898Z",
  "alerts": [
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
+   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
+   "instruments": []
+  },
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Bank of Japan raises rates amid inflation pressure and yen weakness",
+   "detail": "Financial Times (markets headlines) · https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
+   "instruments": [
+    "USDJPY",
+    "EURJPY",
+    "GBPJPY",
+    "AUDJPY",
+    "IDX_N225",
+    "6J",
+    "EURUSD",
+    "GC",
+    "IDX_GSPC",
+    "ZN"
+   ]
+  },
   {
    "kind": "news",
    "severity": "critical",
@@ -20,11 +45,20 @@
    ]
   },
   {
-   "kind": "news",
-   "severity": "critical",
-   "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here&#x2019;s what it means for Social Security.",
-   "detail": "MarketWatch (top stories) · https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
-   "instruments": []
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "ECB wage tracker at 2.7% in 2027",
+   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+   "instruments": [
+    "EURUSD",
+    "EURGBP",
+    "EURJPY",
+    "EURCHF",
+    "IDX_GDAXI",
+    "IDX_STOXX50E",
+    "IDX_FCHI",
+    "6E"
+   ]
   },
   {
    "kind": "central_bank",
@@ -105,38 +139,6 @@
    "severity": "warning",
    "title": "Monetary policy decisions",
    "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-   "instruments": []
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-   "instruments": [
-    "GBPUSD",
-    "EURGBP",
-    "GBPJPY",
-    "IDX_FTSE"
-   ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
-   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
-   "instruments": [
-    "EURUSD",
-    "USDJPY",
-    "GC",
-    "IDX_GSPC",
-    "ZN"
-   ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Monetary Policy Committee dates for 2028",
-   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
    "instruments": []
   }
  ]
