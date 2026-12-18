@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-18T14:27:36.503Z",
+ "generated_at": "2026-12-18T18:56:53.601Z",
  "alerts": [
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+   "detail": "CNBC (top news) · https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+   "instruments": []
+  },
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+   "detail": "CNBC (top news) · https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+   "instruments": []
+  },
   {
    "kind": "central_bank",
    "severity": "warning",
@@ -16,13 +30,6 @@
     "IDX_FCHI",
     "6E"
    ]
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here&#x2019;s what it means for Social Security.",
-   "detail": "MarketWatch (top stories) · https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
-   "instruments": []
   },
   {
    "kind": "central_bank",
@@ -99,47 +106,6 @@
     "ZN",
     "ES"
    ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "detail": "Federal Reserve (press releases) · https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-   "instruments": [
-    "EURUSD",
-    "USDJPY",
-    "GBPUSD",
-    "USDCAD",
-    "GC",
-    "IDX_GSPC",
-    "IDX_NDX",
-    "ZN",
-    "ES"
-   ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-   "detail": "Federal Reserve (press releases) · https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-   "instruments": [
-    "EURUSD",
-    "USDJPY",
-    "GBPUSD",
-    "USDCAD",
-    "GC",
-    "IDX_GSPC",
-    "IDX_NDX",
-    "ZN",
-    "ES"
-   ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
-   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
-   "instruments": []
   }
  ]
 }
