@@ -830,6 +830,24 @@
    "tier": "major"
   },
   {
+   "title": "When it comes to stocks, ‘growth’ and ‘value’ are just labels",
+   "link": "https://www.ft.com/content/1861fc7f-8cfc-46c8-be58-108774c687ca",
+   "published": "2026-12-18T12:00:11.000Z",
+   "description": "These investment styles are talked of as different schools — but this is nonsense",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "What the G20 actually had to say about climate and clean energy",
+   "link": "https://www.ft.com/content/cdc489dc-eedb-47c5-a716-c49964cdc9a9?syn-25a6b1a6=1",
+   "published": "2026-12-18T12:01:09.000Z",
+   "description": "World leaders staged a renewable power bragging contest at this week’s summit",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
    "title": "The SEC Draws the Line at Who Controls Your DeFi Lending Pool",
    "link": "https://thewolfden.substack.com/p/the-sec-draws-the-line-at-who-controls?.tsrc=rss",
    "published": "2026-12-18T12:02:17.000Z",
@@ -899,6 +917,15 @@
    "description": "Mary Ann Bartels explains why the rally hasn&#x2019;t changed her mind and why she&#x2019;s worried about more Fed rate hikes. Plus, why Nike is asking investors for more time &#x2014; and what a historic migration shift could mean for Social Security.",
    "source": "MarketWatch (top stories)",
    "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Historic aluminium squeeze on the LME drives up costs for manufacturers",
+   "link": "https://www.ft.com/content/e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc?syn-25a6b1a6=1",
+   "published": "2026-12-18T12:13:35.000Z",
+   "description": "Industry executives say speculative traders have distorted the global pricing benchmark for the metal",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
    "tier": "major"
   },
   {
@@ -1073,6 +1100,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "Scott Bessent’s ‘stealth QE’ is going into overdrive",
+   "link": "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7",
+   "published": "2026-12-18T12:30:10.000Z",
+   "description": "And it’s already causing some funding market stresses",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
    "title": "Wall Street brokerages shift BoE rate hike bets to February",
    "link": "https://www.investing.com/news/economy-news/wall-street-brokerages-shift-boe-rate-hike-bets-to-february-5094938",
    "published": "2026-12-18T12:30:20.000Z",
@@ -1116,6 +1152,420 @@
    "source": "Yahoo Finance (headlines)",
    "sourceId": "yahoo",
    "tier": "aggregator"
+  },
+  {
+   "title": "Earn 4% with this CD and take your money out whenever you want",
+   "link": "https://www.cnbc.com/select/marcus-no-penalty-cd/",
+   "published": "2026-12-18T12:45:01.000Z",
+   "description": "No-penalty CDs from Marcus by Goldman Sachs combine a healthy APY with a low deposit requirement and the freedom to access your money in an emergency.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Here are Friday's biggest analyst calls: Anthropic, Nvidia, Tesla, Meta, SpaceX, American, Wayfair & more",
+   "link": "https://www.cnbc.com/2026/12/18/fridays-biggest-wall-street-calls-like-anthropic.html",
+   "published": "2026-12-18T13:09:17.000Z",
+   "description": "Here are the biggest calls on Wall Street on Friday.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+   "link": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
+   "published": "2026-12-18T13:14:00.000Z",
+   "description": "Glemway, Novo&#x2019;s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
+   "link": "https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html",
+   "published": "2026-12-18T13:15:02.000Z",
+   "description": "Alternative asset managers have long wanted to edge into 401(k)-type plans. A new Labor Department rule aims to grant more access.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Luigi Mangione due for sentencing in health insurance CEO killing case",
+   "link": "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html",
+   "published": "2026-12-18T13:20:13.000Z",
+   "description": "Prosecutors have recommended a life sentence, and Mangione's lawyers have asked for no more than 25 years in prison.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "What Would A Short Seller Say About Astera Labs Stock?",
+   "link": "https://www.trefis.com/stock/alab/articles/636388/what-would-a-short-seller-say-about-astera-labs-stock/2026-12-18?.tsrc=rss",
+   "published": "2026-12-18T13:29:57.000Z",
+   "description": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Costco Stock Has One Thing Left To Prove",
+   "link": "https://www.trefis.com/stock/cost/articles/636375/costco-stock-has-one-thing-left-to-prove/2026-12-18?.tsrc=rss",
+   "published": "2026-12-18T13:29:57.000Z",
+   "description": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Jamie Dimon blames America’s ‘own stupid policies’ for making starter homes too expensive to build. How to buy in anyway",
+   "link": "https://finance.yahoo.com/real-estate/articles/jamie-dimon-blames-america-own-133000257.html?.tsrc=rss",
+   "published": "2026-12-18T13:30:00.000Z",
+   "description": "“We overdid the regulation in the Great Financial Crisis.”",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Gold's Recovery Fades as Rate-Hike Odds Hit 85%",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/golds-recovery-fades-rate-hike-133211162.html?.tsrc=rss",
+   "published": "2026-12-18T13:32:11.000Z",
+   "description": "A familiar safe haven faces an unfamiliar market dynamic.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here&#x2019;s what it means for Social Security.",
+   "link": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
+   "published": "2026-12-18T13:33:00.000Z",
+   "description": "Census data flash a warning sign for an aging America",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "This used car stock is heading for even more gains after outperforming in 2026, two analysts say",
+   "link": "https://www.cnbc.com/2026/12/18/a-used-car-stock-is-heading-for-even-more-gains-two-analysts-say.html",
+   "published": "2026-12-18T13:36:14.000Z",
+   "description": "CarMax has more room to run as it starts to implement a turnaround strategy and positions itself to benefit from industry tailwinds, two analyst notes say.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Iran's economy contracts 11.6% as oil output and exports plunge",
+   "link": "http://www.intellinews.com/irans-economy-contracts-11-6-as-oil-output-and-exports-plunge/?.tsrc=rss",
+   "published": "2026-12-18T13:36:16.000Z",
+   "description": "IntelliNews summary: Iran's GDP fell 11. 6% year on year in the six months to September 22.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Democrats Take Congress: The S&P 500's Midterm Record",
+   "link": "https://www.trefis.com/stock/spy/articles/635456/sell-the-s-p-500-before-democrats-take-congress/2026-12-18?.tsrc=rss",
+   "published": "2026-12-18T13:36:37.000Z",
+   "description": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "What Sent Quanta Services Stock Higher?",
+   "link": "https://www.trefis.com/stock/pwr/articles/636672/what-sent-quanta-services-stock-higher-2/2026-12-18?.tsrc=rss",
+   "published": "2026-12-18T13:36:37.000Z",
+   "description": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Recession Followed 5 Times: S&P 500 After Global Hikes",
+   "link": "https://www.trefis.com/stock/spy/articles/635659/all-four-big-central-banks-raised-rates-within-six-months-a-recession-followed-all-5-times/2026-12-18?.tsrc=rss",
+   "published": "2026-12-18T13:38:46.000Z",
+   "description": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "What Sent Applied Digital Stock Higher?",
+   "link": "https://www.trefis.com/stock/apld/articles/636686/what-sent-applied-digital-stock-higher-2/2026-12-18?.tsrc=rss",
+   "published": "2026-12-18T13:38:46.000Z",
+   "description": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+   "link": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+   "published": "2026-12-18T13:39:23.000Z",
+   "description": "Shares could pop despite expiring lock-ups and hedge fund dumping.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+   "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+   "published": "2026-12-18T13:41:33.000Z",
+   "description": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Goldman Stock Kept Pace After 4 Past Deal Peaks",
+   "link": "https://www.trefis.com/stock/gs/articles/635867/goldman-stock-is-down-31-in-a-boom-year-for-deals-from-the-last-4-peak-year-ends-it-kept-p/2026-12-18?.tsrc=rss",
+   "published": "2026-12-18T13:46:33.000Z",
+   "description": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock Market Today: Dow Dips Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-dips.html?.tsrc=rss",
+   "published": "2026-12-18T13:50:54.000Z",
+   "description": "The Dow Jones index falls Friday ahead of a key inflation survey. Micron stock dives on earnings.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Strategy Stock’s 56% Price Target Cut Could Spell Trouble for Bitcoin in 2027",
+   "link": "https://finance.yahoo.com/m/4f31062c-82d8-3331-bdeb-417ea98753e7/strategy-stock%E2%80%99s-56%25-price.html?.tsrc=rss",
+   "published": "2026-12-18T13:51:00.000Z",
+   "description": "Strategy stock falls as Bitcoin’s bounce ends, and Citi reduces its Strategy price target by more than half.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Robinhood Stock Has Its Best Day Since September",
+   "link": "https://247wallst.com/investing/2026/12/18/robinhood-stock-has-its-best-day-since-september/?.tsrc=rss",
+   "published": "2026-12-18T13:52:13.000Z",
+   "description": "A quiet filing with the OCC lit a fuse under Robinhood shares, but a crypto rally lifted nearly everything around it. Sorting out which force deserves the credit reveals what the move really signals for investors.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Oil Prices Surge Above $80 as Iran Strikes Eight Tankers",
+   "link": "https://beincrypto.com/oil-prices-above-80-iran-tankers/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-18T13:54:09.000Z",
+   "description": "Oil prices topped $80 after 8 tankers were hit in a day, striking the routes that keep Gulf crude flowing to buyers.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Missed RMDs cost Americans over $1 billion a year. Here&#x2019;s an easy fix.",
+   "link": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
+   "published": "2026-12-18T13:57:00.000Z",
+   "description": "The average person who misses a retirement withdrawal pays more than $1,000 in IRS penalties that could have been avoided.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Update: US Equity Futures Lower Pre-Bell as Tech Stock Rally Halts",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-lower-pre-135950820.html?.tsrc=rss",
+   "published": "2026-12-18T13:59:50.000Z",
+   "description": "(Updates with economic data, recent oil price movement, world markets' overview and corporate stock",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "JPMorgan Warns Bitcoin Sentiment Looks ‘Extremely Bearish’",
+   "link": "https://www.cryptoprowl.com/releases/jpmorgan-warns-bitcoin-sentiment-looks-extremely-bearish-8443?.tsrc=rss",
+   "published": "2026-12-18T14:00:00.000Z",
+   "description": "JPMorgan Chase (NYSE: $JPM), the largest U.S. bank, is warning investors that sentiment towards Bitcoin (CRYPTO: $B...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+   "published": "2026-12-18T14:00:00.000Z",
+   "description": "",
+   "source": "European Central Bank (press)",
+   "sourceId": "ecb",
+   "tier": "official"
+  },
+  {
+   "title": "Stocks making the biggest moves premarket: Nike, Micron, Progress Software & more",
+   "link": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-18T14:00:03.000Z",
+   "description": "Follow along as CNBC highlights the biggest moves of the day.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Our top 10 things to watch in the stock market Friday",
+   "link": "https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html",
+   "published": "2026-12-18T14:02:18.000Z",
+   "description": "Micron shares are falling after earnings didn't check all our boxes.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "published": "2026-12-18T14:04:00.000Z",
+   "description": "&#x201c;I&#x2019;m referring to banks and other institutions being cyber attacked, not me being scammed personally.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Rising Crude Oil Prices and Geopolitical Uncertainty Fuel Rally in Chevron Corp. (CVX)",
+   "link": "https://finance.yahoo.com/energy/articles/rising-crude-oil-prices-geopolitical-140602778.html?.tsrc=rss",
+   "published": "2026-12-18T14:06:02.000Z",
+   "description": "Voya Investment Management released its third-quarter 2026 investor letter for its “Voya Large Cap Value Fund.” The letter cna be downloaded here. Large-cap equities rose in Q3 2026, while mid- and small-cap indices declined, with value stocks generally outperforming growth. Increased interest in agentic AI supported some growth areas despite uneven market participation. The Fund […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Triple Witching Adds Fuel to Choppy Trading",
+   "link": "https://finance.yahoo.com/m/fa35e4f5-49ab-3d55-ae40-d5d4641df37d/triple-witching-adds-fuel-to.html?.tsrc=rss",
+   "published": "2026-12-18T14:08:05.000Z",
+   "description": "It's been a wild week on Wall Street.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Fiserv launches post-quantum security practice for banks",
+   "link": "https://www.investing.com/news/company-news/fiserv-launches-postquantum-security-practice-for-banks-93CH-5095150",
+   "published": "2026-12-18T14:08:25.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Legacy Education to move listing from NYSE American to Nasdaq",
+   "link": "https://www.investing.com/news/company-news/legacy-education-to-move-listing-from-nyse-american-to-nasdaq-93CH-5095152",
+   "published": "2026-12-18T14:08:27.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Black Rock Coffee Bar opens 25th Colorado location in Peyton",
+   "link": "https://www.investing.com/news/company-news/black-rock-coffee-bar-opens-25th-colorado-location-in-peyton-93CH-5095153",
+   "published": "2026-12-18T14:08:28.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Fr8Tech launches AI assistant in Fleet Rocket TMS with MCP server",
+   "link": "https://www.investing.com/news/company-news/fr8tech-launches-ai-assistant-in-fleet-rocket-tms-with-mcp-server-93CH-5095154",
+   "published": "2026-12-18T14:08:30.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Earnings call transcript: Tokyo Lifestyle posts H1 2027 profit, shares jump 74%",
+   "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-tokyo-lifestyle-posts-h1-2027-profit-shares-jump-74-93CH-5095163",
+   "published": "2026-12-18T14:10:36.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Wall Street faces record $7.6T options expiration on ’triple witching’ Friday",
+   "link": "https://www.investing.com/news/stock-market-news/wall-street-faces-record-76t-options-expiration-on-triple-witching-friday-5095165",
+   "published": "2026-12-18T14:12:00.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Friday as Chip Stocks Retreat",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-141238929.html?.tsrc=rss",
+   "published": "2026-12-18T14:12:38.000Z",
+   "description": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.3% and the actively tr",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Trump to review White House report on Fed’s Cook \"soon,\" Hassett says",
+   "link": "https://www.investing.com/news/economy-news/trump-to-review-white-house-report-on-feds-cook-soon-hassett-says-5095147",
+   "published": "2026-12-18T14:12:45.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Greenlane Holdings elects directors and approves proposals at annual meeting",
+   "link": "https://www.investing.com/news/sec-filings/greenlane-holdings-elects-directors-and-approves-proposals-at-annual-meeting-93CH-5095166",
+   "published": "2026-12-18T14:12:45.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Russian central bank warns of rate hikes as drone attacks drive up prices",
+   "link": "https://www.investing.com/news/economy-news/russian-central-bank-warns-of-rate-hikes-as-drone-attacks-drive-up-prices-5095167",
+   "published": "2026-12-18T14:12:59.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "&#x2018;My wife thinks I&#x2019;d be foolish to give him money&#x2019;: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+   "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "published": "2026-12-18T14:15:00.000Z",
+   "description": "&#x201c;He&#x2019;s promised to pay me back in full by the end of March.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+   "link": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
+   "published": "2026-12-18T14:16:19.000Z",
+   "description": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Catalysts in Petroleum Refining Market Forecast to Grow from $6.35 Billion (2026) to $8.29 Billion by 2030, Profiling BASF, Honeywell UOP, Johnson Matthey & 18 Other Key Players",
+   "link": "https://finance.yahoo.com/energy/articles/catalysts-petroleum-refining-market-forecast-141800925.html?.tsrc=rss",
+   "published": "2026-12-18T14:18:00.000Z",
+   "description": "Tighter sulfur standards, heavier crude slates and renewable diesel and sustainable aviation fuel production are driving demand for advanced refining catalysts.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"Catalysts In Petroleum Refining Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. Catalysts in Petroleum Refining Market to Reach $8.29 Billion by 2030 as Demand for Cleaner Fuels Accelerates The global catalysts in petroleum refining market is experiencing strong gr",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Inside Wealth: Family offices butt heads as they try to boost headcount",
+   "link": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+   "published": "2026-12-18T14:21:08.000Z",
+   "description": "As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
   }
  ]
 }

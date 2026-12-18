@@ -1,6 +1,29 @@
 {
- "generated_at": "2026-12-18T12:49:46.898Z",
+ "generated_at": "2026-12-18T14:27:36.503Z",
  "alerts": [
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+   "instruments": [
+    "EURUSD",
+    "EURGBP",
+    "EURJPY",
+    "EURCHF",
+    "IDX_GDAXI",
+    "IDX_STOXX50E",
+    "IDX_FCHI",
+    "6E"
+   ]
+  },
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here&#x2019;s what it means for Social Security.",
+   "detail": "MarketWatch (top stories) · https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
+   "instruments": []
+  },
   {
    "kind": "central_bank",
    "severity": "warning",
@@ -116,29 +139,6 @@
    "severity": "warning",
    "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
    "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
-   "instruments": []
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-   "instruments": [
-    "EURUSD",
-    "EURGBP",
-    "EURJPY",
-    "EURCHF",
-    "IDX_GDAXI",
-    "IDX_STOXX50E",
-    "IDX_FCHI",
-    "6E"
-   ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Monetary policy decisions",
-   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
    "instruments": []
   }
  ]
