@@ -1,6 +1,21 @@
 {
- "generated_at": "2026-12-19T00:55:11.770Z",
+ "generated_at": "2026-12-19T17:15:10.367Z",
  "alerts": [
+  {
+   "kind": "news",
+   "severity": "warning",
+   "title": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report",
+   "detail": "Investing.com (news) + 1 source(s) · https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526",
+   "instruments": [
+    "CL",
+    "BZ",
+    "RB",
+    "USDCAD",
+    "XOM",
+    "CVX",
+    "COP"
+   ]
+  },
   {
    "kind": "news",
    "severity": "critical",
@@ -21,88 +36,6 @@
    "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
    "detail": "CNBC (top news) · https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
    "instruments": []
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-   "detail": "CNBC (top news) · https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
-   "instruments": []
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-   "instruments": [
-    "EURUSD",
-    "EURGBP",
-    "EURJPY",
-    "EURCHF",
-    "IDX_GDAXI",
-    "IDX_STOXX50E",
-    "IDX_FCHI",
-    "6E"
-   ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
-   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
-   "instruments": []
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Bank of Japan raises rates amid inflation pressure and yen weakness",
-   "detail": "Financial Times (markets headlines) · https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
-   "instruments": [
-    "USDJPY",
-    "EURJPY",
-    "GBPJPY",
-    "AUDJPY",
-    "IDX_N225",
-    "6J",
-    "EURUSD",
-    "GC",
-    "IDX_GSPC",
-    "ZN"
-   ]
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-   "detail": "CNBC (markets) + 1 source(s) · https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "instruments": [
-    "USDJPY",
-    "EURJPY",
-    "GBPJPY",
-    "AUDJPY",
-    "IDX_N225",
-    "6J",
-    "EURUSD",
-    "GC",
-    "IDX_GSPC",
-    "ZN"
-   ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "ECB wage tracker at 2.7% in 2027",
-   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-   "instruments": [
-    "EURUSD",
-    "EURGBP",
-    "EURJPY",
-    "EURCHF",
-    "IDX_GDAXI",
-    "IDX_STOXX50E",
-    "IDX_FCHI",
-    "6E"
-   ]
   }
  ]
 }

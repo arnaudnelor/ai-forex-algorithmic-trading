@@ -20,6 +20,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
+   "link": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
+   "published": "2026-12-19T00:10:18.000Z",
+   "description": "The president will \"sometime soon\" will receive a report with a recommendation on whether to remove the Federal Reserve Governor Lisa Cook.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
    "title": "V2X appoints Ernst & Young as new auditor, replacing RSM US",
    "link": "https://www.investing.com/news/sec-filings/v2x-appoints-ernst--young-as-new-auditor-replacing-rsm-us-93CH-5095955",
    "published": "2026-12-19T00:10:44.000Z",
@@ -113,6 +122,528 @@
    "title": "Russia accuses Ukraine of Black Sea escalation",
    "link": "https://www.investing.com/news/commodities-news/russia-accuses-ukraine-of-black-sea-escalation-5095983",
    "published": "2026-12-19T00:36:36.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+   "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+   "published": "2026-12-19T04:28:46.000Z",
+   "description": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "The FT stock picking game reaches a thrilling conclusion",
+   "link": "https://www.ft.com/content/85a32ded-39cb-4f80-9375-9a19f7bc26a5?syn-25a6b1a6=1",
+   "published": "2026-12-19T05:00:21.000Z",
+   "description": "It was like the hare and the tortoise — if the hare won",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Anthropic analysts take many paths to non-enlightenment",
+   "link": "https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1",
+   "published": "2026-12-19T05:00:30.000Z",
+   "description": "The maker of the Claude chatbot’s value hangs on things no mortal can know",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Car finance fiasco gives banks an unwanted Christmas gift",
+   "link": "https://www.ft.com/content/de3084d4-381c-4006-a98a-11d2fc3fd1ea?syn-25a6b1a6=1",
+   "published": "2026-12-19T05:00:40.000Z",
+   "description": "The nuanced problems with motor finance were ill-suited to a one-size-fits-all solution",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Tidings from ‘A Christmas Carol’ for the IPO market",
+   "link": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
+   "published": "2026-12-19T05:00:41.000Z",
+   "description": "The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+   "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+   "published": "2026-12-19T06:00:01.000Z",
+   "description": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Anthropic expands Claude safeguards on AI research",
+   "link": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html",
+   "published": "2026-12-19T07:32:09.000Z",
+   "description": "Under the company's new policy, Claude will refuse requests related to pretraining, the first stage of building large language models.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Germany’s Diehl family enters race for TK Elevator business",
+   "link": "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1",
+   "published": "2026-12-19T09:35:09.000Z",
+   "description": "Industrialist group seeks to diversify business in deal that has attracted global private equity firms",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Chart of the Week: Lacklustre market returns in a volatile year",
+   "link": "https://www.ft.com/content/12b90adc-bca7-447f-b8fa-636c121a5c2d?syn-25a6b1a6=1",
+   "published": "2026-12-19T10:30:00.000Z",
+   "description": "Stocks provided just a little more return than cash this year",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Trump presses South Korea on trade gap, troop costs at summit",
+   "link": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html",
+   "published": "2026-12-19T10:50:35.000Z",
+   "description": "President Trump threatened to withdraw U.S. troops from South Korea unless Seoul pays more for their presence and eliminates its trade surplus with the U.S.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+   "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+   "published": "2026-12-19T12:00:01.000Z",
+   "description": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says",
+   "link": "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
+   "published": "2026-12-19T12:20:21.000Z",
+   "description": "Coons said he expected a hearing on the war's origins, citing the conflict as one example of the Trump administration's failure to work with long-term partners.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+   "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+   "published": "2026-12-19T13:00:00.000Z",
+   "description": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+   "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+   "published": "2026-12-19T13:00:01.000Z",
+   "description": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
+   "link": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
+   "published": "2026-12-19T13:00:01.000Z",
+   "description": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+   "link": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-market-has.html?.tsrc=rss",
+   "published": "2026-12-19T13:03:42.000Z",
+   "description": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+   "link": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+   "published": "2026-12-19T13:10:02.000Z",
+   "description": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Wall Street&#x2019;s new &#x2018;chipdollar&#x2019; theory &#x2014; that AI is fueling the dollar &#x2014; has one fatal flaw",
+   "link": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
+   "published": "2026-12-19T13:20:00.000Z",
+   "description": "Chipdollar describes a new era of U.S. dollar strength driven by commerce tied to artificial intelligence and semiconductors rather than oil.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "3 Dividend Stocks to Buy in 2027 and Hold Until 2032 (or Later)",
+   "link": "https://www.fool.com/investing/2026/12/19/3-dividend-stocks-to-buy-in-2027-and-hold-until-2032-or-later/?.tsrc=rss",
+   "published": "2026-12-19T13:20:02.000Z",
+   "description": "Here's how to build a basic dividend portfolio using only three stocks.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
+   "link": "https://www.fool.com/investing/2026/12/19/should-buy-bitcoin-while-under-usd50-000-answer-might-shock-you/?.tsrc=rss",
+   "published": "2026-12-19T13:20:02.000Z",
+   "description": "Bitcoin is currently experiencing its steepest sell-off since 2022.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why this bond-market indicator suggests the stock market&#x2019;s selloff has further to go",
+   "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+   "published": "2026-12-19T13:31:00.000Z",
+   "description": "Credit spreads aren&#x2019;t nearly as tight as they need to be &#x2014; and that&#x2019;s bad news for the S&P 500",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
+   "link": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html",
+   "published": "2026-12-19T13:37:15.000Z",
+   "description": "Bank of America named several stocks that are positioned well for 2027 and beyond.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Warren Buffett’s lost rule for getting rich gets support from Scott Bessent — and mainstream media missed it. Use it now",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-lost-rule-getting-134000038.html?.tsrc=rss",
+   "published": "2026-12-19T13:40:00.000Z",
+   "description": "Bessent invoked Buffett when asked by Mike Rowe to share one financial truth every American should understand.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+   "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+   "published": "2026-12-19T14:00:00.000Z",
+   "description": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/19/can-bitcoin-get-back-above-58000-before-year-end-gemini-responds-to-fidelitys-jurrien-timmer/?.tsrc=rss",
+   "published": "2026-12-19T14:01:51.000Z",
+   "description": "Fidelity's Jurrien Timmer calls $58,000 the scene of the crime, and Bitcoin sits far below it with the calendar running out. Alphabet's Gemini mapped three year-end paths, and the ETF flow it demands tells a sobering story.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Better Dividend Stock: EOG Resources vs. Regions Financial",
+   "link": "https://www.tikr.com/blog/better-dividend-stock-eog-resources-vs-regions-financial?ref=yahoofinancedividend&tlnk=yf-261219-228932rp&.tsrc=rss",
+   "published": "2026-12-19T14:08:04.000Z",
+   "description": "Key TakeawaysEOG Resources raised its quarterly dividend 8% on Nov. 5, and Regions Financial’s stock hit a 52-week low on Dec.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks",
+   "link": "https://www.investing.com/news/commodities-news/three-injured-fire-breaks-out-at-enterprise-in-drone-attacks-on-southern-russia-authorities-say-5096341",
+   "published": "2026-12-19T14:12:22.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
+   "link": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
+   "published": "2026-12-19T14:17:14.000Z",
+   "description": "\"Stabilization in an a abnormal and resilient market\" is the takeaway from the market this week, said Joe Terranova.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Bold Claim: “Bitcoin Hits $200K by the End of 2027” per Salim Ismail. Coinbase and Strategy Holders Would Be the Big Winners",
+   "link": "https://www.tikr.com/blog/bold-claim-bitcoin-hits-200k-by-the-end-of-2027-per-salim-ismail-coinbase-and-strategy-holders-would-be-the-big-winners?ref=yahoofinance&tlnk=yf-261219-f8h6pcjv&.tsrc=rss",
+   "published": "2026-12-19T14:20:55.000Z",
+   "description": "Key TakeawaysSalim Ismail said on the Moonshots podcast that bitcoin will hit $200,000 by the end of 2027, about 4. 5x its Dec.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+   "link": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
+   "published": "2026-12-19T14:25:15.000Z",
+   "description": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "published": "2026-12-19T14:30:00.000Z",
+   "description": "&#x201c;I&#x2019;m referring to banks and other institutions being cyber attacked.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+   "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+   "published": "2026-12-19T14:30:01.000Z",
+   "description": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Chile regulator seeks 30-day halt at Anglo American copper mine",
+   "link": "https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508",
+   "published": "2026-12-19T14:33:35.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/19/traders-are-shorting-51-million-shares-of-blackrocks-bitcoin-etf-whats-driving-the-selling/?.tsrc=rss",
+   "published": "2026-12-19T14:33:50.000Z",
+   "description": "A record pile of bets against IBIT looks like Wall Street betting on Bitcoin's collapse. But options desks, hedge funds, and trading firms may be shorting for reasons that have nothing to do with where crypto heads next.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Fire breaks out at Safran Aerospace plant in high-risk French industrial zone",
+   "link": "https://www.investing.com/news/stock-market-news/fire-breaks-out-at-safran-aerospace-plant-in-highrisk-french-industrial-zone-5096510",
+   "published": "2026-12-19T14:54:00.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+   "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+   "published": "2026-12-19T14:59:19.000Z",
+   "description": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;I&#x2019;m so stressed&#x2019;: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who&#x2019;s right?",
+   "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "published": "2026-12-19T15:00:00.000Z",
+   "description": "&#x201c;She makes $40,000 a year, and I make close to $150,000.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Buy-now-pay-later is a &#x2018;slippery slope&#x2019; for teens learning to use money",
+   "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+   "published": "2026-12-19T15:00:00.000Z",
+   "description": "How to prepare your kids for those pervasive consumer installment loans.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Silver Is Gold’s Wilder Sibling. What That Means for a Retiree Holding Both",
+   "link": "https://247wallst.com/personal-finance/2026/12/19/silver-is-golds-wilder-sibling-what-that-means-for-a-retiree-holding-both/?.tsrc=rss",
+   "published": "2026-12-19T15:00:55.000Z",
+   "description": "Silver and gold both sank this year, but one fell far harder than the other. For retirees holding both metals, a simple stress test reveals whether the riskier one is quietly putting next year's withdrawals in danger.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "U.S. Global Investors bullish on 2027 travel outlook as oil prices ease – ICYMI",
+   "link": "https://www.proactiveinvestors.com/companies/news/1103853/u-s-global-investors-bullish-on-2027-travel-outlook-as-oil-prices-ease-icymi-1103853.html?.tsrc=rss",
+   "published": "2026-12-19T15:01:00.000Z",
+   "description": "U.S. Global Investors (NASDAQ:GROW) earlier this week outlined a positive outlook for the global travel industry in 2027, with CEO Frank Holmes identifying falling oil prices and resilient consumer demand as potential catalysts for airlines and cruise operators. Proactive: Welcome back inside...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Investing in an S&P 500 ETF? This Alternative Could Be a Safer Bet Right Now.",
+   "link": "https://www.fool.com/investing/2026/12/19/investing-in-an-sp-500-etf-this-alternative-could-be-a-safer-bet-right-now/?.tsrc=rss",
+   "published": "2026-12-19T15:05:02.000Z",
+   "description": "The S&P 500 dipped back into correction territory.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Grace Meng reports Alphabet purchases, L3Harris sale",
+   "link": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-sale-93CH-5096516",
+   "published": "2026-12-19T15:05:56.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Colombia’s Congress passes watered-down tax reform bill",
+   "link": "https://www.investing.com/news/economy-news/colombias-congress-passes-watereddown-tax-reform-bill-5096517",
+   "published": "2026-12-19T15:06:23.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
+   "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+   "published": "2026-12-19T15:13:00.000Z",
+   "description": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here&#x2019;s why we&#x2019;re returning to retro devices and analog everything.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;My wife thinks I&#x2019;d be foolish to give him money&#x2019;: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+   "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "published": "2026-12-19T15:30:00.000Z",
+   "description": "&#x201c;He&#x2019;s promised to pay me back in full by the end of March.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+   "link": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+   "published": "2026-12-19T15:30:01.000Z",
+   "description": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Bitcoin ETF Forecast: How Much Could Spot Bitcoin ETFs Hold by 2030?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-etf-forecast-much-could-153005751.html?.tsrc=rss",
+   "published": "2026-12-19T15:30:05.000Z",
+   "description": "Quick Read U.S. spot bitcoin ETFs held about 1.29 million BTC at the end of September. Record November outflows have since cut that to roughly 1.15 million, or about 5.5% of bitcoin’s maximum supply. With steady inflows, holdings could reach...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
+   "link": "https://www.tikr.com/blog/ai-capex-is-about-half-of-sp-earnings-growth-in-2026-per-goldman-any-capex-cut-hits-the-whole-index?ref=yahoofinance&tlnk=yf-261219-mrh65fh9&.tsrc=rss",
+   "published": "2026-12-19T15:52:08.000Z",
+   "description": "Key TakeawaysGoldman Sachs’ Ben Snider said AI capital spending accounts for about half of S&P 500 earnings growth in 2026, with Nvidia alone driving about a quarter of it. That money comes from Microsoft, Meta, Alphabet and Amazon, and it lands as revenue at suppliers like Nvidia.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report",
+   "link": "https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526",
+   "published": "2026-12-19T16:02:42.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Great Plains Metals eyes deeper copper-gold potential after drilling success – ICYMI",
+   "link": "https://www.proactiveinvestors.com/companies/news/1103854/great-plains-metals-eyes-deeper-copper-gold-potential-after-drilling-success-icymi-1103854.html?.tsrc=rss",
+   "published": "2026-12-19T16:07:00.000Z",
+   "description": "Great Plains Metals Corp (TSX-V:GPS) earlier this week provided an update on its stage two drilling program at the Goodrich copper-gold project in New South Wales, Australia, where the company encountered mineralization in all four drill holes. Executive director Aidan Bishop told Proactive...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "3 AI Chip Equipment Stocks To Watch As Big Tech Keeps Spending",
+   "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-equipment-stocks-160952804.html?.tsrc=rss",
+   "published": "2026-12-19T16:09:52.000Z",
+   "description": "A sharp AI-led selloff has wiped roughly $4.5t from the S&P 500 since October, yet Big Tech is still planning more than $1t in AI spending by 2027. That mix of falling prices and rising investment has created a rare window where fear and long-term ambition collide. This article walks through three high-quality AI infrastructure leaders exposed to that story, and why each may deserve a closer look right now. The three stocks below are only a sample, drawn from a wider High-Quality AI...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Andy Burnham pushes to replace House of Lords with senate",
+   "link": "https://www.investing.com/news/economy-news/andy-burnham-pushes-to-replace-house-of-lords-with-senate-5096529",
+   "published": "2026-12-19T16:10:24.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Viavi Solutions EVP sells $104,061 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/viavi-solutions-evp-sells-104061-in-company-stock-93CH-5096530",
+   "published": "2026-12-19T16:16:03.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Prediction: These 4 Investments Could Diversify Your Portfolio in 2027, According to Fidelity Research",
+   "link": "https://www.fool.com/investing/2026/12/19/prediction-these-4-investments-could-diversify-your-portfolio-in-2027-according-to-fidelity-research/?.tsrc=rss",
+   "published": "2026-12-19T16:20:02.000Z",
+   "description": "Precious metals, energy, and real estate investment trusts (REITs) could put your money to work in different ways for better risk protection and growth in 2027.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "This Alternative S&P 500 Index Fund Is Outperforming SPY This Year and Is Worth a Look",
+   "link": "https://www.fool.com/investing/2026/12/19/his-alternative-s-and-p-500-index-is-outperforming-spy-this-year-and-is-worth-a-look/?.tsrc=rss",
+   "published": "2026-12-19T16:20:02.000Z",
+   "description": "Investors might welcome an index fund that isn't pushed around by the volatile tech sector.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Westinghouse Air Brake executive sells $1.67 million in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/westinghouse-air-brake-executive-sells-167-million-in-stock-93CH-5096532",
+   "published": "2026-12-19T16:30:53.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report",
+   "link": "https://finance.yahoo.com/energy/articles/iraq-clears-preliminary-chevron-exxon-163242474.html?.tsrc=rss",
+   "published": "2026-12-19T16:32:42.000Z",
+   "description": "Investing.com -- Iraq’s cabinet has approved preliminary terms for Chevron to develop the West Qurna 2 and Nasiriyah oilfields and for Exxon Mobil to develop Majnoon, under profit-sharing contracts that would link the U.S. majors’ earnings to crude prices, Bloomberg News reported on Saturday.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
+   "link": "https://www.investing.com/news/stock-market-news/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping-5096454",
+   "published": "2026-12-19T16:54:21.000Z",
    "description": "",
    "source": "Investing.com (news)",
    "sourceId": "investing",
