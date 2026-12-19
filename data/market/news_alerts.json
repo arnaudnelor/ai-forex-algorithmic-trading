@@ -1,24 +1,6 @@
 {
- "generated_at": "2026-12-18T23:43:35.981Z",
+ "generated_at": "2026-12-19T00:55:11.770Z",
  "alerts": [
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results",
-   "detail": "Yahoo Finance (headlines) · https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/?.tsrc=rss",
-   "instruments": [
-    "IDX_GSPC",
-    "IDX_NDX",
-    "IDX_DJI",
-    "ES",
-    "NQ",
-    "NVDA",
-    "AMD",
-    "AVGO",
-    "TSM",
-    "ASML"
-   ]
-  },
   {
    "kind": "news",
    "severity": "critical",

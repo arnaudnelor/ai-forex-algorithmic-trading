@@ -2360,6 +2360,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "Better Dividend Stock: EOG Resources vs. Southern Company",
+   "link": "https://www.tikr.com/blog/better-dividend-stock-eog-resources-vs-southern-company?ref=yahoofinancedividend&tlnk=yf-261218-grr5gp96&.tsrc=rss",
+   "published": "2026-12-18T23:07:16.000Z",
+   "description": "Key TakeawaysEOG Resources raised its quarterly dividend 8% on Nov. 5 and yields 3.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
    "title": "Anthropic jumps 12%, closes above $2 trillion for first time",
    "link": "https://nypost.com/2026/12/18/business/anthropic-jumps-12-closes-above-2-trillion-for-first-time/?.tsrc=rss",
    "published": "2026-12-18T23:08:14.000Z",
@@ -2502,6 +2511,24 @@
    "source": "CNBC (top news)",
    "sourceId": "cnbc_top",
    "tier": "major"
+  },
+  {
+   "title": "A 45-Year-Old Had $50,000 and Three Ways to Own Gold in May 2006. Now 65, the Gold Fund Is Worth About $259,700 and Newmont Stock About $149,700",
+   "link": "https://247wallst.com/personal-finance/2026/12/18/a-45-year-old-had-50000-and-three-ways-to-own-gold-in-may-2006-now-65-the-gold-fund-is-worth-about-259700-and-newmont-stock-about-149700/?.tsrc=rss",
+   "published": "2026-12-18T23:47:00.000Z",
+   "description": "Gold itself, the biggest gold miner and a gold miners fund all grew $50,000 over 20 years, with dividends reinvested, and all three beat inflation.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Weekly Wrap: Bitcoin Posts Another Losing Week",
+   "link": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoin-posts-another-losing-week-8458?.tsrc=rss",
+   "published": "2026-12-18T23:54:00.000Z",
+   "description": "Bitcoin’s (CRYPTO: $BTC) December struggles continue as the largest cryptocurrency posted another losing week...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
   }
  ]
 }
