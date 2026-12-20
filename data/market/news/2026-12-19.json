@@ -648,6 +648,51 @@
    "source": "Investing.com (news)",
    "sourceId": "investing",
    "tier": "aggregator"
+  },
+  {
+   "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+   "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+   "published": "2026-12-19T18:19:58.000Z",
+   "description": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Why cybersecurity stocks are a &#x2018;contra-AI trade&#x2019; built to win in almost any scenario, according to BofA",
+   "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+   "published": "2026-12-19T19:31:00.000Z",
+   "description": "&#x201c;Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,&#x201d; an analyst says.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it&#x2019;s mine.",
+   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "published": "2026-12-19T20:00:00.000Z",
+   "description": "&#x2018;I left the jewelry box at my father&#x2019;s house for personal reasons&#x2019;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "published": "2026-12-19T23:00:00.000Z",
+   "description": "&#x201c;He currently rents and has $30,000 in debt, which isn&#x2019;t unusual for someone his age.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+   "link": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+   "published": "2026-12-19T23:05:22.000Z",
+   "description": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
   }
  ]
 }

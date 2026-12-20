@@ -1,41 +1,4 @@
 {
- "generated_at": "2026-12-19T17:15:10.367Z",
- "alerts": [
-  {
-   "kind": "news",
-   "severity": "warning",
-   "title": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report",
-   "detail": "Investing.com (news) + 1 source(s) · https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526",
-   "instruments": [
-    "CL",
-    "BZ",
-    "RB",
-    "USDCAD",
-    "XOM",
-    "CVX",
-    "COP"
-   ]
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
-   "instruments": [
-    "IDX_GSPC",
-    "IDX_NDX",
-    "IDX_DJI",
-    "ES",
-    "NQ",
-    "MU"
-   ]
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
-   "detail": "CNBC (top news) · https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-   "instruments": []
-  }
- ]
+ "generated_at": "2026-12-20T17:29:12.185Z",
+ "alerts": []
 }
