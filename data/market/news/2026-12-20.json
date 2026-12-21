@@ -353,6 +353,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
+   "link": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
+   "published": "2026-12-20T16:30:02.000Z",
+   "description": "When Bernadette Joy retired at 40, she didn't know who she was without her work. She says returning to her teenage passions helped her find a sense of purpose.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
    "title": "XRP Can Now Back Yen Loans in Japan. Does That Create a New Use for the Token?",
    "link": "https://247wallst.com/investing/cryptocurrency/2026/12/20/xrp-can-now-back-yen-loans-in-japan-does-that-create-a-new-use-for-the-token/?.tsrc=rss",
    "published": "2026-12-20T16:35:02.000Z",
@@ -459,6 +468,69 @@
    "source": "Yahoo Finance (headlines)",
    "sourceId": "yahoo",
    "tier": "aggregator"
+  },
+  {
+   "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+   "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+   "published": "2026-12-20T18:18:29.000Z",
+   "description": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "3 big things we're watching in the holiday-shortened trading week ahead",
+   "link": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+   "published": "2026-12-20T18:18:35.000Z",
+   "description": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "published": "2026-12-20T19:30:58.000Z",
+   "description": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "published": "2026-12-20T20:06:14.000Z",
+   "description": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "SpaceX aborts Starship test flight due to fuel leak",
+   "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "published": "2026-12-20T22:39:30.000Z",
+   "description": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/gold-steadies-traders-track-higher-234411751.html?.tsrc=rss",
+   "published": "2026-12-20T23:44:11.000Z",
+   "description": "Gold steadied as traders assessed the impact of a stronger dollar ahead of key US inflation data this week.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+   "link": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+   "published": "2026-12-20T23:45:53.000Z",
+   "description": "There are meaningless technical indicators, and there are meaningful ones.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
   }
  ]
 }
