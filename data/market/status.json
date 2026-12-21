@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-21T05:44:37+00:00",
- "duration_s": 72.1,
+ "as_of": "2026-12-21T07:58:43+00:00",
+ "duration_s": 66.4,
  "providers": [
   {
    "asset_id": "EURUSD",
@@ -10,7 +10,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 270
+     "ms": 164
     }
    ]
   },
@@ -22,7 +22,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 175
+     "ms": 78
     }
    ]
   },
@@ -34,7 +34,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 171
+     "ms": 77
     }
    ]
   },
@@ -46,7 +46,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 251
+     "ms": 82
     }
    ]
   },
@@ -58,7 +58,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 163
+     "ms": 84
     }
    ]
   },
@@ -70,7 +70,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 157
+     "ms": 97
     }
    ]
   },
@@ -82,7 +82,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 144
+     "ms": 86
     }
    ]
   },
@@ -94,7 +94,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 225
+     "ms": 84
     }
    ]
   },
@@ -106,7 +106,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 187
+     "ms": 79
     }
    ]
   },
@@ -118,7 +118,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 156
+     "ms": 79
     }
    ]
   },
@@ -130,7 +130,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 206
+     "ms": 78
     }
    ]
   },
@@ -142,7 +142,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 158
+     "ms": 105
     }
    ]
   },
@@ -154,7 +154,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 209
+     "ms": 94
     }
    ]
   },
@@ -170,7 +170,7 @@
      "provider": "yahoo_hourly_agg",
      "status": "ok",
      "bars": 816,
-     "ms": 294
+     "ms": 239
     }
    ]
   },
@@ -182,7 +182,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 179
+     "ms": 118
     }
    ]
   },
@@ -194,7 +194,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 183
+     "ms": 143
     }
    ]
   },
@@ -206,7 +206,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 192
+     "ms": 86
     }
    ]
   },
@@ -218,7 +218,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 178
+     "ms": 83
     }
    ]
   },
@@ -230,7 +230,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 145
+     "ms": 73
     }
    ]
   },
@@ -242,7 +242,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 147
+     "ms": 93
     }
    ]
   },
@@ -254,7 +254,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 157
+     "ms": 152
     }
    ]
   },
@@ -266,7 +266,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 184
+     "ms": 97
     }
    ]
   },
@@ -278,7 +278,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 139
+     "ms": 177
     }
    ]
   },
@@ -290,7 +290,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 151
+     "ms": 171
     }
    ]
   },
@@ -302,7 +302,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 168
+     "ms": 80
     }
    ]
   },
@@ -314,7 +314,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 231
+     "ms": 71
     }
    ]
   },
@@ -326,7 +326,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 193
+     "ms": 113
     }
    ]
   },
@@ -338,7 +338,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 192
+     "ms": 108
     }
    ]
   },
@@ -350,7 +350,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 173
+     "ms": 102
     }
    ]
   },
@@ -362,7 +362,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 178
+     "ms": 110
     }
    ]
   },
@@ -374,7 +374,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 188
+     "ms": 125
     }
    ]
   },
@@ -386,7 +386,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 205
+     "ms": 1169
     }
    ]
   },
@@ -398,7 +398,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 205
+     "ms": 96
     }
    ]
   },
@@ -410,7 +410,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 181
+     "ms": 1142
     }
    ]
   },
@@ -422,7 +422,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 197
+     "ms": 93
     }
    ]
   },
@@ -434,7 +434,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 187
+     "ms": 115
     }
    ]
   },
@@ -446,7 +446,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 171
+     "ms": 90
     }
    ]
   },
@@ -458,7 +458,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 203
+     "ms": 131
     }
    ]
   },
@@ -470,7 +470,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 191
+     "ms": 107
     }
    ]
   },
@@ -482,7 +482,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 176
+     "ms": 121
     }
    ]
   },
@@ -494,7 +494,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 205
+     "ms": 111
     }
    ]
   },
@@ -506,7 +506,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 208
+     "ms": 142
     }
    ]
   },
@@ -518,7 +518,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 180
+     "ms": 83
     }
    ]
   },
@@ -530,7 +530,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 179
+     "ms": 133
     }
    ]
   },
@@ -542,7 +542,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 238
+     "ms": 138
     }
    ]
   },
@@ -554,7 +554,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 210
+     "ms": 129
     }
    ]
   },
@@ -566,7 +566,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 208
+     "ms": 113
     }
    ]
   },
@@ -578,7 +578,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 205
+     "ms": 101
     }
    ]
   },
@@ -590,7 +590,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 158
+     "ms": 179
     }
    ]
   },
@@ -602,7 +602,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 217
+     "ms": 116
     }
    ]
   },
@@ -614,7 +614,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 158
+     "ms": 102
     }
    ]
   },
@@ -626,7 +626,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 212
+     "ms": 115
     }
    ]
   },
@@ -638,7 +638,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 187
+     "ms": 111
     }
    ]
   },
@@ -650,7 +650,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 200
+     "ms": 125
     }
    ]
   },
@@ -662,7 +662,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 209
+     "ms": 97
     }
    ]
   },
@@ -674,7 +674,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 156
+     "ms": 71
     }
    ]
   },
@@ -686,7 +686,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 204
+     "ms": 123
     }
    ]
   },
@@ -698,7 +698,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 201
+     "ms": 110
     }
    ]
   },
@@ -710,7 +710,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 214
+     "ms": 134
     }
    ]
   },
@@ -722,7 +722,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 187
+     "ms": 118
     }
    ]
   },
@@ -734,7 +734,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 183
+     "ms": 130
     }
    ]
   },
@@ -746,7 +746,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 182
+     "ms": 112
     }
    ]
   },
@@ -758,7 +758,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 196
+     "ms": 105
     }
    ]
   },
@@ -770,7 +770,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 169
+     "ms": 91
     }
    ]
   },
@@ -782,7 +782,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 141
+     "ms": 83
     }
    ]
   },
@@ -794,7 +794,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 160
+     "ms": 71
     }
    ]
   },
@@ -806,7 +806,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 173
+     "ms": 95
     }
    ]
   },
@@ -818,7 +818,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 1192
+     "ms": 79
     }
    ]
   },
@@ -830,7 +830,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1275,
-     "ms": 189
+     "ms": 87
     }
    ]
   },
@@ -842,7 +842,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1262,
-     "ms": 230
+     "ms": 69
     }
    ]
   },
@@ -854,7 +854,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1281,
-     "ms": 145
+     "ms": 78
     }
    ]
   },
@@ -866,7 +866,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1221,
-     "ms": 179
+     "ms": 150
     }
    ]
   },
@@ -878,7 +878,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1257,
-     "ms": 175
+     "ms": 76
     }
    ]
   },
@@ -890,7 +890,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 184
+     "ms": 90
     }
    ]
   },
@@ -902,7 +902,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1229,
-     "ms": 202
+     "ms": 77
     }
    ]
   },
@@ -914,7 +914,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1265,
-     "ms": 149
+     "ms": 88
     }
    ]
   },
@@ -926,7 +926,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 159
+     "ms": 70
     }
    ]
   },
@@ -938,7 +938,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1257,
-     "ms": 142
+     "ms": 94
     }
    ]
   },
@@ -950,7 +950,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1257,
-     "ms": 167
+     "ms": 68
     }
    ]
   },
@@ -962,7 +962,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1256,
-     "ms": 168
+     "ms": 78
     }
    ]
   },
@@ -974,7 +974,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 143
+     "ms": 78
     }
    ]
   },
@@ -986,7 +986,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1257,
-     "ms": 158
+     "ms": 147
     }
    ]
   },
@@ -998,7 +998,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 151
+     "ms": 72
     }
    ]
   },
@@ -1010,7 +1010,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 157
+     "ms": 84
     }
    ]
   },
@@ -1022,7 +1022,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 169
+     "ms": 77
     }
    ]
   },
@@ -1034,7 +1034,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1256,
-     "ms": 153
+     "ms": 72
     }
    ]
   },
@@ -1046,7 +1046,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1256,
-     "ms": 162
+     "ms": 74
     }
    ]
   },
@@ -1058,7 +1058,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1256,
-     "ms": 138
+     "ms": 71
     }
    ]
   },
@@ -1070,7 +1070,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1257,
-     "ms": 158
+     "ms": 1090
     }
    ]
   },
@@ -1102,7 +1102,7 @@
      "provider": "cache",
      "status": "ok",
      "bars": 800,
-     "ms": 3
+     "ms": 4
     }
    ]
   },
@@ -1114,7 +1114,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1257,
-     "ms": 158
+     "ms": 70
     }
    ]
   },
@@ -1126,7 +1126,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 137
+     "ms": 84
     }
    ]
   },
@@ -1138,7 +1138,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 139
+     "ms": 73
     }
    ]
   },
@@ -1150,7 +1150,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 157
+     "ms": 77
     }
    ]
   },
@@ -1162,7 +1162,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 162
+     "ms": 86
     }
    ]
   },
@@ -1174,7 +1174,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 145
+     "ms": 82
     }
    ]
   },
@@ -1186,7 +1186,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 140
+     "ms": 71
     }
    ]
   },
@@ -1198,7 +1198,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 225
+     "ms": 339
     }
    ]
   },
@@ -1210,7 +1210,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 184
+     "ms": 70
     }
    ]
   },
@@ -1222,7 +1222,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1257,
-     "ms": 179
+     "ms": 89
     }
    ]
   },
@@ -1234,7 +1234,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 156
+     "ms": 77
     }
    ]
   },
@@ -1246,7 +1246,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1257,
-     "ms": 239
+     "ms": 82
     }
    ]
   },
@@ -1257,8 +1257,8 @@
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1826,
-     "ms": 216
+     "bars": 1827,
+     "ms": 93
     }
    ]
   },
@@ -1269,8 +1269,8 @@
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1826,
-     "ms": 189
+     "bars": 1827,
+     "ms": 77
     }
    ]
   },
@@ -1281,8 +1281,8 @@
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1826,
-     "ms": 193
+     "bars": 1827,
+     "ms": 80
     }
    ]
   },
@@ -1293,8 +1293,8 @@
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1826,
-     "ms": 196
+     "bars": 1827,
+     "ms": 96
     }
    ]
   },
@@ -1305,8 +1305,8 @@
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1826,
-     "ms": 1185
+     "bars": 1827,
+     "ms": 96
     }
    ]
   }
@@ -1341,7 +1341,7 @@
      "provider": "cache",
      "status": "ok",
      "bars": 800,
-     "ms": 3
+     "ms": 4
     }
    ]
   }
