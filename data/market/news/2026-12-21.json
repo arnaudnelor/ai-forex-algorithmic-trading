@@ -641,6 +641,15 @@
    "tier": "major"
   },
   {
+   "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+   "link": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+   "published": "2026-12-21T13:15:01.000Z",
+   "description": "The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
    "title": "Dollar store upgraded as wealthy consumers trade down with budgets tightening",
    "link": "https://www.cnbc.com/2026/12/21/dollar-store-upgraded-as-consumers-trade-down-with-budgets-tightening.html",
    "published": "2026-12-21T13:29:02.000Z",
@@ -972,6 +981,15 @@
    "source": "Investing.com (news)",
    "sourceId": "investing",
    "tier": "aggregator"
+  },
+  {
+   "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+   "link": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+   "published": "2026-12-21T15:16:25.000Z",
+   "description": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
   },
   {
    "title": "Cloudflare stock reaches all-time high at 389.26 USD",
@@ -1481,6 +1499,393 @@
    "title": "Anthropic revises Claude Constitution to curb AI agent misuse",
    "link": "https://www.investing.com/news/stock-market-news/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse-5098714",
    "published": "2026-12-21T19:18:25.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+   "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+   "published": "2026-12-21T19:52:12.000Z",
+   "description": "Abbott Laboratories traded twice its average daily call volume last Friday, signaling active upside positioning ahead of the company’s Jan. 22 earnings release.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "I used air miles to purchase flights for my partner and me. He insists that&#x2019;s free money. Who&#x2019;s right?",
+   "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+   "published": "2026-12-21T20:00:00.000Z",
+   "description": "&#x201c;Since I didn&#x2019;t spend any real money on the flights, he said I should split the rest of the trip&#x2019;s costs with him 50/50.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
+   "link": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+   "published": "2026-12-21T20:03:45.000Z",
+   "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+   "link": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+   "published": "2026-12-21T20:06:21.000Z",
+   "description": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "I put $5,000 in a 529 plan for my nephew &#x2014; his mother then adopted a $1,000 dog. Do I retaliate?",
+   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "published": "2026-12-21T20:15:00.000Z",
+   "description": "&#x201c;If they can afford a $1,000 dog, they don&#x2019;t need my help.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "U.S. Olympian seeks $3.3 million, alleging wrongful prosecution in Reflecting Pool case",
+   "link": "https://www.cnbc.com/2026/12/21/olympian-alleges-wrongful-prosecution-in-reflecting-pool-case.html",
+   "published": "2026-12-21T20:26:44.000Z",
+   "description": "The pool's troubled refurbishment created political headaches for Trump, who repeatedly sought to blame vandals for issues with the Reflecting Pool.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "California sues DraftKings, accuses it of running illegal sports gambling platform",
+   "link": "https://www.cnbc.com/2026/12/21/california-sues-draftkings-accuses-it-of-running-illegal-sports-gambling-platform.html",
+   "published": "2026-12-21T20:34:34.000Z",
+   "description": "The lawsuit seeks a court order ending DraftKings' operation of daily fantasy sports games in California as well as financial penalties, restitution and more.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+   "published": "2026-12-21T21:00:00.000Z",
+   "description": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "source": "Federal Reserve (press releases)",
+   "sourceId": "fed",
+   "tier": "official"
+  },
+  {
+   "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+   "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "published": "2026-12-21T21:13:10.000Z",
+   "description": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Freight sector outlook for 2027: XPO, CSX, and rail stocks after the cycle turn",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/freight-sector-outlook-2027-xpo-212617160.html?.tsrc=rss",
+   "published": "2026-12-21T21:26:17.000Z",
+   "description": "Investing.com -- The freight market has moved from a late downcycle to early recovery, and the consensus view is that 2027 is the year this matures. Jefferies says transport stocks rose 24% through November 2026, against 7% for the S&P 500. Its Dec 8 note expects truckload contract rates to rise by high-single to low-double digits in 2027. It also expects mid-to-high single-digit pricing gains for rail and less-than-truckload (LTL) carriers Read more (Dec 8, 2026).",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Which sector faces the clearest downside risk among US sectors in 2027?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-faces-clearest-downside-risk-212749197.html?.tsrc=rss",
+   "published": "2026-12-21T21:27:49.000Z",
+   "description": "Investing.com -- When evaluating which sector presents the greatest downside risk in 2027, no sector is a clean call. The evidence points to Energy as the most exposed to a drawdown. Technology is the one with the widest range of outcomes. Everything below is a data-based read, not a forecast.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Goldgroup Intersects 12.82 Meters at 4.04 g/t Gold at La Chicharra Pit and Reports Additional Results Across the San Francisco Project",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/goldgroup-intersects-12-82-meters-213000265.html?.tsrc=rss",
+   "published": "2026-12-21T21:30:00.000Z",
+   "description": "2026 drilling program is 94% complete as Goldgroup advances restart evaluation and highlights further exploration potential at La Chicharra NorthwestVancouver, British Columbia--(Newsfile Corp. - December 21, 2026) - Goldgroup Mining Inc. (TSXV: GORO) (NYSE American: GORO) (FSE: 55G) (\"Goldgroup\" or the \"Company\") is pleased to announce encouraging additional assay results from its 26,000-meter diamond drilling program at the formerly producing San Francisco Gold Project in Sonora,...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Goldgroup Mining Inc. (TSXV:GORO) Reports Encouraging Assay Results from San Francisco Gold Project Drilling Program",
+   "link": "https://canadianmarkets.news/goldgroup-mining-inc-tsxvgoro-reports-encouraging-assay-results-from-san-francisco-gold-project-drilling-program-2/?.tsrc=rss",
+   "published": "2026-12-21T21:32:31.000Z",
+   "description": "VANCOUVER, BRITISH COLUMBIA — December 21, 2026 — Leads & Copy — Goldgroup Mining Inc. (TSXV: GORO) (NYSE American: GORO) (FSE: 55G) announced encouraging additional assay results from its 26,000-meter diamond drilling program at the San Francisco Gold Project in Sonora, Mexico. The latest...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Trican Well Service Ltd. Announces 2027 Capital Budget",
+   "link": "https://finance.yahoo.com/energy/articles/trican-well-ltd-announces-2027-213500979.html?.tsrc=rss",
+   "published": "2026-12-21T21:35:00.000Z",
+   "description": "Calgary, Alberta--(Newsfile Corp. - December 21, 2026) - Trican Well Service Ltd. (TSX: TCW) (\"Trican\" or the \"Company\") today announced that its Board of Directors has approved a 2027 capital budget of $116.6 million, reflecting the Company's continued commitment to disciplined capital allocation, fleet modernization, operational efficiency and targeted growth.MAINTENANCE CAPITALThe approved capital budget includes $53.1 million for general maintenance capital and targeted equipment...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Prediction: Nvidia Stock Will Be Here 1 Year From Now",
+   "link": "https://www.fool.com/investing/2026/12/21/prediction-nvidia-stock-will-be-here-1-year-from-now/?.tsrc=rss",
+   "published": "2026-12-21T21:35:01.000Z",
+   "description": "The AI chipmaker looks deeply undervalued relative to its growth potential.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Trican Well Service Ltd. (TSX:TCW) Approves $116.6 Million Capital Budget for 2027 Focused on Fleet Modernization and Growth",
+   "link": "https://canadianmarkets.news/trican-well-service-ltd-tsxtcw-approves-116-6-million-capital-budget-for-2027-focused-on-fleet-modernization-and-growth/?.tsrc=rss",
+   "published": "2026-12-21T21:37:20.000Z",
+   "description": "Calgary, Alberta — December 21, 2026 — Leads & Copy — Trican Well Service Ltd. today announced that its Board of Directors has approved a 2027 capital budget of $116.6 million. This budget reflects the Company's continued commitment to disciplined capital allocation, fleet modernization...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Update: Wall Street Stretches Rally as Holiday-Shortened Week Begins",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-stretches-rally-holiday-214512633.html?.tsrc=rss",
+   "published": "2026-12-21T21:45:12.000Z",
+   "description": "(Updates with market moves at the end of the day, and other changes, if any.) Wall Street's main",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+   "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+   "published": "2026-12-21T21:47:00.000Z",
+   "description": "Anthropic&#x2019;s stock pares losses but still ends lower on its first day in the Nasdaq-100.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "From $1,000 to More Than $12,000 in a Decade: Apple’s Run Continues, With Shares Up More Than 20% in 2026",
+   "link": "https://247wallst.com/investing/2026/12/21/from-1000-to-more-than-12000-in-a-decade-apples-run-continues-with-shares-up-more-than-20-in-2026/?.tsrc=rss",
+   "published": "2026-12-21T21:51:48.000Z",
+   "description": "Apple rewarded patient shareholders handsomely, but the same stock now trades at a premium with memory costs squeezing margins and a new CEO betting on foldables and Siri AI. Can the next decade possibly keep pace?",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "MARA Sinks 9%, CleanSpark Down 7% as Bitcoin Slides Below $45,000: “The Crypto Ice Age”",
+   "link": "https://www.tikr.com/blog/mara-sinks-9-cleanspark-down-7-as-bitcoin-slides-below-45000-the-crypto-ice-age?ref=yahoofinance&tlnk=yf-261221-q62wcxmp&.tsrc=rss",
+   "published": "2026-12-21T21:53:08.000Z",
+   "description": "Key TakeawaysMARA Holdings fell 9% today as bitcoin slid below $45,000. CleanSpark and Riot Platforms fell with it, and Applied Digital dropped along with AI stocks.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock Market Today, Dec. 21: AST SpaceMobile Jumps on Carrier Joint Venture Naming It Direct-to-Device Partner",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-ast-spacemobile-jumps-on-carrier-joint-venture-naming-it-direct-to-device-partner/?.tsrc=rss",
+   "published": "2026-12-21T22:05:09.000Z",
+   "description": "Shares jumped in heavy trading as investors weighed 2027 commercial service timing, today, Dec. 21, 2026.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+   "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+   "published": "2026-12-21T22:07:00.000Z",
+   "description": "The House approved an export-controls package after the Senate gave its OK over the weekend.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Update: US Equity Indexes Advance as Communication Services Offsets Declines in Chipmakers While Treasury Yields Rise",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-communication-220701803.html?.tsrc=rss",
+   "published": "2026-12-21T22:07:01.000Z",
+   "description": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Kinross Gold (TSX:K) Stock Could Still Be A Bargain After Aquitaine Stake",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/kinross-gold-tsx-k-stock-220718937.html?.tsrc=rss",
+   "published": "2026-12-21T22:07:18.000Z",
+   "description": "Kinross Gold has delivered very large gains over the past five years, yet its recent pullback raises a straightforward question for you as an investor. Is the current share price of this gold producer adequately supported by the earnings the business is generating today and expected to produce over time? The stock has returned about 303.5% over 5 years, which puts a lot of weight on whether the underlying earnings justify that kind of share price progress. Kinross has been active on the...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "published": "2026-12-21T22:08:11.000Z",
+   "description": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Morgan Stanley’s Wilson Is ‘Very’ Bullish On S&P 500, Thinks Bull Market ‘Has Resumed In Earnest’",
+   "link": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-s-wilson-is-very-bullish-on-s-and-p-500-thinks-bull-market-has-resumed-in-earnest/cNdQVrVRaEj?.tsrc=rss",
+   "published": "2026-12-21T22:17:20.000Z",
+   "description": "Morgan Stanley’s Mike Wilson argues that a sharp rebound from recent lows signals the end of a months-long pullback and sets up an 8,700 S&P 500 target for 2027.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make",
+   "link": "https://www.fool.com/investing/2026/12/21/if-a-stock-market-crash-is-coming-warren-buffett-said-this-is-the-no-1-move-investors-should-make/?.tsrc=rss",
+   "published": "2026-12-21T22:20:01.000Z",
+   "description": "Buffett's timeless advice is more relevant than ever right now.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/?.tsrc=rss",
+   "published": "2026-12-21T22:20:15.000Z",
+   "description": "Alphabet's rally ties to fresh AI momentum as investors watch whether cloud demand keeps pace, today, Dec. 21, 2026.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Vista Energy Secures Tax Breaks for Massive Vaca Muerta Project",
+   "link": "https://finance.yahoo.com/energy/articles/vista-energy-secures-tax-breaks-222459320.html?.tsrc=rss",
+   "published": "2026-12-21T22:24:59.000Z",
+   "description": "Argentina has approved tax and investment incentives for Vista Energy’s $5.8 billion Bandurria Norte shale oil project in Vaca Muerta, accelerating the country's push to become a major global crude exporter.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "SpaceX launches Starship in bid for first full rocket recovery",
+   "link": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html",
+   "published": "2026-12-21T22:25:09.000Z",
+   "description": "SpaceX launched its giant Starship rocket, aiming to pull off an unprecedented feat by returning both stages of the spacecraft to their launch site.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stock Market Today, Dec. 21: Stellantis Rises as It Focuses on Core Business and May Raise U.S. Prices",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-stellantis-rises-as-it-focuses-on-core-business-and-may-raise-u-s-prices/?.tsrc=rss",
+   "published": "2026-12-21T22:29:36.000Z",
+   "description": "Today, Dec. 21, 2026, Stellantis shares climbed as investors weighed a reported CES pullout and a possible January price increase.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "AbraSilver Announces Positive Heap Leach PEA Results of Approximately 500 koz of Incremental Gold-Equivalent Production to the Diablillos DFS Base Case",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/abrasilver-announces-positive-heap-leach-223000774.html?.tsrc=rss",
+   "published": "2026-12-21T22:30:00.000Z",
+   "description": "Expansion Could Significantly Improve Strip Ratio, With Multiple Opportunities to Further Improve ResultsToronto, Ontario--(Newsfile Corp. - December 21, 2026) - AbraSilver Resource Corp. (TSX: ABRA) (OTCQX: ABBRF) (\"AbraSilver\" or the \"Company\") is pleased to announce the positive results of a Preliminary Economic Assessment (\"PEA\" or the \"Study\") evaluating a Phase 2 heap leach expansion (the \"Heap Leach Expansion\") at its 100%-owned Diablillos silver-gold project (\"Diablillos\" or the...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Creative Media & Community Trust director buys $22,657 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/creative-media--community-trust-director-buys-22657-in-stock-93CH-5099092",
+   "published": "2026-12-21T22:31:10.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Cero Therapeutics Holdings directors resign following subsidiary sale",
+   "link": "https://www.investing.com/news/sec-filings/cero-therapeutics-holdings-directors-resign-following-subsidiary-sale-93CH-5099093",
+   "published": "2026-12-21T22:31:50.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Plato Gold plans C$2M private placement for 2027 exploration",
+   "link": "https://www.investing.com/news/company-news/plato-gold-plans-c2m-private-placement-for-2027-exploration-93CH-5099094",
+   "published": "2026-12-21T22:32:50.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "International Flavors & Fragrances ends agreement with Icahn Group, directors depart",
+   "link": "https://www.investing.com/news/sec-filings/international-flavors--fragrances-ends-agreement-with-icahn-group-directors-depart-93CH-5099097",
+   "published": "2026-12-21T22:36:38.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "DC Blox weighs sale as data center builder seeks fresh capital - Bloomberg",
+   "link": "https://www.investing.com/news/stock-market-news/dc-blox-weighs-sale-as-data-center-builder-seeks-fresh-capital--bloomberg-93CH-5099098",
+   "published": "2026-12-21T22:39:10.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Nike ends lifetime deal with Kevin Durant",
+   "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+   "published": "2026-12-21T22:39:22.000Z",
+   "description": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Kartoon Studios Acquisition Corp completes $115 million IPO on NYSE",
+   "link": "https://www.investing.com/news/sec-filings/kartoon-studios-acquisition-corp-completes-115-million-ipo-on-nyse-93CH-5099099",
+   "published": "2026-12-21T22:40:04.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "SpaceX launches Starship in bid for first full spacecraft recovery",
+   "link": "https://www.investing.com/news/stock-market-news/spacex-launches-16th-starship-aiming-for-first-towercatch-of-entire-vehicle-5098905",
+   "published": "2026-12-21T22:42:19.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Apollo private credit fund redemption requests ease in fourth quarter",
+   "link": "https://www.investing.com/news/economy-news/apollo-private-credit-fund-redemption-requests-ease-in-fourth-quarter-5099103",
+   "published": "2026-12-21T22:42:38.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "XBP Global Holdings director James G. Reynolds resigns from board",
+   "link": "https://www.investing.com/news/sec-filings/xbp-global-holdings-director-james-g-reynolds-resigns-from-board-93CH-5099104",
+   "published": "2026-12-21T22:43:46.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Perella Weinberg loses third senior healthcare banker to rival Ducera Partners - Bloomberg",
+   "link": "https://www.investing.com/news/stock-market-news/perella-weinberg-loses-third-senior-healthcare-banker-to-rival-ducera-partners--bloomberg-93CH-5099105",
+   "published": "2026-12-21T22:44:02.000Z",
    "description": "",
    "source": "Investing.com (news)",
    "sourceId": "investing",

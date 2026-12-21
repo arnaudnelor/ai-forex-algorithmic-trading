@@ -1,6 +1,32 @@
 {
- "generated_at": "2026-12-21T19:30:23.687Z",
+ "generated_at": "2026-12-21T23:02:23.203Z",
  "alerts": [
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through Decembe",
+   "detail": "Federal Reserve (press releases) · https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+   "instruments": [
+    "EURUSD",
+    "USDJPY",
+    "GBPUSD",
+    "USDCAD",
+    "GC",
+    "IDX_GSPC",
+    "IDX_NDX",
+    "ZN",
+    "ES"
+   ]
+  },
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
+   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+   "instruments": [
+    "AMZN"
+   ]
+  },
   {
    "kind": "central_bank",
    "severity": "warning",
