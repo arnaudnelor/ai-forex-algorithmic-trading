@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-21T15:27:24.068Z",
+ "generated_at": "2026-12-21T19:30:23.687Z",
  "alerts": [
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Minutes of the Money Market Committee meeting – December 2026",
+   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
+   "instruments": []
+  },
   {
    "kind": "central_bank",
    "severity": "warning",
