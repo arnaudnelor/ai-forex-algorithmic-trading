@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:46:06.484Z",
+ "updated": "2026-12-22T10:51:14.323Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
@@ -4235,6 +4235,17 @@
    "impact": "low",
    "forecast": null,
    "previous": null,
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
+   "date": "2026-12-23T07:02:00.000Z",
+   "currency": "CNY",
+   "country": "China",
+   "title": "Foreign Direct Investment ytd/y",
+   "impact": "low",
+   "forecast": null,
+   "previous": "-2.4%",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
   },

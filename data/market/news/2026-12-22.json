@@ -587,12 +587,354 @@
    "tier": "aggregator"
   },
   {
+   "title": "The sell-off in bank stocks",
+   "link": "https://www.ft.com/content/2ce42294-ed17-47d3-8ca2-0f1abd4f2c45?syn-25a6b1a6=1",
+   "published": "2026-12-22T06:30:03.000Z",
+   "description": "Plus, more on the chip-dollar",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
    "title": "From underground stores to generators, Polish retailers gain ground in wartime Ukraine",
    "link": "https://www.investing.com/news/stock-market-news/from-underground-stores-to-generators-polish-retailers-gain-ground-in-wartime-ukraine-5099560",
    "published": "2026-12-22T06:30:25.000Z",
    "description": "",
    "source": "Investing.com (news)",
    "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "3 Things Investors Should Know About Integra's Q3",
+   "link": "https://www.fool.com/earnings/takeaways/2026/12/22/integra-resources-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+   "published": "2026-12-22T07:25:20.000Z",
+   "description": "Integra Resources cut its Florida Canyon production guidance as leaching lagged mining, and it is accelerating a heap leach pad expansion.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "RBC Challenges 2027 Oil Glut Forecasts and Warns of $120 Crude",
+   "link": "https://finance.yahoo.com/energy/articles/rbc-challenges-2027-oil-glut-073000843.html?.tsrc=rss",
+   "published": "2026-12-22T07:30:00.000Z",
+   "description": "RBC Capital Markets warns that escalating Middle East hostilities could prevent a 2027 oil glut and drive Brent crude to $120 per barrel.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Kraken parent Payward sued over alleged data sharing with Belarus",
+   "link": "https://thepaypers.com/crypto-web3-and-cbdc/news/kraken-parent-payward-sued-over-alleged-data-sharing-with-belarus?.tsrc=rss",
+   "published": "2026-12-22T07:41:26.000Z",
+   "description": "A Belarusian dissident has sued Kraken's parent Payward, alleging the exchange shared his account data with Belarusian law enforcement.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Santa Came Early to Wall Street. Did Investors Already Miss the Rally?",
+   "link": "https://beincrypto.com/santa-claus-rally-sp-500-yardeni/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-22T08:01:59.000Z",
+   "description": "Ed Yardeni says the Santa Claus rally is here, but the S&P 500's traditional holiday window opens on December 24.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+   "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+   "published": "2026-12-22T08:03:00.000Z",
+   "description": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Bitcoin slips back under $45,000 as ether drops 4.6% ahead of PCE data",
+   "link": "https://cryptonews.com/news/bitcoin-under-45000-ether-drops-pce/?.tsrc=rss",
+   "published": "2026-12-22T08:10:41.000Z",
+   "description": "Bitcoin traded at $44,830 at 08:07 UTC on Tuesday, down 2.3% over 24 hours, after giving back an overnight bounce to $45,777. Ether fell harder, losing 4.6% to $1,449, with a US inflation print due on Wednesday and the Federal Reserve two weeks past a rate hike.Bitcoin has not closed ...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Asian stocks take a pause as global rebound runs out of steam",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-pause-global-rebound-072122670.html?.tsrc=rss",
+   "published": "2026-12-22T08:25:32.000Z",
+   "description": "Asian stocks struggled to make headway Tuesday as a global rebound across markets appeared to peter out, with traders assessing the impact of fresh US curbs on chip exports that drew the ire of China.The US president has staunchly defended Nvidia and Huang, who has long advocated opening up chip exports to China.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Is Microsoft Stock a Buy After Its Best 4-Day Run Since August?",
+   "link": "https://www.fool.com/investing/2026/12/22/is-microsoft-stock-a-buy-after-its-best-4-day-run-since-august/?.tsrc=rss",
+   "published": "2026-12-22T08:28:01.000Z",
+   "description": "The software giant's enormous backlog sheds some light on how fast the business could grow from here.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin Heads for Worst Quarter Since the 2022 Crypto Winter",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-heads-worst-quarter-since-083509564.html?.tsrc=rss",
+   "published": "2026-12-22T08:35:09.000Z",
+   "description": "Bitcoin is on track for its worst quarter since a wave of corporate failures plunged the digital-asset industry into a prolonged slump in 2022, as the cryptocurrency settles into a lower price range following a sharp selloff fueled by fears over its long-term security.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "published": "2026-12-22T08:42:47.000Z",
+   "description": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Casa Says an Intruder Accessed Some Customers’ Emails and Subscription Details",
+   "link": "https://unchainedcrypto.com/casa-says-an-intruder-accessed-some-customers-emails-and-subscription-details/?.tsrc=rss",
+   "published": "2026-12-22T08:45:18.000Z",
+   "description": "The bitcoin self-custody company said vault balances, keys and physical addresses were not in the data, and that it never phones customers.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin's Quantum Fix Takes 4 Steps, Grayscale Says. The Last May Be Hardest",
+   "link": "https://beincrypto.com/grayscale-bitcoin-quantum-four-steps/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-22T08:51:40.000Z",
+   "description": "Grayscale's four-step plan for Bitcoin's quantum risk ends with a community decision on coins that never move.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "KEEL, CIFR, CORZ, GEMI, CLSK, RIOT — Keefe Bruyette Turns Cautious On Crypto Stocks, Slashes Price Targets As Quantum Fears Cloud 2027 Outlook",
+   "link": "https://stocktwits.com/news-articles/markets/equity/keel-cifr-corz-gemi-clsk-riot-keefe-bruyette-quantum-ai-btc/cNdhJltRa4X?.tsrc=rss",
+   "published": "2026-12-22T08:58:25.000Z",
+   "description": "The company warned that threats related to quantum computing and AI might corrode investor confidence in crypto.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses",
+   "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html?.tsrc=rss",
+   "published": "2026-12-22T09:04:06.000Z",
+   "description": "Stocks churned as investors eyed the direction markets will take going into the Santa Claus rally period.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Is This the Start of a Bear Market? History Says There's Good and Bad News for Investors.",
+   "link": "https://www.fool.com/investing/2026/12/22/start-bear-market-history-says-good-bad-news-for-investors/?.tsrc=rss",
+   "published": "2026-12-22T09:10:01.000Z",
+   "description": "Not every market correction turns into something worse. But if this one does, there's a silver lining.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Nasdaq futures dip; Congress passes new chip export curbs - what’s moving markets",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-dip-congress-passes-093329078.html?.tsrc=rss",
+   "published": "2026-12-22T09:33:29.000Z",
+   "description": "Investing.com - Futures linked to a tech-focused U.S. stock index edge lower as the U.S. Congress passed new curbs on chip exports. As trading activity ebbs in some of the last trading days of the year, investors are also awaiting fresh data that could sway the outlook for interest rates in 2027.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Sibanye-Stillwater to transfer gold assets to DRDGOLD",
+   "link": "https://www.mining-technology.com/news/sibanye-stillwater-to-transfer-gold-assets-drdgold/?.tsrc=rss",
+   "published": "2026-12-22T09:42:40.000Z",
+   "description": "The transaction includes a dormant tailings facility containing an indicated resource of 435,000oz of gold.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Michael Saylor Rejects Forced Bitcoin Migration as $255B Faces Quantum Threat",
+   "link": "https://www.ccn.com/news/crypto/michael-saylor-rejects-bitcoin-migration-255b-faces-quantum-threat/?.tsrc=rss",
+   "published": "2026-12-22T09:49:23.000Z",
+   "description": "Michael Saylor has rejected proposals to force BTC holders to move their assets to quantum-resistant addresses. Glassnode estimates that 5.61 million BTC remain exposed to…",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "published": "2026-12-22T09:50:54.000Z",
+   "description": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;Million Dollar Listing&#x2019; star Josh Flagg&#x2019;s real estate empire grows with a $17.2 million NYC purchase",
+   "link": "https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories",
+   "published": "2026-12-22T09:58:00.000Z",
+   "description": "Josh Flagg has expanded his impressive real estate portfolio with the $17.2 million purchase of three buildings on New York City&#x2019;s prestigious Upper East Side.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Is VOO Still the Best S&P 500 ETF to Own in 2027? Here's My Honest Assessment.",
+   "link": "https://www.fool.com/investing/2026/12/22/is-voo-still-the-best-sp-500-etf-to-own-in-2027-heres-my-honest-assessment/?.tsrc=rss",
+   "published": "2026-12-22T09:58:01.000Z",
+   "description": "VOO has long been the go-to S&P 500 ETF, but it may no longer be the best fit for everyone.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The $537 million personal real-estate portfolio of Mark Zuckerberg and Priscilla Chan",
+   "link": "https://www.marketwatch.com/story/the-537-million-personal-real-estate-portfolio-of-mark-zuckerberg-and-priscilla-chan-490bd6ee?mod=mw_rss_topstories",
+   "published": "2026-12-22T10:05:00.000Z",
+   "description": "Mark Zuckerberg and his wife, Priscilla Chan, have officially become a family of six&#x2014;and their newborn son will have no shortage of extraordinary places to call home.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
+   "link": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
+   "published": "2026-12-22T10:13:00.000Z",
+   "description": "Earnings revisions have slowed markedly in the last quarter of 2026, removing some of the impetus behind stocks. Good fourth-quarter numbers hitting the tape in January could fuel further gains.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "My friend of 35 years is obsessed with other people&#x2019;s mortgages and house values. Is it time to end the friendship?",
+   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "published": "2026-12-22T10:15:00.000Z",
+   "description": "&#x201c;We&#x2019;re both married, and over the decades we&#x2019;ve raised children.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Goldman&#x2019;s economics team got more right than wrong &#x2014; except the part that mattered most to your wallet",
+   "link": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
+   "published": "2026-12-22T10:18:00.000Z",
+   "description": "In a year of surprises, Goldman Sachs economists got more right than wrong in predicting how the economy would evolve &#x2014; with one notable miss.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Desert Gold Announces Grant of Tiegba Exploration Permit and Plans Maiden Drill Program in Côte d'Ivoire",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/desert-gold-announces-grant-tiegba-103000133.html?.tsrc=rss",
+   "published": "2026-12-22T10:30:00.000Z",
+   "description": "Delta, British Columbia--(Newsfile Corp. - December 22, 2026) - Desert Gold Ventures Inc. (TSXV: DAU) (FSE: QXR2) (OTCQB: DAUGF) (\"Desert Gold\" or the \"Company\") is pleased to announce that its option partner, Flower Holding SARLU (\"Flower\"), received Presidential Decree No. 2026-787 on December 21, 2026. The decree dated November 25, 2026, grants Flower gold exploration permit PR 1109 covering 276.95 km² at the Tiegba Gold Project in Côte d'Ivoire's Guitry Department. The permit has an initial.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet",
+   "link": "https://www.fool.com/investing/2026/12/22/better-bargain-ai-stock-for-2027-nvidia-vs-alphabet/?.tsrc=rss",
+   "published": "2026-12-22T10:30:01.000Z",
+   "description": "Both stocks look cheap right now.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "SaxonPrime Launches a Time and Sales Panel for Reading Individual Trades",
+   "link": "https://www.investing.com/news/company-news/saxonprime-launches-a-time-and-sales-panel-for-reading-individual-trades-5099851",
+   "published": "2026-12-22T10:30:14.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "STARTRADER, Official Sponsor of the EIEV Pulse, Attends the FEI Endurance World Championship 2026",
+   "link": "https://www.investing.com/news/company-news/startrader-official-sponsor-of-the-eiev-pulse-attends-the-fei-endurance-world-championship-2026-5099852",
+   "published": "2026-12-22T10:30:14.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
+   "link": "https://www.investing.com/news/stock-market-news/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery-5099828",
+   "published": "2026-12-22T10:30:27.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Exclusive-Italy widens VAT crackdown to Spotify, TikTok and Google",
+   "link": "https://www.investing.com/news/stock-market-news/exclusiveitaly-widens-vat-crackdown-to-spotify-tiktok-and-google-5099841",
+   "published": "2026-12-22T10:30:42.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Analysis-Megadeals to drive global M&A surge into 2027, bankers say",
+   "link": "https://www.investing.com/news/economy-news/analysismegadeals-to-drive-global-ma-surge-into-2027-bankers-say-5099494",
+   "published": "2026-12-22T10:30:54.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stellantis raises cash with $228 million sale of Argentina copper stake to Rio Tinto",
+   "link": "https://www.investing.com/news/stock-market-news/stellantis-raises-cash-with-228-million-sale-of-argentina-copper-stake-to-rio-tinto-5099839",
+   "published": "2026-12-22T10:31:12.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Intel lands China AI chip commitments potentially worth over $20 billion - report",
+   "link": "https://www.investing.com/news/stock-market-news/intel-lands-china-ai-chip-commitments-potentially-worth-over-20-billion--report-5099857",
+   "published": "2026-12-22T10:33:05.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Exclusive-WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+   "link": "https://www.investing.com/news/stock-market-news/exclusivewhatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents-5099690",
+   "published": "2026-12-22T10:36:40.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
+   "link": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html",
+   "published": "2026-12-22T10:39:25.000Z",
+   "description": "Successful completion of Starship's flight would mark the first time that the entire assembly of an orbital-class spacecraft was recovered in a single mission.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "EPH to acquire German oil and gas producer Neptune Energy",
+   "link": "https://www.offshore-technology.com/news/eph-acquire-german-neptune-energy/?.tsrc=rss",
+   "published": "2026-12-22T10:40:58.000Z",
+   "description": "Neptune Energy produced 5.8TWh of natural gas and 238,000 tonnes of crude oil in Germany during 2025.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
    "tier": "aggregator"
   }
  ]
