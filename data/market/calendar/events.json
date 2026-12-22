@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T15:54:08.894Z",
+ "updated": "2026-12-22T18:20:10.537Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
    "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
    "ok": true,
-   "events": 50
+   "events": 51
   },
   {
    "url": "https://nfs.faireconomy.media/ff_calendar_nextweek.json",
@@ -4239,6 +4239,17 @@
    "source": "Forex Factory weekly calendar (faireconomy.media)"
   },
   {
+   "date": "2026-12-23T07:00:00.000Z",
+   "currency": "EUR",
+   "country": "Euro area",
+   "title": "German Import Prices m/m",
+   "impact": "low",
+   "forecast": "-0.4%",
+   "previous": "1.8%",
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
    "date": "2026-12-23T07:02:00.000Z",
    "currency": "CNY",
    "country": "China",
@@ -4321,7 +4332,7 @@
    "country": "United States",
    "title": "Durable Goods Orders m/m",
    "impact": "low",
-   "forecast": "-0.5%",
+   "forecast": "-0.7%",
    "previous": "0.2%",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -4365,7 +4376,7 @@
    "country": "United States",
    "title": "Crude Oil Inventories",
    "impact": "low",
-   "forecast": null,
+   "forecast": "-0.9M",
    "previous": "-2.1M",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -4376,7 +4387,7 @@
    "country": "United States",
    "title": "Natural Gas Storage",
    "impact": "low",
-   "forecast": null,
+   "forecast": "-100B",
    "previous": "-55B",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
