@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T23:02:23.203Z",
+ "generated_at": "2026-12-22T01:54:12.222Z",
  "alerts": [
   {
    "kind": "central_bank",
@@ -55,13 +55,6 @@
    "severity": "warning",
    "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
    "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
-   "instruments": []
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Philip R. Lane: The December 2026 monetary policy decision",
-   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
    "instruments": []
   }
  ]
