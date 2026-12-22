@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-22T10:53:17+00:00",
- "duration_s": 90.6,
+ "as_of": "2026-12-22T15:55:49+00:00",
+ "duration_s": 67.7,
  "providers": [
   {
    "asset_id": "EURUSD",
@@ -10,7 +10,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 164
+     "ms": 194
     }
    ]
   },
@@ -22,7 +22,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 108
+     "ms": 77
     }
    ]
   },
@@ -34,7 +34,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 88
+     "ms": 83
     }
    ]
   },
@@ -46,7 +46,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 123
+     "ms": 84
     }
    ]
   },
@@ -58,7 +58,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 122
+     "ms": 92
     }
    ]
   },
@@ -70,7 +70,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 89
+     "ms": 93
     }
    ]
   },
@@ -82,7 +82,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 90
+     "ms": 79
     }
    ]
   },
@@ -94,7 +94,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 78
+     "ms": 73
     }
    ]
   },
@@ -106,7 +106,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 101
+     "ms": 77
     }
    ]
   },
@@ -118,7 +118,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 84
+     "ms": 98
     }
    ]
   },
@@ -130,7 +130,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 80
+     "ms": 103
     }
    ]
   },
@@ -142,7 +142,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 100
+     "ms": 80
     }
    ]
   },
@@ -154,7 +154,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1300,
-     "ms": 173
+     "ms": 100
     }
    ]
   },
@@ -181,8 +181,8 @@
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1254,
-     "ms": 120
+     "bars": 1255,
+     "ms": 122
     }
    ]
   },
@@ -193,8 +193,8 @@
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1254,
-     "ms": 97
+     "bars": 1255,
+     "ms": 158
     }
    ]
   },
@@ -205,8 +205,8 @@
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1254,
-     "ms": 82
+     "bars": 1255,
+     "ms": 101
     }
    ]
   },
@@ -217,8 +217,8 @@
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1254,
-     "ms": 88
+     "bars": 1255,
+     "ms": 83
     }
    ]
   },
@@ -229,8 +229,8 @@
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1254,
-     "ms": 99
+     "bars": 1255,
+     "ms": 69
     }
    ]
   },
@@ -241,7 +241,7 @@
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1254,
+     "bars": 1255,
      "ms": 123
     }
    ]
@@ -253,8 +253,8 @@
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1254,
-     "ms": 91
+     "bars": 1255,
+     "ms": 110
     }
    ]
   },
@@ -265,8 +265,8 @@
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1254,
-     "ms": 134
+     "bars": 1255,
+     "ms": 98
     }
    ]
   },
@@ -277,8 +277,8 @@
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1254,
-     "ms": 103
+     "bars": 1255,
+     "ms": 73
     }
    ]
   },
@@ -289,8 +289,8 @@
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1254,
-     "ms": 108
+     "bars": 1255,
+     "ms": 79
     }
    ]
   },
@@ -301,277 +301,13 @@
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1254,
-     "ms": 90
+     "bars": 1255,
+     "ms": 75
     }
    ]
   },
   {
    "asset_id": "AMD",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 85
-    }
-   ]
-  },
-  {
-   "asset_id": "AVGO",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 87
-    }
-   ]
-  },
-  {
-   "asset_id": "TSM",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 94
-    }
-   ]
-  },
-  {
-   "asset_id": "ASML",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 114
-    }
-   ]
-  },
-  {
-   "asset_id": "QCOM",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 110
-    }
-   ]
-  },
-  {
-   "asset_id": "MU",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 1167
-    }
-   ]
-  },
-  {
-   "asset_id": "INTC",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 121
-    }
-   ]
-  },
-  {
-   "asset_id": "JPM",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 121
-    }
-   ]
-  },
-  {
-   "asset_id": "BAC",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 1234
-    }
-   ]
-  },
-  {
-   "asset_id": "GS",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 108
-    }
-   ]
-  },
-  {
-   "asset_id": "V",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 101
-    }
-   ]
-  },
-  {
-   "asset_id": "MA",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 114
-    }
-   ]
-  },
-  {
-   "asset_id": "RY_TO",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1255,
-     "ms": 138
-    }
-   ]
-  },
-  {
-   "asset_id": "TD_TO",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1255,
-     "ms": 130
-    }
-   ]
-  },
-  {
-   "asset_id": "LLY",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 130
-    }
-   ]
-  },
-  {
-   "asset_id": "UNH",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 107
-    }
-   ]
-  },
-  {
-   "asset_id": "JNJ",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 192
-    }
-   ]
-  },
-  {
-   "asset_id": "ABBV",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 86
-    }
-   ]
-  },
-  {
-   "asset_id": "MRK",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 129
-    }
-   ]
-  },
-  {
-   "asset_id": "XOM",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 116
-    }
-   ]
-  },
-  {
-   "asset_id": "CVX",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 140
-    }
-   ]
-  },
-  {
-   "asset_id": "COP",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 129
-    }
-   ]
-  },
-  {
-   "asset_id": "ENB_TO",
    "used": "yahoo",
    "attempts": [
     {
@@ -583,307 +319,115 @@
    ]
   },
   {
-   "asset_id": "TSLA",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 80
-    }
-   ]
-  },
-  {
-   "asset_id": "WMT",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 109
-    }
-   ]
-  },
-  {
-   "asset_id": "COST",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 121
-    }
-   ]
-  },
-  {
-   "asset_id": "KO",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 125
-    }
-   ]
-  },
-  {
-   "asset_id": "PG",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 132
-    }
-   ]
-  },
-  {
-   "asset_id": "MCD",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 148
-    }
-   ]
-  },
-  {
-   "asset_id": "NKE",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 129
-    }
-   ]
-  },
-  {
-   "asset_id": "SHOP_TO",
+   "asset_id": "AVGO",
    "used": "yahoo",
    "attempts": [
     {
      "provider": "yahoo",
      "status": "ok",
      "bars": 1255,
-     "ms": 76
+     "ms": 1095
     }
    ]
   },
   {
-   "asset_id": "CAT",
+   "asset_id": "TSM",
    "used": "yahoo",
    "attempts": [
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1254,
-     "ms": 144
+     "bars": 1255,
+     "ms": 112
     }
    ]
   },
   {
-   "asset_id": "GE",
+   "asset_id": "ASML",
    "used": "yahoo",
    "attempts": [
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1254,
-     "ms": 124
+     "bars": 1255,
+     "ms": 140
     }
    ]
   },
   {
-   "asset_id": "HON",
+   "asset_id": "QCOM",
    "used": "yahoo",
    "attempts": [
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1254,
-     "ms": 176
+     "bars": 1255,
+     "ms": 167
     }
    ]
   },
   {
-   "asset_id": "BA",
+   "asset_id": "MU",
    "used": "yahoo",
    "attempts": [
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1254,
-     "ms": 115
+     "bars": 1255,
+     "ms": 136
     }
    ]
   },
   {
-   "asset_id": "UNP",
+   "asset_id": "INTC",
    "used": "yahoo",
    "attempts": [
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1254,
-     "ms": 139
+     "bars": 1255,
+     "ms": 99
     }
    ]
   },
   {
-   "asset_id": "T",
+   "asset_id": "JPM",
    "used": "yahoo",
    "attempts": [
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1254,
-     "ms": 131
-    }
-   ]
-  },
-  {
-   "asset_id": "VZ",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 128
-    }
-   ]
-  },
-  {
-   "asset_id": "TMUS",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 115
-    }
-   ]
-  },
-  {
-   "asset_id": "IDX_GSPC",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 96
-    }
-   ]
-  },
-  {
-   "asset_id": "IDX_NDX",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 90
-    }
-   ]
-  },
-  {
-   "asset_id": "IDX_DJI",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 155
-    }
-   ]
-  },
-  {
-   "asset_id": "IDX_RUT",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1254,
-     "ms": 77
-    }
-   ]
-  },
-  {
-   "asset_id": "IDX_GDAXI",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1275,
-     "ms": 111
-    }
-   ]
-  },
-  {
-   "asset_id": "IDX_FTSE",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1262,
+     "bars": 1255,
      "ms": 102
     }
    ]
   },
   {
-   "asset_id": "IDX_FCHI",
+   "asset_id": "BAC",
    "used": "yahoo",
    "attempts": [
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1281,
-     "ms": 84
+     "bars": 1255,
+     "ms": 121
     }
    ]
   },
   {
-   "asset_id": "IDX_N225",
+   "asset_id": "GS",
    "used": "yahoo",
    "attempts": [
     {
      "provider": "yahoo",
      "status": "ok",
-     "bars": 1221,
-     "ms": 93
+     "bars": 1255,
+     "ms": 107
     }
    ]
   },
   {
-   "asset_id": "IDX_STOXX50E",
-   "used": "yahoo",
-   "attempts": [
-    {
-     "provider": "yahoo",
-     "status": "ok",
-     "bars": 1257,
-     "ms": 97
-    }
-   ]
-  },
-  {
-   "asset_id": "IDX_GSPTSE",
+   "asset_id": "V",
    "used": "yahoo",
    "attempts": [
     {
@@ -895,6 +439,462 @@
    ]
   },
   {
+   "asset_id": "MA",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 102
+    }
+   ]
+  },
+  {
+   "asset_id": "RY_TO",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 139
+    }
+   ]
+  },
+  {
+   "asset_id": "TD_TO",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 98
+    }
+   ]
+  },
+  {
+   "asset_id": "LLY",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 1123
+    }
+   ]
+  },
+  {
+   "asset_id": "UNH",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 114
+    }
+   ]
+  },
+  {
+   "asset_id": "JNJ",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 126
+    }
+   ]
+  },
+  {
+   "asset_id": "ABBV",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 107
+    }
+   ]
+  },
+  {
+   "asset_id": "MRK",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 1157
+    }
+   ]
+  },
+  {
+   "asset_id": "XOM",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 175
+    }
+   ]
+  },
+  {
+   "asset_id": "CVX",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 141
+    }
+   ]
+  },
+  {
+   "asset_id": "COP",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 114
+    }
+   ]
+  },
+  {
+   "asset_id": "ENB_TO",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 104
+    }
+   ]
+  },
+  {
+   "asset_id": "TSLA",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 100
+    }
+   ]
+  },
+  {
+   "asset_id": "WMT",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 131
+    }
+   ]
+  },
+  {
+   "asset_id": "COST",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 115
+    }
+   ]
+  },
+  {
+   "asset_id": "KO",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 119
+    }
+   ]
+  },
+  {
+   "asset_id": "PG",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 145
+    }
+   ]
+  },
+  {
+   "asset_id": "MCD",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 133
+    }
+   ]
+  },
+  {
+   "asset_id": "NKE",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 110
+    }
+   ]
+  },
+  {
+   "asset_id": "SHOP_TO",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 80
+    }
+   ]
+  },
+  {
+   "asset_id": "CAT",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 120
+    }
+   ]
+  },
+  {
+   "asset_id": "GE",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 139
+    }
+   ]
+  },
+  {
+   "asset_id": "HON",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 142
+    }
+   ]
+  },
+  {
+   "asset_id": "BA",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 143
+    }
+   ]
+  },
+  {
+   "asset_id": "UNP",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 110
+    }
+   ]
+  },
+  {
+   "asset_id": "T",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 119
+    }
+   ]
+  },
+  {
+   "asset_id": "VZ",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 105
+    }
+   ]
+  },
+  {
+   "asset_id": "TMUS",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 87
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_GSPC",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 79
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_NDX",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 93
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_DJI",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 74
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_RUT",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 92
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_GDAXI",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1275,
+     "ms": 83
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_FTSE",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1262,
+     "ms": 81
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_FCHI",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1281,
+     "ms": 82
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_N225",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1220,
+     "ms": 90
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_STOXX50E",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1257,
+     "ms": 89
+    }
+   ]
+  },
+  {
+   "asset_id": "IDX_GSPTSE",
+   "used": "yahoo",
+   "attempts": [
+    {
+     "provider": "yahoo",
+     "status": "ok",
+     "bars": 1255,
+     "ms": 87
+    }
+   ]
+  },
+  {
    "asset_id": "IDX_HSI",
    "used": "yahoo",
    "attempts": [
@@ -902,7 +902,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1229,
-     "ms": 91
+     "ms": 77
     }
    ]
   },
@@ -914,7 +914,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1265,
-     "ms": 93
+     "ms": 102
     }
    ]
   },
@@ -926,7 +926,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 108
+     "ms": 84
     }
    ]
   },
@@ -938,7 +938,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1257,
-     "ms": 100
+     "ms": 73
     }
    ]
   },
@@ -962,7 +962,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1256,
-     "ms": 91
+     "ms": 67
     }
    ]
   },
@@ -974,7 +974,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 93
+     "ms": 78
     }
    ]
   },
@@ -986,7 +986,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1257,
-     "ms": 79
+     "ms": 71
     }
    ]
   },
@@ -998,7 +998,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 101
+     "ms": 86
     }
    ]
   },
@@ -1010,7 +1010,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 112
+     "ms": 85
     }
    ]
   },
@@ -1022,7 +1022,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 91
+     "ms": 93
     }
    ]
   },
@@ -1034,7 +1034,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1256,
-     "ms": 88
+     "ms": 82
     }
    ]
   },
@@ -1046,7 +1046,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1256,
-     "ms": 132
+     "ms": 91
     }
    ]
   },
@@ -1058,7 +1058,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1256,
-     "ms": 75
+     "ms": 83
     }
    ]
   },
@@ -1070,7 +1070,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 104
+     "ms": 78
     }
    ]
   },
@@ -1102,7 +1102,7 @@
      "provider": "cache",
      "status": "ok",
      "bars": 800,
-     "ms": 5
+     "ms": 4
     }
    ]
   },
@@ -1114,7 +1114,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 1121
+     "ms": 87
     }
    ]
   },
@@ -1126,7 +1126,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 88
+     "ms": 85
     }
    ]
   },
@@ -1138,7 +1138,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 83
+     "ms": 70
     }
    ]
   },
@@ -1150,7 +1150,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 76
+     "ms": 97
     }
    ]
   },
@@ -1162,7 +1162,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 83
+     "ms": 87
     }
    ]
   },
@@ -1174,7 +1174,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 154
+     "ms": 85
     }
    ]
   },
@@ -1186,7 +1186,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 1163
+     "ms": 82
     }
    ]
   },
@@ -1198,7 +1198,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 83
+     "ms": 71
     }
    ]
   },
@@ -1210,7 +1210,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 96
+     "ms": 72
     }
    ]
   },
@@ -1222,7 +1222,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1257,
-     "ms": 85
+     "ms": 93
     }
    ]
   },
@@ -1234,7 +1234,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1258,
-     "ms": 76
+     "ms": 94
     }
    ]
   },
@@ -1246,7 +1246,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1257,
-     "ms": 101
+     "ms": 93
     }
    ]
   },
@@ -1258,7 +1258,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1827,
-     "ms": 101
+     "ms": 80
     }
    ]
   },
@@ -1270,7 +1270,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1827,
-     "ms": 95
+     "ms": 76
     }
    ]
   },
@@ -1282,7 +1282,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1827,
-     "ms": 113
+     "ms": 103
     }
    ]
   },
@@ -1294,7 +1294,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1827,
-     "ms": 92
+     "ms": 88
     }
    ]
   },
@@ -1306,7 +1306,7 @@
      "provider": "yahoo",
      "status": "ok",
      "bars": 1827,
-     "ms": 104
+     "ms": 97
     }
    ]
   }
@@ -1341,7 +1341,7 @@
      "provider": "cache",
      "status": "ok",
      "bars": 800,
-     "ms": 5
+     "ms": 4
     }
    ]
   }

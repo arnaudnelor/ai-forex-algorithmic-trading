@@ -1,6 +1,18 @@
 {
- "generated_at": "2026-12-22T10:51:14.323Z",
+ "generated_at": "2026-12-22T15:54:08.894Z",
  "alerts": [
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Bank of England statement: Persia International Bank Plc",
+   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+   "instruments": [
+    "GBPUSD",
+    "EURGBP",
+    "GBPJPY",
+    "IDX_FTSE"
+   ]
+  },
   {
    "kind": "central_bank",
    "severity": "warning",
@@ -17,45 +29,6 @@
     "ZN",
     "ES"
    ]
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
-   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
-   "instruments": [
-    "AMZN"
-   ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Minutes of the Money Market Committee meeting – December 2026",
-   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
-   "instruments": []
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-   "instruments": [
-    "EURUSD",
-    "EURGBP",
-    "EURJPY",
-    "EURCHF",
-    "IDX_GDAXI",
-    "IDX_STOXX50E",
-    "IDX_FCHI",
-    "6E"
-   ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
-   "instruments": []
   }
  ]
 }

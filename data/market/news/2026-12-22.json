@@ -731,6 +731,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "Bank of England statement: Persia International Bank Plc",
+   "link": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+   "published": "2026-12-22T09:10:00.000Z",
+   "description": "Statement from the Bank of England",
+   "source": "Bank of England (news)",
+   "sourceId": "boe",
+   "tier": "official"
+  },
+  {
    "title": "Is This the Start of a Bear Market? History Says There's Good and Bad News for Investors.",
    "link": "https://www.fool.com/investing/2026/12/22/start-bear-market-history-says-good-bad-news-for-investors/?.tsrc=rss",
    "published": "2026-12-22T09:10:01.000Z",
@@ -936,6 +945,474 @@
    "source": "Yahoo Finance (headlines)",
    "sourceId": "yahoo",
    "tier": "aggregator"
+  },
+  {
+   "title": "European bank stocks set for worst year since 2022",
+   "link": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1",
+   "published": "2026-12-22T11:00:03.000Z",
+   "description": "Concerns over rising public debt and AI cyber risk weigh on sector",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+   "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+   "published": "2026-12-22T12:36:52.000Z",
+   "description": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+   "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+   "published": "2026-12-22T12:54:40.000Z",
+   "description": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "2026 was a big year for Apple. Here's what's in store for next year",
+   "link": "https://www.cnbc.com/video/2026/12/22/2026-was-a-big-year-for-apple-heres-whats-in-store-for-next-year.html",
+   "published": "2026-12-22T13:00:01.000Z",
+   "description": "Apple entered the final stretch of 2026 as the Magnificent Seven’s top-performing stock. CNBC’s Kif Leswing and MacKenzie Sigalos break down what drove Apple’s banner year, from strong iPhone demand and the debut of the foldable iPhone Duo to a deal with Google that gave Apple access to Gemini while keeping AI spending in check.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+   "link": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+   "published": "2026-12-22T13:12:44.000Z",
+   "description": "Two decades, 78 surveys and more than 64,000 interviews. Here’s the story they tell about the country.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Shareholders have a chance to prevent the next Nvidia-style scandal",
+   "link": "https://www.ft.com/content/b928b896-15cd-481e-b0c7-b13ecb2e5e30?syn-25a6b1a6=1",
+   "published": "2026-12-22T13:18:48.000Z",
+   "description": "Real investor oversight rather than mere stern words is needed to shake Corporate America’s traditional reverence for all-powerful CEOs",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins &#x2014; what&#x2019;s next?",
+   "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+   "published": "2026-12-22T13:54:00.000Z",
+   "description": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;The house feels hostile as we age&#x2019;: We spent $35,000 making our &#x2018;forever&#x2019; home safe for our retirement",
+   "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+   "published": "2026-12-22T13:55:00.000Z",
+   "description": "Our home of 30 years isn&#x2019;t meant for aging in place, but we can&#x2019;t afford to leave it.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "How Dell&#x2019;s stock defied the doubters to become one of the S&P 500&#x2019;s biggest winners this year",
+   "link": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
+   "published": "2026-12-22T14:00:00.000Z",
+   "description": "Dell pushed past elevated memory-chip costs and a sluggish PC market as it rode strong AI server demand to massive outperformance.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+   "link": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+   "published": "2026-12-22T14:06:24.000Z",
+   "description": "Semis are getting rocked after the House on Monday passed a package of AI export bills.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear",
+   "link": "https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html",
+   "published": "2026-12-22T14:08:12.000Z",
+   "description": "Coinbase Global is likely to keep struggling as uncertainties around AI-linked cyberattacks and the risks they pose to bitcoin remain top of mind, per KBW.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stocks making the biggest moves Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
+   "link": "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
+   "published": "2026-12-22T14:30:46.000Z",
+   "description": "Follow along as CNBC highlights the biggest moves of the day.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "published": "2026-12-22T14:45:00.000Z",
+   "description": "The National Security Agency warned that AI&#x2019;s ability to improve itself could overwhelm current security defenses.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "You could have over $400 in unused perks hiding in your subscriptions",
+   "link": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
+   "published": "2026-12-22T14:45:00.000Z",
+   "description": "Time to check whether those recurring charges are worth your hard-earned money.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Samsara (IOT) Outperformed on Strong Top-Line Beat and Outlook Boost",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/samsara-iot-outperformed-strong-top-144510334.html?.tsrc=rss",
+   "published": "2026-12-22T14:45:10.000Z",
+   "description": "Spyglass Capital Management LLC, an investment management firm, released its third-quarter investor letter for “Spyglass Growth Strategy”. The letter can be downloaded here. The Spyglass Growth Strategy decreased by 6.89% in the quarter, underperforming the Bloomberg Midcap Growth Index (-4.81%), the Bloomberg 2500 Growth Index (-7.54%), and the Bloomberg 500 Index (+2.32%). Market disruptions included […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Goldco Survey With Money.com Finds More Savers Trust Gold Than Individual Stocks to Protect Wealth, Yet Fewer Than 1 in 12 Own It",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/goldco-survey-money-com-finds-144600451.html?.tsrc=rss",
+   "published": "2026-12-22T14:46:00.000Z",
+   "description": "Banks and CDs still top the trust list, while gold edges out individual stocks and far outpaces cryptoWILMINGTON, DE / ACCESS Newswire / December 22, 2026 / More U. investors say they trust gold to protect their wealth than say the same about individual stocks, yet only a small share actually own the precious metal, according to a survey sponsored by Goldco, a precious metals company, and conducted by Money.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Fund Initiates Position in TKO Group Holdings (TKO), Citing Scarcity of Live Sports Assets",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/fund-initiates-position-tko-group-144818534.html?.tsrc=rss",
+   "published": "2026-12-22T14:48:18.000Z",
+   "description": "Spyglass Capital Management LLC, an investment management firm, released its third-quarter investor letter for “Spyglass Growth Strategy”. The letter can be downloaded here. The Spyglass Growth Strategy decreased by 6.89% in the quarter, underperforming the Bloomberg Midcap Growth Index (-4.81%), the Bloomberg 2500 Growth Index (-7.54%), and the Bloomberg 500 Index (+2.32%). Market disruptions included […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Does gold go up during a recession? Here's what history shows",
+   "link": "https://www.usatoday.com/story/money/money-management/investing/2026/12/22/gold-during-recessions/93300743007/?.tsrc=rss",
+   "published": "2026-12-22T14:49:04.000Z",
+   "description": "Gold has performed well during most recessions, but not all. Here's what past downturns reveal about gold prices and if that signals future returns.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+   "published": "2026-12-22T14:56:38.000Z",
+   "description": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Piper Sandler says buy REITS in 2027 to ride out the bumpy economy. Here are three favorites",
+   "link": "https://www.cnbc.com/2026/12/22/piper-sandler-says-buy-reits-in-2027-to-ride-out-the-bumpy-economy.html",
+   "published": "2026-12-22T14:57:13.000Z",
+   "description": "REITs including Curbline Properties and EastGroup Properties may help investors ride out any bumpy economic conditions in 2027, Piper Sandler says.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "A Rough 2026 for This Dividend King Could Set Up a Big Comeback in 2027",
+   "link": "https://247wallst.com/investing/2026/12/22/a-rough-2026-for-this-dividend-king-could-set-up-a-big-comeback-in-2027/?.tsrc=rss",
+   "published": "2026-12-22T14:57:33.000Z",
+   "description": "Abbott trails the market by double digits, yet 54 straight years of dividend hikes keep income investors watching. A pricey acquisition, a cooling diabetes business, and one weak link in the story will decide whether the rebound arrives on schedule.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "BC-Crude Oil Futures",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/bc-crude-oil-futures-150015959.html?.tsrc=rss",
+   "published": "2026-12-22T15:00:15.000Z",
+   "description": "NEW YORK (AP) — Prices as of 10:00:00 AM Tuesday, December 22.Light Sweet Crude (NYMX)1,000 bbl.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "BC-Gold Futures",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-futures-150021012.html?.tsrc=rss",
+   "published": "2026-12-22T15:00:21.000Z",
+   "description": "NEW YORK (AP) — Prices as of 10:00:00 AM Tuesday, December 22.Contract Open High Low Last Change Today's Volume Monday's Volume Dec 26 3591.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "What Could Derail Arista Stock?",
+   "link": "https://www.trefis.com/stock/anet/articles/637502/what-could-derail-arista-stock/2026-12-22?.tsrc=rss",
+   "published": "2026-12-22T15:00:37.000Z",
+   "description": "If you own Arista Networks, the past year has treated you well. The stock returned about 85%, against about 10% for the S&P 500, and revenue grew 58.5% from a year earlier in the quarter that ended in September. Yet on the call where Arista raised its outlook, management described a problem sitting underneath everything it ships. What is that problem, and is it showing up yet.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Gold ETF or Gold IRA? A $100,000 Side-by-Side for a 63-Year-Old",
+   "link": "https://247wallst.com/personal-finance/2026/12/22/gold-etf-or-gold-ira-a-100000-side-by-side-for-a-63-year-old/?.tsrc=rss",
+   "published": "2026-12-22T15:00:50.000Z",
+   "description": "Same $100,000, same gold, same price risk, yet two IRA routes lead to very different bills, withdrawal headaches, and a few rules that can turn a purchase into a taxable event. Which one fits a 63-year-old saver?",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "BofA’s Vivek Arya Upgraded Coherent to Buy With a $325 Target Last Week. Today It’s Tumbling 12% as Chip Stocks Sell Off on China Curbs",
+   "link": "https://247wallst.com/investing/2026/12/22/bofas-vivek-arya-upgraded-coherent-to-buy-with-a-325-target-last-week-today-its-tumbling-12-as-chip-stocks-sell-off-on-china-curbs/?.tsrc=rss",
+   "published": "2026-12-22T15:03:26.000Z",
+   "description": "A fresh Buy call promised booked capacity through 2027, then Washington and Beijing crashed the party. Coherent now falls harder than its closest optical rivals, and one disclosed risk could turn from fine print into a live threat.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Arm Holdings Is Building Toward Its Next Big Stock Market Moment",
+   "link": "https://247wallst.com/investing/2026/12/22/arm-holdings-is-building-toward-its-next-big-stock-market-moment/?.tsrc=rss",
+   "published": "2026-12-22T15:03:58.000Z",
+   "description": "Arm built its empire designing chips for others, and now it is making its own. Wall Street sees room to run, but the math behind a 2027 leap demands a lot to go right, and the stock has been here before.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "What's Next For Rubrik Stock After The Jump?",
+   "link": "https://www.trefis.com/stock/rbrk/articles/637689/what-s-next-for-rubrik-stock-after-the-jump/2026-12-22?.tsrc=rss",
+   "published": "2026-12-22T15:10:24.000Z",
+   "description": "Rubrik stock rose 6.2% on Monday, December 21. The S&P 500 gained 0.7% the same day. The earnings calendar and S&P index releases showed nothing for the company from December 16 to December 21, and it filed nothing with the SEC on December 18 or December 21. The typical systems software stock rose 0.5%. The next real test is the company's report expected in March 2027, and whether its revenue growth, which slowed in the quarter ended October, holds up.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "I put $5,000 in a 529 plan for my nephew &#x2014; his mother then adopted a $1,000 dog. Do I retaliate?",
+   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "published": "2026-12-22T15:15:00.000Z",
+   "description": "&#x201c;If they can afford a $1,000 dog, they don&#x2019;t need my help.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Retirees Who Put $1,000 in Walmart 20 Years Ago Have Watched It Multiply. Here’s How Much",
+   "link": "https://247wallst.com/investing/2026/12/22/retirees-who-put-1000-in-walmart-20-years-ago-have-watched-it-multiply-heres-how-much/?.tsrc=rss",
+   "published": "2026-12-22T15:17:49.000Z",
+   "description": "Walmart rewarded patient shareholders for two decades, but its recent run owes less to groceries than to a bet on digital profits. At today's price, can the next 20 years deliver anything close?",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+   "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k?.tsrc=rss",
+   "published": "2026-12-22T15:18:13.000Z",
+   "description": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Prediction: The Invesco QQQ Trust Will Be the Top-Performing Index ETF in 2027",
+   "link": "https://www.fool.com/investing/2026/12/22/prediction-the-invesco-qqq-trust-will-be-the-top-performing-index-etf-in-2027/?.tsrc=rss",
+   "published": "2026-12-22T15:20:02.000Z",
+   "description": "After underperforming in 2026, expect the Invesco QQQ Trust to see a big rebound in 2027.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Where Does Your Gas Money Go?",
+   "link": "https://www.trefis.com/stock/xom/articles/631687/where-does-your-gas-money-go/2026-12-22?.tsrc=rss",
+   "published": "2026-12-22T15:20:16.000Z",
+   "description": "Most of your gas money buys crude oil. A gallon of regular gas averaged $3.82 in November 2026, and about $2.13 of that was crude. The rest paid for the refinery, the pipeline, the gas station and taxes.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "North America Socket Weld Flanges Market Recap 2021-2025 and Forecast 2026-20234 | Energy and Hydrogen Infrastructure Investment Drives 6.5% CAGR",
+   "link": "https://finance.yahoo.com/energy/articles/north-america-socket-weld-flanges-152200032.html?.tsrc=rss",
+   "published": "2026-12-22T15:22:00.000Z",
+   "description": "Dublin, Dec. 22, 2026 (GLOBE NEWSWIRE) -- \"North America Socket Weld Flanges Market Size and Forecast (2021 - 2034)\" has been added to ResearchAndMarkets.com's offering. The North America socket weld flanges market is projected to grow from US$ 260.8 million in 2025 to US$ 460.6 million by 2034, registering a CAGR of 6.5% between 2026 and 2034. According to the report, growth is being driven by investments across the oil & gas, petrochemical, chemical processing, power generation, and industrial",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Rocket Lab Stock: The Company Or Its Industry?",
+   "link": "https://www.trefis.com/stock/rklb/articles/637620/rocket-lab-stock-the-company-or-its-industry/2026-12-22?.tsrc=rss",
+   "published": "2026-12-22T15:25:09.000Z",
+   "description": "Over the five years to Monday's close, one stock did better than 52 of the 57 aerospace and defense companies that traded for the whole stretch. That stock is Rocket Lab (RKLB), which launches small rockets and builds satellites and the parts that go into them. If you own it, it helps to know what that gain rests on. Was it the industry, or the company.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Christmas tree indicator points to cautious consumer spending",
+   "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+   "published": "2026-12-22T15:27:35.000Z",
+   "description": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+   "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+   "published": "2026-12-22T15:29:00.000Z",
+   "description": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;She has no plans for marriage&#x2019;: My daughter, 39, earns $115,000, lives rent-free &#x2014; but only has $30,000 for retirement. What should she do?",
+   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "published": "2026-12-22T15:31:00.000Z",
+   "description": "&#x201c;Her employer does not offer any retirement plan.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Roscan Gold Provides Project Funding Update for the Kandiolé Gold Project in Mali",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/roscan-gold-provides-project-funding-153400523.html?.tsrc=rss",
+   "published": "2026-12-22T15:34:00.000Z",
+   "description": "Toronto, Ontario--(Newsfile Corp. - December 22, 2026) - Roscan Gold Corporation (TSXV: ROS) (FSE: 2OJ) (OTCQB: RCGCF) (\"Roscan\" or the \"Company\") provides an update on the funding alternatives it is evaluating for the development of its Kandiolé Gold Project (\"Kandiolé\" or the \"Project\") in western Mali. Following the approval of the exploitation permit for Kandiolé, the Company continues to advance discussions on funding for the Project. It has received funding proposals from several parties,.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Chip stocks fall on US export curbs",
+   "link": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+   "published": "2026-12-22T15:35:12.000Z",
+   "description": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Cullinan Oncology stock price target cut to $31 by BTIG on safety data",
+   "link": "https://www.investing.com/news/analyst-ratings/cullinan-oncology-stock-price-target-cut-to-31-by-btig-on-safety-data-93CH-5100600",
+   "published": "2026-12-22T15:39:03.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
+   "link": "https://www.cnbc.com/2026/12/22/faa-to-convene-meeting-to-cut-flights-at-san-diego-airport-citing-congestion.html",
+   "published": "2026-12-22T15:39:57.000Z",
+   "description": "The Federal Aviation Administration ⁠will convene a meeting in ​early ​January ​to reduce flights at San Diego International ⁠Airport, ‌citing congestion issues.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "First Internet Bancorp names Michael Langellier to board of directors",
+   "link": "https://www.investing.com/news/company-news/first-internet-bancorp-names-michael-langellier-to-board-of-directors-93CH-5100601",
+   "published": "2026-12-22T15:40:26.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Mexico antitrust body approves Volaris-Viva airline merger",
+   "link": "https://www.investing.com/news/company-news/mexico-antitrust-body-approves-volarisviva-airline-merger-93CH-5100602",
+   "published": "2026-12-22T15:40:27.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Exclusive-States must act ’right now’ to protect ICC from US sanctions, top court official says",
+   "link": "https://www.investing.com/news/stock-market-news/exclusivestates-must-act-right-now-to-protect-icc-from-us-sanctions-top-court-official-says-5100608",
+   "published": "2026-12-22T15:42:28.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Collective Acquisition receives Nasdaq notice for minimum holders deficiency",
+   "link": "https://www.investing.com/news/sec-filings/collective-acquisition-receives-nasdaq-notice-for-minimum-holders-deficiency-93CH-5100609",
+   "published": "2026-12-22T15:42:40.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Gilead shares gain as FDA approves CAR-T therapy for blood cancer",
+   "link": "https://www.investing.com/news/stock-market-news/us-fda-approves-gileads-blood-cancer-cell-therapy-from-nearly-8-billion-deal-5100215",
+   "published": "2026-12-22T15:42:47.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Ukraine claims first successful FP-7 ballistic missile strike",
+   "link": "https://www.investing.com/news/stock-market-news/ukraine-claims-first-successful-fp7-ballistic-missile-strike-5100286",
+   "published": "2026-12-22T15:42:59.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Argentine court convicts members of Maradona’s medical team in homicide trial",
+   "link": "https://www.investing.com/news/economy-news/argentine-court-convicts-members-of-maradonas-medical-team-in-homicide-trial-5100610",
+   "published": "2026-12-22T15:43:14.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
+   "link": "https://www.investing.com/news/stock-market-news/faa-to-convene-meeting-to-cut-flights-at-san-diego-airport-citing-congestion-5100593",
+   "published": "2026-12-22T15:43:30.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-details-compliance-overhaul-to-rebuild-trust-curb-export-leaks-5100560",
+   "published": "2026-12-22T15:43:59.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+   "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+   "published": "2026-12-22T15:46:19.000Z",
+   "description": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
   }
  ]
 }
