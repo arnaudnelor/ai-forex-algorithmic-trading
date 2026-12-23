@@ -333,6 +333,375 @@
    "source": "Investing.com (news)",
    "sourceId": "investing",
    "tier": "aggregator"
+  },
+  {
+   "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+   "link": "https://www.cnbc.com/2026/12/23/clint-eastwood-dies-at-96-hollywood-actor.html",
+   "published": "2026-12-23T02:24:22.000Z",
+   "description": "Clint Eastwood, who portrayed characters such as Dirty Harry and \"The Man with No Name\" before becoming an Oscar-winning director, has died at the age of 96.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Trump says 'no immediate plan' for new military action against Iran",
+   "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+   "published": "2026-12-23T03:11:07.000Z",
+   "description": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Moderna Stock’s 745% Surge Beats Tesla’s Historic 2020 Rally — Here’s How One Strategist Is Playing MRNA Into 2027",
+   "link": "https://stocktwits.com/news-articles/markets/equity/moderna-stock-s-745-surge-beats-tesla-s-historic-2020-rally-here-s-how-one-strategist-is-playing-mrna-into-2027/cNdK7WaRaIV?.tsrc=rss",
+   "published": "2026-12-23T03:46:42.000Z",
+   "description": "Moderna stock’s 745% rally in 2026 has beaten Tesla’s historic record of 743% in 2020.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Chinese investors pile back into US stocks",
+   "link": "https://www.ft.com/content/dfa70a36-81a8-4cef-8e94-4e3626e817fb?syn-25a6b1a6=1",
+   "published": "2026-12-23T04:07:40.000Z",
+   "description": "Purchases come as China’s holdings of Treasuries fall to lowest level since 2008",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Small Cap Snapshot: Riversgold, Krakatoa and IG6 Advanced Materials",
+   "link": "https://finance.yahoo.com/video/small-cap-snapshot-riversgold-krakatoa-042018768.html?.tsrc=rss",
+   "published": "2026-12-23T04:20:18.000Z",
+   "description": "Here's a look at some of the small-cap companies making news this Wednesday. Riversgold has significantly expanded its footprint near Kalgoorlie, completing the acquisition of the Black Panther tenement adjacent to its Northern Zone gold project. The acquisition increases the project area around 15-fold to 12.82 square kilometres, with drilling planned once the company secures the necessary permits. Recent drilling near the tenement boundary returned 16 metres at 4.69 grams per tonne gold from 30 metres. Meanwhile, Krakatoa Resources has wrapped up its 2026 field season at the Zopkhito antimon",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data — SPCX, AGLT, KODK, COHR, KBH In Focus",
+   "link": "https://stocktwits.com/news-articles/markets/equity/stock-market-futures-chip-selloff-pce-inflation-spcx-nvda-kodk-cohr/cNdKBoTRaIp?.tsrc=rss",
+   "published": "2026-12-23T04:34:31.000Z",
+   "description": "Technology and semiconductor stocks fell on Tuesday following the passage of legislation aimed at tightening restrictions on exports of advanced AI chips and semiconductor manufacturing equipment to China.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla’s 743% Rally in 2020, Says Market Commentator: Here’s What’s Driving It",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-track-biggest-p-500-044214025.html?.tsrc=rss",
+   "published": "2026-12-23T04:42:14.000Z",
+   "description": "Moderna Inc. (NASDAQ:MRNA) is on track to finish 2026 as the best-performing stock in the S&P 500, driven by its personalized cancer vaccine, which could be the first of its kind to win regulatory approval. A Historic Year for Moderna The stock is up over 700% so far in 2026 and would be the second-biggest annual gain for an S&P 500 stock this century, behind only Tesla Inc. (NASDAQ:TSLA), which surged 743% in 2020, according to market commentator The Kobeissi Letter. Moderna’s gain is more than",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "'Bitcoin Doesn't Break Under Pressure..It hardens': Anthony Scaramucci Says BTC Developers Are Uniting to Tackle Quantum Threats",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-doesnt-break-under-pressure-044447226.html?.tsrc=rss",
+   "published": "2026-12-23T04:44:47.000Z",
+   "description": "SkyBridge Capital founder Anthony Scaramucci said on Tuesday that Bitcoin (CRYPTO: BTC) developers are “quietly upgrading” the network to be quantum-safe, while critics are fixated on daily price swings. Scaramucci Is Optimistic In an X post, Scaramucci noted that two competing soft fork proposals—Pieter Wuille’s Waystone and James O’Beirne’s Hashstone—have converged on the same post-quantum security framework. Last week, Wuille posted Waystone, a revised version of the proposal that removes Tri",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+   "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+   "published": "2026-12-23T04:45:19.000Z",
+   "description": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "ZEC Leads Crypto Rally After Anthropic’s New Research On Quantum Security – Claude Calls Zcash’s Cryptography ‘Most Sophisticated’",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/zcash-bitcoin-anthropic-claude-quantum-security-research/cNdKBzYRaIq?.tsrc=rss",
+   "published": "2026-12-23T04:45:25.000Z",
+   "description": "The notes were written by Claude, an Anthropic AI model, and are described by the company as working ideas.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "It’s time to back Britain: how UK stocks can deliver returns",
+   "link": "https://moneyweek.com/investments/ian-lance-moneyweek-talks?.tsrc=rss",
+   "published": "2026-12-23T05:00:00.000Z",
+   "description": "As markets become more cautious over AI and the long-term viability of some growth stocks, value strategies are back in vogue, says Ian Lance of Temple Bar.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
+   "link": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1",
+   "published": "2026-12-23T05:00:12.000Z",
+   "description": "Agency chief says a ‘new world’ now exists where countries prioritise secure supplies even if they have to pay a premium",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Capex is set to slow. That is a potential warning sign for earnings",
+   "link": "https://www.ft.com/content/631497f4-456b-4479-86b8-61c887aaebe4",
+   "published": "2026-12-23T05:00:12.000Z",
+   "description": "The coming deceleration is at odds with more bullish estimates for corporate profits, particularly in the US",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "The stock market winners and losers of 2026",
+   "link": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
+   "published": "2026-12-23T05:00:13.000Z",
+   "description": "Memory stocks, US refiners and Moderna thrived, while European luxury and carmakers struggled",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "PETRO-VICTORY ENERGY PROVIDES CORPORATE UPDATE AND OUTLINES 2027 OPERATIONAL PLANS",
+   "link": "https://finance.yahoo.com/news/petro-victory-energy-provides-corporate-050500442.html?.tsrc=rss",
+   "published": "2026-12-23T05:05:00.000Z",
+   "description": "Petro-Victory Energy Corp. (TSXV: VRY) (\"Petro-Victory\" or the \"Company\") announces an updated closing timeline for its previously announced Shares-for-Debt Transaction and provides an overview of its planned 2027 operational activities.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Japan’s megabanks are betting billions on India’s credit boom",
+   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "published": "2026-12-23T05:07:39.000Z",
+   "description": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "3 Fertilizer Stocks Helped By Cheap Natural Gas",
+   "link": "https://finance.yahoo.com/energy/articles/3-fertilizer-stocks-helped-cheap-051119668.html?.tsrc=rss",
+   "published": "2026-12-23T05:11:19.000Z",
+   "description": "Energy markets are pulling in opposite directions right now. Oil executives talk about structurally higher crude prices running for years, while forecasters see natural gas staying relatively cheap as supply outpaces demand. That mix can punish fuel-intensive businesses that depend on oil, yet quietly help those whose costs lean more on gas and electricity. This article looks at three stocks exposed to that trend and why their set up might matter to your portfolio today. The three stocks...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "S&P 500’s Rebound Is Not An All-Clear Signal Yet, But This Market Strategist Sees Opportunity In Media Stocks Like NFLX And LYV",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-rebound-media-entertainment-stocks-ai-opportunity-2027-themes/cNdKavrRaIr?.tsrc=rss",
+   "published": "2026-12-23T05:18:45.000Z",
+   "description": "ASA Asset Management's Ralph Davidson sees opportunities in media stocks benefiting indirectly from AI, while cautioning that the S&P 500's recovery needs confirmation.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "This S&P 500 Stock Is Up 745% in 2026, and It Doesn't Make Chips",
+   "link": "https://beincrypto.com/best-sp-500-stock-2026-not-ai/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-23T05:20:08.000Z",
+   "description": "The S&P 500's best stock of 2026 is up about 745%, ahead of every AI name, with a key decision due in June.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Asian shares are mixed after chip stocks sank on Wall Street",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mixed-chip-stocks-053049813.html?.tsrc=rss",
+   "published": "2026-12-23T05:30:49.000Z",
+   "description": "HONG KONG (AP) — Asian shares were mixed on Wednesday after stocks related to artificial intelligence sank on Wall Street. futures edged lower and oil prices fell.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
+   "link": "https://finance.yahoo.com/energy/articles/oil-prices-fall-trump-signals-053800272.html?.tsrc=rss",
+   "published": "2026-12-23T05:38:00.000Z",
+   "description": "Oil prices edged lower after President Trump signaled no immediate plans to resume strikes on Iran despite continued disruptions to Middle Eastern oil exports.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+   "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "published": "2026-12-23T06:00:01.000Z",
+   "description": "The chip giant has been given the nickname the \"central bank of AI.\"",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Wall Street Is Betting On A Big 2027 For Stocks – Mike McGlone Says Bitcoin Is Sending A Warning",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/wall-street-is-betting-on-stocks-rally-2027-mike-bitcoin-is-sending-a-warning/cNdKQ42RaIw?.tsrc=rss",
+   "published": "2026-12-23T06:07:31.000Z",
+   "description": "Morgan Stanley sees strong earnings lifting the S&P 500 next year, but Bloomberg’s McGlone thinks high bond yields could pull stocks down with Bitcoin.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Seabridge Gold (TSX:SEA) Rallies On Analyst Optimism But Is The Valuation Already Priced In",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/seabridge-gold-tsx-sea-rallies-060907794.html?.tsrc=rss",
+   "published": "2026-12-23T06:09:07.000Z",
+   "description": "Seabridge Gold (TSX:SEA) is back in focus after analysts highlighted very large potential upside based on their consensus targets and upgraded earnings expectations, reinforced by a Zacks Rank #2 that reflects stronger estimate trends. Recent trading has been choppy for Seabridge Gold, with the share price at CA$30.82 after a 30 day share price return of 24.27% but a year to date share price decline of 24.68%, while the 3 year total shareholder return of 97.81% points to much stronger longer...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Brent Declines After Trump Says ‘No Immediate Plan’ To Attack Iran, Saudi Crude Exports Hit Eight-Month High, Oil Stocks Rally In 2026",
+   "link": "https://stocktwits.com/news-articles/markets/equity/brent-declines-after-trump-says-no-immediate-plan-to-attack-iran-saudi-crude-exports-hit-eight-month-high-oil-stocks-rally-in-2026/cNdKQBPRaID?.tsrc=rss",
+   "published": "2026-12-23T06:10:42.000Z",
+   "description": "Brent crude, the global oil benchmark, fell nearly 1% to $92.98 a barrel late Tuesday, while WTI crude also fell 0.72% to $83.73 a barrel.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "U.S. court finds FBI violated domestic surveillance rules",
+   "link": "https://www.cnbc.com/2026/12/23/us-court-finds-fbi-violated-domestic-surveillance-rules.html",
+   "published": "2026-12-23T06:16:45.000Z",
+   "description": "U.S. intelligence officials released a court ruling showing that the FBI had violated rules governing a contentious domestic surveillance program.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Jim Cramer Weighs In On 2027 AI Trade: Why Micron Beats SanDisk And Neoclouds Remain Risky",
+   "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-2027-ai-trade-micron-beats-san-disk-neoclouds-remain-risky/cNdKQi5RaIx?.tsrc=rss",
+   "published": "2026-12-23T06:17:25.000Z",
+   "description": "Cramer prefers Micron over cheaper SanDisk, citing its HBM business and long-term supply agreements.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Metals One targets Barbrook gold production in 2027 following court victory - ICYMI",
+   "link": "https://www.proactiveinvestors.com/companies/news/1104007/metals-one-targets-barbrook-gold-production-in-2027-following-court-victory-icymi-1104007.html?.tsrc=rss",
+   "published": "2026-12-23T07:00:00.000Z",
+   "description": "Metals One PLC (AIM:MET1, OTCQB:MTOPF) has moved closer to completing the acquisition of the Barbrook gold mine in South Africa following a favourable High Court ruling, with managing director Daniel Maling outlining several key milestones for January 2027. Speaking to Proactive, Maling...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Will the S&P 500 Rise in 2027? History and the Fed Disagree",
+   "link": "https://beincrypto.com/sp-500-presidential-cycle-2027-fed/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-23T07:00:00.000Z",
+   "description": "The S&P 500 has averaged 14% gains in pre-election years, but more Fed rate hikes could test the pattern in 2027.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Piper Sandler initiates Talawar Tx stock with Overweight on bispecific drug potential",
+   "link": "https://www.investing.com/news/analyst-ratings/piper-sandler-initiates-talawar-tx-stock-with-overweight-on-bispecific-drug-potential-93CH-5102008",
+   "published": "2026-12-23T07:06:46.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "MVB Financial stock gets Buy rating, $28 target from StoneX on recovery outlook",
+   "link": "https://www.investing.com/news/analyst-ratings/mvb-financial-stock-gets-buy-rating-28-target-from-stonex-on-recovery-outlook-93CH-5102009",
+   "published": "2026-12-23T07:06:59.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Skanska wins around SEK 490 mln wastewater contract in Malmö",
+   "link": "https://www.investing.com/news/stock-market-news/skanska-wins-around-sek-490-mln-wastewater-contract-in-malmo-93CH-5102011",
+   "published": "2026-12-23T07:09:27.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Aya Gold & Silver (TSX:AYA) Could Be 38% Undervalued On Boumadine Drill Momentum",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/aya-gold-silver-tsx-aya-071021686.html?.tsrc=rss",
+   "published": "2026-12-23T07:10:21.000Z",
+   "description": "Aya Gold & Silver (TSX:AYA) has drawn fresh attention after reporting high grade drill results at its Boumadine Project in Morocco, including a new native silver zone identified during condemnation drilling for the feasibility study. Aya Gold & Silver’s share price has climbed strongly over 2026, with a year to date share price return of 62.48% and a 30 day gain of 26.28%, although momentum has eased recently, while long term total shareholder returns above 200% over three and five years...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Palvella Therapeutics stock reaffirmed Strong Buy by Raymond James on DSAP trial start",
+   "link": "https://www.investing.com/news/analyst-ratings/palvella-therapeutics-stock-reaffirmed-strong-buy-by-raymond-james-on-dsap-trial-start-93CH-5102012",
+   "published": "2026-12-23T07:10:48.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "America's relationships and global order will be tested in 2027's electoral supercycle",
+   "link": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
+   "published": "2026-12-23T07:17:30.000Z",
+   "description": "From the U.S. midterms to the ousting of Spain's longstanding government, 2026 was a pivotal year in global politics.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Barclays initiates Innovage stock coverage with Equalweight rating",
+   "link": "https://www.investing.com/news/analyst-ratings/barclays-initiates-innovage-stock-coverage-with-equalweight-rating-93CH-5102014",
+   "published": "2026-12-23T07:18:57.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Sweden PPI rises 2.7% in November, up 13.5% year-on-year",
+   "link": "https://www.investing.com/news/economic-indicators/sweden-ppi-rises-27-in-november-up-135-yearonyear-93CH-5102015",
+   "published": "2026-12-23T07:22:55.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Freenet raises 2026 guidance after Telefónica deal",
+   "link": "https://www.investing.com/news/stock-market-news/freenet-raises-2026-guidance-after-telefonica-deal-5102016",
+   "published": "2026-12-23T07:28:53.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Thailand’s central bank holds rate at 1% amid uneven recovery",
+   "link": "https://www.investing.com/news/stock-market-news/thailands-central-bank-holds-rate-at-1-amid-uneven-recovery-93CH-5102017",
+   "published": "2026-12-23T07:32:27.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin extends rally above $47,000 as Anthropic research lifts crypto sentiment",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rallies-above-49000-as-anthropic-research-eases-quantum-fears-5101715",
+   "published": "2026-12-23T07:40:07.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Japan eyes record $938 billion budget, limits borrowing on strong tax revenue",
+   "link": "https://www.investing.com/news/economy-news/japan-eyes-record-938-billion-budget-limits-borrowing-on-strong-tax-revenue-5102019",
+   "published": "2026-12-23T07:42:20.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
   }
  ]
 }
