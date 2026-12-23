@@ -1,42 +1,6 @@
 {
- "generated_at": "2026-12-22T21:29:13.836Z",
+ "generated_at": "2026-12-22T23:58:51.529Z",
  "alerts": [
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "How major US stock indexes fared Tuesday 12/22/2026",
-   "detail": "Yahoo Finance (headlines) · https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html?.tsrc=rss",
-   "instruments": [
-    "IDX_GSPC",
-    "IDX_NDX",
-    "IDX_DJI",
-    "ES",
-    "NQ",
-    "NVDA",
-    "AMD",
-    "AVGO",
-    "TSM",
-    "ASML"
-   ]
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Wall Street weighs the fallout from new AI chip restrictions",
-   "detail": "Yahoo Finance (headlines) · https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html?.tsrc=rss",
-   "instruments": [
-    "USDCNH",
-    "AUDUSD",
-    "HG",
-    "IDX_HSI",
-    "IDX_GSPC",
-    "IDX_NDX",
-    "IDX_DJI",
-    "ES",
-    "NQ",
-    "NVDA"
-   ]
-  },
   {
    "kind": "central_bank",
    "severity": "warning",

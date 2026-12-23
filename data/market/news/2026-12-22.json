@@ -2232,6 +2232,312 @@
    "source": "Investing.com (news)",
    "sourceId": "investing",
    "tier": "aggregator"
+  },
+  {
+   "title": "US CDC sets out plan to regain measles elimination status",
+   "link": "https://www.cnbc.com/2026/12/22/us-cdc-sets-out-plan-to-regain-measles-elimination-status.html",
+   "published": "2026-12-22T21:54:59.000Z",
+   "description": "The US CDC released a five-point plan Tuesday to reduce measles cases, which have reached their highest level in decades.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Why the Market Dipped But MPLX LP (MPLX) Gained Today",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-mplx-lp-221505825.html?.tsrc=rss",
+   "published": "2026-12-22T22:15:05.000Z",
+   "description": "In the most recent trading session, MPLX LP (MPLX) closed at $58.44, indicating a +1.12% shift from the previous trading day.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "United Airlines (UAL) Suffers a Larger Drop Than the General Market: Key Insights",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/united-airlines-ual-suffers-larger-221505222.html?.tsrc=rss",
+   "published": "2026-12-22T22:15:05.000Z",
+   "description": "In the closing of the recent trading day, United Airlines (UAL) stood at $105.01, denoting a -1.41% move from the preceding trading day.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Which Dates Could Move UPS Stock The Most?",
+   "link": "https://www.trefis.com/stock/ups/articles/637582/which-dates-could-move-ups-stock-the-most/2026-12-22?.tsrc=rss",
+   "published": "2026-12-22T22:17:13.000Z",
+   "description": "Shares of United Parcel Service closed at $112.34 on Monday, and with dividends counted they returned about 17% over the past year, against about 10% for the S&P 500. In October, management raised its outlook for 2026 and said it still expects the October to December quarter to bring higher revenue and operating profit than a year earlier. Below are the events most likely to move UPS stock over the next six months.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Here's Why I'm Not Worried About a Bear Market in 2027",
+   "link": "https://www.fool.com/investing/2026/12/22/here-s-why-i-m-not-worried-about-a-bear-market-in-2027/?.tsrc=rss",
+   "published": "2026-12-22T22:20:02.000Z",
+   "description": "With a bit of patience and plenty of preparation, most bear markets aren't a cause for major worry for most investors.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Chevron Offers A Dividend And Energy Exposure At Eleven Times Earnings",
+   "link": "https://finance.yahoo.com/video/chevron-offers-dividend-energy-exposure-222131375.html?.tsrc=rss",
+   "published": "2026-12-22T22:21:31.000Z",
+   "description": "Miller Tabak chief market strategist Matt Maley sees room for a deeper market pullback, even as he identifies stocks he would buy.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/?.tsrc=rss",
+   "published": "2026-12-22T22:28:02.000Z",
+   "description": "Shares slid with AI and chip names on lighter-than-usual volume, today, Dec. 22, 2026.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Sailfish Enters into Definitive 20-Year Gold Purchase Agreement with Mako Mining; Reaffirms Plans to Implement Gold Price-Linked Dividend and Declares Special Dividend of US$1 per Share",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/sailfish-enters-definitive-20-gold-223000436.html?.tsrc=rss",
+   "published": "2026-12-22T22:30:00.000Z",
+   "description": "Tortola, British Virgin Islands--(Newsfile Corp. - December 22, 2026) - Sailfish Royalty Corp. (TSXV: FISH) (OTCQB: SROYF) (the \"Company\" or \"Sailfish\") is pleased to announce that, further to its news releases dated September 14, 2026 and December 14, 2026, it has entered into a definitive gold purchase agreement dated December 22, 2026 (the \"Gold Purchase Agreement\") with Mako Mining Corp. (\"Mako\"), a non-arm's length party, pursuant to which Sailfish will purchase from Mako refined gold over.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Gold, Silver and Royalties: Tracking Three New US Mining Listings of 2026",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/gold-silver-royalties-tracking-three-223004063.html?.tsrc=rss",
+   "published": "2026-12-22T22:30:04.000Z",
+   "description": "Quick Read Three mining companies made their U.S. exchange debuts in 2026, giving investors different ways to gain exposure to precious metals: Versamet Royalties through mine revenue streams, Silver Bow Mining through exploration in Montana and Torex Resources through an...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Update: US Equity Indexes Fall as Semiconductor Manufacturers Slide After House Passes Chips Export Control Legislation",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-semiconductor-223624112.html?.tsrc=rss",
+   "published": "2026-12-22T22:36:24.000Z",
+   "description": "(Updates with index/price moves, macroeconomic data, and company/geopolitical news from the first pa",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+   "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "published": "2026-12-22T22:38:03.000Z",
+   "description": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/?.tsrc=rss",
+   "published": "2026-12-22T22:40:02.000Z",
+   "description": "Lawmakers tightened AI chip export controls while S&P Global cut the rating, leaving investors weighing China exposure, today, Dec. 22, 2026.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Riversgold expands Kalgoorlie gold footprint 15-fold with Black Panther acquisition",
+   "link": "https://www.proactiveinvestors.com/companies/news/1104003/riversgold-expands-kalgoorlie-gold-footprint-15-fold-with-black-panther-acquisition-1104003.html?.tsrc=rss",
+   "published": "2026-12-22T22:43:00.000Z",
+   "description": "Riversgold Ltd (ASX:RGL, OTC:RVSGF) has significantly expanded its exploration and development footprint at its flagship Kalgoorlie Gold Project in Western Australia, completing the strategic acquisition of the Black Panther Project and unlocking fresh opportunities for resource growth and mine...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Small Caps Watch: Small caps ease as Riversgold expands gold footprint and Krakatoa advances antimony project",
+   "link": "https://www.proactiveinvestors.com/companies/news/1104004/small-caps-watch-small-caps-ease-as-riversgold-expands-gold-footprint-and-krakatoa-advances-antimony-project-1104004.html?.tsrc=rss",
+   "published": "2026-12-22T22:53:00.000Z",
+   "description": "The S&P/ASX Small Ordinaries Index (ASX:XSO) slipped 6 points, or 0.19%, to 3,230.30 on Tuesday, easing after a recent run of gains. Despite the modest decline, the index has added 76.40 points, or 2.42%, over the past five trading sessions. Across the small-cap sector, companies continue...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Getchell Gold Corp. Announces Grant of 4 Million PSUs To CEO Richard Buzbuzian Aligning CEO's incentives with shareholder interests",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/getchell-gold-corp-announces-grant-230000134.html?.tsrc=rss",
+   "published": "2026-12-22T23:00:00.000Z",
+   "description": "Getchell Gold Corp. (\"Getchell\" or the \"Company\") (CSE: GTCH) (OTCQB: GGLDF) (FWB: GGA1) announces that further to the Company's news release dated October 29, 2026, the Company has granted an aggregate of 4,000,000 Performance Share Units (\"PSUs\") to new CEO Richard Buzbuzian, pursuant to the Company's Omnibus Equity Incentive Compensation Plan.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-rally-bitcoin-jumps-230422562.html?.tsrc=rss",
+   "published": "2026-12-22T23:04:22.000Z",
+   "description": "Investing.com -- Crypto-linked equities and digital asset treasury stocks climbed in after-hours trading Tuesday as Bitcoin rallied nearly 9% back over $49,000. The rebound followed the publication of new Anthropic research on GitHub examining how digital wallets can be engineered to withstand future quantum computing threats.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why Are Investors Paying A Premium For TKO Stock?",
+   "link": "https://www.trefis.com/stock/tko/articles/637540/why-are-investors-paying-a-premium-for-tko-stock/2026-12-22?.tsrc=rss",
+   "published": "2026-12-22T23:07:27.000Z",
+   "description": "TKO, the company behind UFC and WWE, trades at about 56 times its profit over the twelve months to September, against about 21 for the S&P 500. A price like that means buyers are paying today for profit TKO has not earned yet, because only about 5% of its sales turned into net profit over those months. So what are they paying for, and how much would the business have to grow to back it.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/crypto-market-today-dec-22-bitcoin-climbs-10-zcash-surges-nearly-20-as-anthropic-releases-new-crypto-security-research/?.tsrc=rss",
+   "published": "2026-12-22T23:09:29.000Z",
+   "description": "Cryptocurrency markets are rebounding sharply as fresh research on quantum-resistant blockchain security bolsters optimism about the industry's long-term outlook.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+   "link": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+   "published": "2026-12-22T23:12:44.000Z",
+   "description": "CNBC’s Jim Cramer identified five stock market “no-fly zones”: athleisure, gambling, discount retailers, data center builders and packaged food.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/?.tsrc=rss",
+   "published": "2026-12-22T23:14:02.000Z",
+   "description": "A sweeping crackdown on semiconductor exports to China is rattling Wall Street, raising fresh concerns about the growth outlook for some of the market's biggest technology companies.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock Market Today, Dec. 22: SpaceX Falls as Tech Stocks Sell Off Amid Starship's Historic Return",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-spacex-falls-as-tech-stocks-sell-off-amid-starship-s-historic-return/?.tsrc=rss",
+   "published": "2026-12-22T23:17:14.000Z",
+   "description": "On Dec. 22, 2026, shares of the space giant slipped alongside a broader tech sell-off as it completed a landmark Starship mission.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Mercury Systems officer Stuart Kupinsky sells $89,110 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/mercury-systems-officer-stuart-kupinsky-sells-89110-in-stock-93CH-5101505",
+   "published": "2026-12-22T23:30:49.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Jushi Holdings CFO buys $26,000 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/jushi-holdings-cfo-buys-26000-in-common-stock-93CH-5101506",
+   "published": "2026-12-22T23:30:51.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "KB Home Q4 2026 slides: earnings miss as margins compress sharply",
+   "link": "https://www.investing.com/news/company-news/kb-home-q4-2026-slides-earnings-miss-as-margins-compress-sharply-93CH-5101507",
+   "published": "2026-12-22T23:30:53.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Jushi Holdings CEO buys $175,708 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/jushi-holdings-ceo-buys-175708-in-common-stock-93CH-5101508",
+   "published": "2026-12-22T23:30:54.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Advanced Flower Capital increases credit facility to $50 million with TCGSL LLC",
+   "link": "https://www.investing.com/news/sec-filings/advanced-flower-capital-increases-credit-facility-to-50-million-with-tcgsl-llc-93CH-5101525",
+   "published": "2026-12-22T23:34:16.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "SS&C Technologies director sells $4.03 million in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/ssc-technologies-director-sells-403-million-in-common-stock-93CH-5101527",
+   "published": "2026-12-22T23:34:53.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Clover Health officer sells $54,300 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/clover-health-officer-sells-54300-in-common-stock-93CH-5101528",
+   "published": "2026-12-22T23:34:54.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Clover Health CFO sells $139,621 in stock to cover taxes",
+   "link": "https://www.investing.com/news/insider-trading-news/clover-health-cfo-sells-139621-in-stock-to-cover-taxes-93CH-5101529",
+   "published": "2026-12-22T23:34:58.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Anthropic publishes Claude’s notes on Bitcoin’s security",
+   "link": "https://www.thestreet.com/crypto/markets/anthropic-publishes-claudes-notes-on-bitcoins-security?.tsrc=rss",
+   "published": "2026-12-22T23:36:30.000Z",
+   "description": "The AI lab published a repo of rough working notes written by Claude, including one on a proposed Bitcoin cryptography overhaul.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Wingstop adds Monique Matheson to board, announces director retirement",
+   "link": "https://www.investing.com/news/sec-filings/wingstop-adds-monique-matheson-to-board-announces-director-retirement-93CH-5101534",
+   "published": "2026-12-22T23:38:21.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
+   "link": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+   "published": "2026-12-22T23:39:11.000Z",
+   "description": "Investors await fresh inflation data for clues on the Fed's interest rate path after renewed selling pressure in tech stocks",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Trump says, ’We’ll see’ when asked if he will sign AI chips export control bill",
+   "link": "https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530",
+   "published": "2026-12-22T23:42:39.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+   "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+   "published": "2026-12-22T23:45:21.000Z",
+   "description": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
   }
  ]
 }
