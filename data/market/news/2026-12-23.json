@@ -1073,12 +1073,39 @@
    "tier": "aggregator"
   },
   {
+   "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+   "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+   "published": "2026-12-23T12:00:01.000Z",
+   "description": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
    "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
    "link": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
    "published": "2026-12-23T12:00:07.000Z",
    "description": "Analysts expect greater supplies of crude but a continuing shortage of refining capacity",
    "source": "Financial Times (markets headlines)",
    "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+   "link": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
+   "published": "2026-12-23T13:15:02.000Z",
+   "description": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+   "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+   "published": "2026-12-23T13:51:38.000Z",
+   "description": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
    "tier": "major"
   },
   {
@@ -1100,6 +1127,15 @@
    "tier": "major"
   },
   {
+   "title": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
+   "link": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html",
+   "published": "2026-12-23T14:34:02.000Z",
+   "description": "\"It seems you can't erase the human urge to disengage and distract from soul-crushing work. Even for workers without souls,\" writes Ilana Gordon.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
    "title": "In tomorrow’s markets, what will abide?",
    "link": "https://www.ft.com/content/e440099a-16f9-41b9-9a6e-0eb152923891?syn-25a6b1a6=1",
    "published": "2026-12-23T14:34:42.000Z",
@@ -1115,6 +1151,33 @@
    "description": "Moderna&#x2019;s shares soared this year as the biotech company&#x2019;s personalized cancer vaccine moves closer to reality.",
    "source": "MarketWatch (top stories)",
    "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Earn 4% with this CD and take your money out whenever you want",
+   "link": "https://www.cnbc.com/select/marcus-no-penalty-cd/",
+   "published": "2026-12-23T14:46:28.000Z",
+   "description": "No-penalty CDs from Marcus by Goldman Sachs combine a healthy APY with a low deposit requirement and the freedom to access your money in an emergency.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Republicans are losing faith in the economy under Trump, surveys show",
+   "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+   "published": "2026-12-23T15:03:18.000Z",
+   "description": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "published": "2026-12-23T15:16:06.000Z",
+   "description": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
    "tier": "major"
   },
   {
@@ -1235,6 +1298,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+   "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "published": "2026-12-23T16:04:16.000Z",
+   "description": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
    "title": "Before the bell: It's been a hot minute since Bitcoin was this high",
    "link": "https://www.thestreet.com/crypto/markets/before-the-bell-its-been-a-hot-minute-since-bitcoin-was-this-high?.tsrc=rss",
    "published": "2026-12-23T16:07:05.000Z",
@@ -1242,6 +1314,15 @@
    "source": "Yahoo Finance (headlines)",
    "sourceId": "yahoo",
    "tier": "aggregator"
+  },
+  {
+   "title": "Toyota and Nissan reportedly in talks on engine cooperation",
+   "link": "https://www.cnbc.com/2026/12/23/toyota-and-nissan-reportedly-in-talks-on-engine-cooperation.html",
+   "published": "2026-12-23T16:07:23.000Z",
+   "description": "Toyota has approached Nissan about cooperating on engines and offered to supply it with hybrid technology, a person familiar with the matter told Reuters.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
   },
   {
    "title": "What Is Gilead Stock's Biggest Opportunity?",
@@ -1316,6 +1397,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+   "link": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+   "published": "2026-12-23T16:22:33.000Z",
+   "description": "Mike Khouw breaks down an options trade in Chewy.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
    "title": "&#x2018;Should I retire to become a babysitting grandma?&#x2019; was our most popular retirement question this year",
    "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
    "published": "2026-12-23T16:23:00.000Z",
@@ -1341,6 +1431,15 @@
    "source": "Investing.com (news)",
    "sourceId": "investing",
    "tier": "aggregator"
+  },
+  {
+   "title": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
+   "link": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
+   "published": "2026-12-23T16:30:04.000Z",
+   "description": "You could be earning more interest in a higher-yielding savings account, but sometimes switching banks or opening a new account may not be worth the hassle.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
   },
   {
    "title": "Monthly US PCE inflation slows in November, but price pressures remain elevated",
@@ -1424,6 +1523,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+   "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+   "published": "2026-12-23T16:40:33.000Z",
+   "description": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
    "title": "Exclusive-Venezuelan shipping tycoon Ruperti says his detention followed bid to recoup $610 million from PDVSA",
    "link": "https://www.investing.com/news/commodities-news/exclusivevenezuelan-shipping-tycoon-ruperti-says-his-detention-followed-bid-to-recoup-610-million-from-pdvsa-5102644",
    "published": "2026-12-23T16:42:33.000Z",
@@ -1442,12 +1550,426 @@
    "tier": "major"
   },
   {
+   "title": "Investors who lost faith in the bull this year paid the price",
+   "link": "https://www.cnbc.com/2026/12/23/-investors-who-lost-faith-in-the-bull-this-year-paid-the-price.html",
+   "published": "2026-12-23T16:44:27.000Z",
+   "description": "Investors who missed the S&P 500’s 10 best trading days this year would have suffered a 16% loss, according to a Fundstrat analysis.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
    "title": "Japan Post sells $1.18 million of Aflac stock",
    "link": "https://www.investing.com/news/insider-trading-news/japan-post-sells-118-million-of-aflac-stock-93CH-5102649",
    "published": "2026-12-23T16:45:52.000Z",
    "description": "",
    "source": "Investing.com (news)",
    "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+   "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "published": "2026-12-23T16:59:00.000Z",
+   "description": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington&#x2019;s move to restrict chip exports.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+   "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+   "published": "2026-12-23T17:10:38.000Z",
+   "description": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Software engineers are having an identity crisis: &#x2018;No one here is writing code anymore&#x2019;",
+   "link": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
+   "published": "2026-12-23T17:12:00.000Z",
+   "description": "Some software engineers dread babysitting AI agents all day. Others like the challenge of delving deeper into product design.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;Jarring&#x2019; new forecast shows Social Security&#x2019;s insolvency arriving even earlier in 2032, with deeper cuts",
+   "link": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
+   "published": "2026-12-23T17:17:00.000Z",
+   "description": "Benefits would be cut by 25%, or more than $500 a month, new forecast shows",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+   "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+   "published": "2026-12-23T17:36:00.000Z",
+   "description": "Investors are often guilty of the &#x2018;gambler&#x2019;s fallacy.&#x2019; But here&#x2019;s how the odds actually work.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "How AI helped us plan our 55th anniversary trip to Italy",
+   "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+   "published": "2026-12-23T17:44:00.000Z",
+   "description": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "We're scooping up more of this unloved consumer staples stock",
+   "link": "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html",
+   "published": "2026-12-23T17:47:23.000Z",
+   "description": "The risk/reward profile is highly favorable at current levels.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+   "published": "2026-12-23T17:48:13.000Z",
+   "description": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+   "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+   "published": "2026-12-23T17:54:37.000Z",
+   "description": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "As Trump signs farm bill into law, there&#x2019;s a boost in it for grocery stocks",
+   "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+   "published": "2026-12-23T18:08:00.000Z",
+   "description": "President Donald Trump is expected to sign the farm bill at an event at around 4 p.m. Eastern time today.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
+   "link": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
+   "published": "2026-12-23T18:09:00.000Z",
+   "description": "Wall Street is bullish on SpaceX following the space company's successful catch of two parts of one of its rockets, per several new analyst notes.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+   "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+   "published": "2026-12-23T18:14:15.000Z",
+   "description": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Anthropic&#x2019;s stock jumps 10% as analysts chart a path to more gains in 2027",
+   "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+   "published": "2026-12-23T18:16:00.000Z",
+   "description": "Anthropic&#x2019;s fiery rally puts a $2 trillion market cap back into view.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Mizuho names top healthcare REIT picks for 2027",
+   "link": "https://www.investing.com/news/stock-market-news/mizuho-names-top-healthcare-reit-picks-for-2027-5102728",
+   "published": "2026-12-23T18:16:48.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Wall Street, dollar higher after US inflation report",
+   "link": "https://www.investing.com/news/economy-news/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs-5101875",
+   "published": "2026-12-23T18:18:20.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Schwab neutral on stocks for 2027 as earnings growth slows, volatility persists",
+   "link": "https://www.investing.com/news/stock-market-news/schwab-neutral-on-stocks-for-2027-as-earnings-growth-slows-volatility-persists-5102729",
+   "published": "2026-12-23T18:18:50.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Azure Cloud Strength and AI Adoption Propel Microsoft (MSFT) to Top Portfolio Contributor",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/azure-cloud-strength-ai-adoption-181907259.html?.tsrc=rss",
+   "published": "2026-12-23T18:19:07.000Z",
+   "description": "Brown Brothers Harriman, an investment management firm, released its Q3 2026 institutional quarterly strategy update for the BBH U.S. Large Cap Equity – Core Select Institutional Strategy. The letter can be downloaded here. During the quarter, the Strategy generated a gross total return of 0.19%, compared to the S&P 500 Index’s 2.3% return. Year-to-date, the […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Dell Is Up 173% in 2026 but 41% Off Its High: Take Profits, or Buy More?",
+   "link": "https://www.tikr.com/blog/dell-is-up-173-in-2026-but-41-off-its-high-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-7qq8jvvg&.tsrc=rss",
+   "published": "2026-12-23T18:20:25.000Z",
+   "description": "Key TakeawaysDell stock is up 172. 9% this year but sits about 41% below its 52-week high after Nvidia said it would keep ownership of some AI systems.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stocks making the biggest moves midday: Hub Group, Disney, Anthropic, FTAI Aviation & more",
+   "link": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
+   "published": "2026-12-23T18:21:09.000Z",
+   "description": "Follow along as CNBC highlights the biggest moves of the day.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Industry-Leading Scale and Recommendation Engine Solidify Spotify’s (SPOT) Audio Dominance",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/industry-leading-scale-recommendation-engine-182114145.html?.tsrc=rss",
+   "published": "2026-12-23T18:21:14.000Z",
+   "description": "Brown Brothers Harriman, an investment management firm, released its Q3 2026 institutional quarterly strategy update for the BBH U.S. Large Cap Equity – Core Select Institutional Strategy. The letter can be downloaded here. During the quarter, the Strategy generated a gross total return of 0.19%, compared to the S&P 500 Index’s 2.3% return. Year-to-date, the […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Here’s What Strengthens Visa’s (V) Durable Competitive Position",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/strengthens-visa-v-durable-competitive-182253813.html?.tsrc=rss",
+   "published": "2026-12-23T18:22:53.000Z",
+   "description": "Brown Brothers Harriman, an investment management firm, released its Q3 2026 institutional quarterly strategy update for the BBH U.S. Large Cap Equity – Core Select Institutional Strategy. The letter can be downloaded here. During the quarter, the Strategy generated a gross total return of 0.19%, compared to the S&P 500 Index’s 2.3% return. Year-to-date, the […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "South America battles deadly floods as El Niño threatens more heavy rain",
+   "link": "https://www.investing.com/news/commodities-news/south-america-battles-deadly-floods-as-el-nino-threatens-more-heavy-rain-5102731",
+   "published": "2026-12-23T18:24:24.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "High Switching Costs and Decade-Long Product Lifespans Strengthen Texas Instruments’ (TXN) Long-Term Thesis",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/high-switching-costs-decade-long-182528258.html?.tsrc=rss",
+   "published": "2026-12-23T18:25:28.000Z",
+   "description": "Brown Brothers Harriman, an investment management firm, released its Q3 2026 institutional quarterly strategy update for the BBH U.S. Large Cap Equity – Core Select Institutional Strategy. The letter can be downloaded here. During the quarter, the Strategy generated a gross total return of 0.19%, compared to the S&P 500 Index’s 2.3% return. Year-to-date, the […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Applied Materials (AMAT): AI Spending Digestion Fears Pressure Chip Fabrication Equipment Manufacturers",
+   "link": "https://finance.yahoo.com/technology/articles/applied-materials-amat-ai-spending-182843772.html?.tsrc=rss",
+   "published": "2026-12-23T18:28:43.000Z",
+   "description": "Brown Brothers Harriman, an investment management firm, released its Q3 2026 institutional quarterly strategy update for the BBH U.S. Large Cap Equity – Core Select Institutional Strategy. The letter can be downloaded here. During the quarter, the Strategy generated a gross total return of 0.19%, compared to the S&P 500 Index’s 2.3% return. Year-to-date, the […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Sector Update: Energy",
+   "link": "https://finance.yahoo.com/energy/articles/sector-energy-182923363.html?.tsrc=rss",
+   "published": "2026-12-23T18:29:23.000Z",
+   "description": "Energy stocks edged higher Wednesday afternoon, with the NYSE Energy Sector Index and the State Stre",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Here’s What Fueled Apple’s (AAPL) Outperformance in Q3",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/fueled-apple-aapl-outperformance-q3-183100989.html?.tsrc=rss",
+   "published": "2026-12-23T18:31:00.000Z",
+   "description": "Brown Brothers Harriman, an investment management firm, released its Q3 2026 institutional quarterly strategy update for the BBH U.S. Large Cap Equity – Core Select Institutional Strategy. The letter can be downloaded here. During the quarter, the Strategy generated a gross total return of 0.19%, compared to the S&P 500 Index’s 2.3% return. Year-to-date, the […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Ziff Davis CEO sells $132,685 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/ziff-davis-ceo-sells-132685-in-company-stock-93CH-5102738",
+   "published": "2026-12-23T18:31:04.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "VYM Yields About 2.4%. This Invesco ETF Yields About 4.8%, Pays Monthly and Owns Only the S&P 500’s Calmest Dividend Stocks",
+   "link": "https://247wallst.com/investing/etf/2026/12/23/vym-yields-about-2-4-this-invesco-etf-yields-about-4-8-pays-monthly-and-owns-only-the-sp-500s-calmest-dividend-stocks/?.tsrc=rss",
+   "published": "2026-12-23T18:33:32.000Z",
+   "description": "A little-known ETF pays retirees every month and holds none of VYM's top names. But its calm, defensive portfolio carries a higher fee and a five-year performance gap that every income investor should see first.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The Fund Trimmed Midera Food Processing (MFP) to Make Room for Better Opportunities",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/fund-trimmed-midera-food-processing-183425275.html?.tsrc=rss",
+   "published": "2026-12-23T18:34:25.000Z",
+   "description": "Cooke & Bieler, an investment management firm, released its third-quarter investor letter for “Mid Cap Value Equity Strategy.” The letter can be downloaded here. U.S. equities delivered mixed returns as investors assessed tighter Federal Reserve policy, rising long-term interest rates, higher oil prices, and evolving opportunities and risks surrounding artificial intelligence. Value stocks outperformed growth […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "What Makes Asbury Automotive (ABG) an Investment Bet?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/makes-asbury-automotive-abg-investment-183544699.html?.tsrc=rss",
+   "published": "2026-12-23T18:35:44.000Z",
+   "description": "Cooke & Bieler, an investment management firm, released its third-quarter investor letter for “Mid Cap Value Equity Strategy.” The letter can be downloaded here. U.S. equities delivered mixed returns as investors assessed tighter Federal Reserve policy, rising long-term interest rates, higher oil prices, and evolving opportunities and risks surrounding artificial intelligence. Value stocks outperformed growth […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "2026’s Best Stock Returned 744%. These 3 Could Lead the Pack in 2027",
+   "link": "https://247wallst.com/investing/2026/12/23/2026s-best-stock-returned-744-these-3-could-lead-the-pack-in-2027/?.tsrc=rss",
+   "published": "2026-12-23T18:38:53.000Z",
+   "description": "Moderna crushed every other S&P 500 stock this year, and almost nobody saw it coming. We ranked three long shots on catalysts, cash, and upside, and the riskiest-looking name may not be the one to fear.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Doubts Over AI Capex Durability Pressured MKS (MKSI)",
+   "link": "https://finance.yahoo.com/technology/articles/doubts-over-ai-capex-durability-183957300.html?.tsrc=rss",
+   "published": "2026-12-23T18:39:57.000Z",
+   "description": "Cooke & Bieler, an investment management firm, released its third-quarter investor letter for “Mid Cap Value Equity Strategy.” The letter can be downloaded here. U.S. equities delivered mixed returns as investors assessed tighter Federal Reserve policy, rising long-term interest rates, higher oil prices, and evolving opportunities and risks surrounding artificial intelligence. Value stocks outperformed growth […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "What Is Driving Cerebras Stock?",
+   "link": "https://www.trefis.com/stock/cbrs/articles/638070/what-is-driving-cerebras-stock/2026-12-23?.tsrc=rss",
+   "published": "2026-12-23T18:40:08.000Z",
+   "description": "Cerebras Systems stock fell 9.5% on Tuesday, December 22, 2026, a session when the S&P 500 slipped 0.4%. The earnings calendar and S&P index releases showed nothing for the company from December 19 to December 22, and it filed nothing with the SEC on December 21 or 22. The drop came on a day when 31 of the 32 other semiconductor companies with a market value of $2 billion or more also fell.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "U.S. new home sales drop to more than four-year low in November",
+   "link": "https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html",
+   "published": "2026-12-23T18:42:14.000Z",
+   "description": "Sales of new U.S. single-family homes fell to their lowest level in more than four years in November as higher mortgage rates dampened demand.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Exclusive-Sports streamer DAZN explores sale, other options, sources say",
+   "link": "https://www.investing.com/news/stock-market-news/exclusivesports-streamer-dazn-explores-sale-other-options-sources-say-5102734",
+   "published": "2026-12-23T18:42:25.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Almonty Industries surges as Sangdong mine hits steady-state",
+   "link": "https://www.investing.com/news/stock-market-news/almonty-industries-surges-as-sangdong-mine-hits-steadystate-5102741",
+   "published": "2026-12-23T18:42:38.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "link": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036",
+   "published": "2026-12-23T18:42:43.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bank of Canada reached a clear consensus to cut interest rate to reduce inflation risk, deliberations show",
+   "link": "https://www.investing.com/news/economy-news/bank-of-canada-reached-a-clear-consensus-to-cut-interest-rate-to-reduce-inflation-risk-deliberations-show-5102742",
+   "published": "2026-12-23T18:42:59.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Here’s What Drove Occidental Petroleum’s (OXY) Outperformance",
+   "link": "https://finance.yahoo.com/energy/articles/drove-occidental-petroleum-oxy-outperformance-184332677.html?.tsrc=rss",
+   "published": "2026-12-23T18:43:32.000Z",
+   "description": "Cooke & Bieler, an investment management firm, released its third-quarter investor letter for “Mid Cap Value Equity Strategy.” The letter can be downloaded here. U.S. equities delivered mixed returns as investors assessed tighter Federal Reserve policy, rising long-term interest rates, higher oil prices, and evolving opportunities and risks surrounding artificial intelligence. Value stocks outperformed growth […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Update: US Equity Indexes Rise as Markets Weigh Cooling November Inflation Against China AI Trade Tensions",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-markets-184442178.html?.tsrc=rss",
+   "published": "2026-12-23T18:44:42.000Z",
+   "description": "(Updates with the latest financial information and oil prices, world markets update, and corporate s",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Scams are still big business: How to prevent fraud and put a wall around your assets",
+   "link": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
+   "published": "2026-12-23T18:47:00.000Z",
+   "description": "Protect yourself &#x2014; and your family members &#x2014; and limit any damage.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+   "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+   "published": "2026-12-23T18:50:01.000Z",
+   "description": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "The Williams Companies (WMB): Data Center Power Demand & LNG Export Expansion Anchor Maintained Position",
+   "link": "https://finance.yahoo.com/energy/articles/williams-companies-wmb-data-center-185148751.html?.tsrc=rss",
+   "published": "2026-12-23T18:51:48.000Z",
+   "description": "PGIM, an investment management company, released its “PGIM Jennison Energy Infrastructure Strategy” third-quarter 2026 investor letter. The letter can be downloaded here. Energy infrastructure equities faced slight Q3 2026 pressure from weaker natural gas prices, despite resilient fundamentals and favorable long-term demand. The Alerian Midstream Energy Select Index fell 2.6%, trailing the S&P 500’s 2.3% […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "INNIO N.V. (INIO): Position Divested Following Post-IPO Pullback",
+   "link": "https://finance.yahoo.com/energy/articles/innio-n-v-inio-position-185508170.html?.tsrc=rss",
+   "published": "2026-12-23T18:55:08.000Z",
+   "description": "PGIM, an investment management company, released its “PGIM Jennison Energy Infrastructure Strategy” third-quarter 2026 investor letter. The letter can be downloaded here. Energy infrastructure equities faced slight Q3 2026 pressure from weaker natural gas prices, despite resilient fundamentals and favorable long-term demand. The Alerian Midstream Energy Select Index fell 2.6%, trailing the S&P 500’s 2.3% […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Rising Power Demand and Pipeline Expansion Fuel DT Midstream (DTM) Growth Outlook",
+   "link": "https://finance.yahoo.com/energy/articles/rising-power-demand-pipeline-expansion-185727834.html?.tsrc=rss",
+   "published": "2026-12-23T18:57:27.000Z",
+   "description": "PGIM, an investment management company, released its “PGIM Jennison Energy Infrastructure Strategy” third-quarter 2026 investor letter. The letter can be downloaded here. Energy infrastructure equities faced slight Q3 2026 pressure from weaker natural gas prices, despite resilient fundamentals and favorable long-term demand. The Alerian Midstream Energy Select Index fell 2.6%, trailing the S&P 500’s 2.3% […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
    "tier": "aggregator"
   }
  ]
