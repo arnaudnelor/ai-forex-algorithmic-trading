@@ -2538,6 +2538,24 @@
    "source": "CNBC (top news)",
    "sourceId": "cnbc_top",
    "tier": "major"
+  },
+  {
+   "title": "Cramer's lightning round: Buy IBM",
+   "link": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
+   "published": "2026-12-22T23:55:01.000Z",
+   "description": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+   "published": "2026-12-22T23:56:51.000Z",
+   "description": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
   }
  ]
 }
