@@ -1,4 +1,12 @@
 {
- "generated_at": "2026-12-23T11:30:14.104Z",
- "alerts": []
+ "generated_at": "2026-12-23T16:53:50.232Z",
+ "alerts": [
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
+   "instruments": []
+  }
+ ]
 }

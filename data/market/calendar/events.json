@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:30:14.104Z",
+ "updated": "2026-12-23T16:53:50.232Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
@@ -4356,6 +4356,17 @@
    "impact": "low",
    "forecast": "0.3%",
    "previous": "0.3%",
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "currency": "USD",
+   "country": "United States",
+   "title": "Unemployment Claims",
+   "impact": "low",
+   "forecast": "190K",
+   "previous": "181K",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
   },
