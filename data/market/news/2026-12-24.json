@@ -315,6 +315,339 @@
    "source": "Yahoo Finance (headlines)",
    "sourceId": "yahoo",
    "tier": "aggregator"
+  },
+  {
+   "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-mixed-u-spending-040802181.html?.tsrc=rss",
+   "published": "2026-12-24T04:08:02.000Z",
+   "description": "Investing.com -- Gold prices advanced on Thursday, extending their recovery as the U.S. dollar retreated, while investors assessed stronger U.S. consumer spending and fresh inflation data for clues on the Federal Reserve’s interest-rate trajectory.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Her Mother Bought 20 Gold Coins for About $14,250 as Stocks Crashed in 2008 and Hid Them in the Freezer. Her 67-Year-Old Daughter Found Them Worth About $73,000, and the Gain From Her Lifetime Will Never Be Taxed",
+   "link": "https://247wallst.com/personal-finance/2026/12/23/her-mother-bought-20-gold-coins-for-about-14250-as-stocks-crashed-in-2008-and-hid-them-in-the-freezer-her-67-year-old-daughter-found-them-worth-about-73000-and-the-gain-from-her-lifetime-will-ne/?.tsrc=rss",
+   "published": "2026-12-24T04:26:00.000Z",
+   "description": "A 67-year-old found 20 American Gold Eagles her late mother bought in October 2008 and kept wrapped in foil in the freezer. As of the Dec. 18, 2026 close, they were worth about $73,153.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Boroo Closes Acquisition of Victoria Gold Corp.",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html?.tsrc=rss",
+   "published": "2026-12-24T04:44:00.000Z",
+   "description": "Boroo Pte. Ltd. (\"Boroo\" or the \"Company\") is pleased to announce that it has completed its previously announced acquisition of Victoria Gold Corp. (\"Victoria\") (the \"Transaction\"). Pursuant to the subscription agreement with PricewaterhouseCoopers Inc., as the Court-appointed receiver and manager of Victoria (the \"Receiver\"), approved by an order of the Ontario Superior Court of Justice (Commercial List), Boroo's wholly-owned subsidiary, Gatsuurt Mining Inc. (\"Gatsuurt\"), is now the sole shareh",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The SpaceX moonshot | FT Film",
+   "link": "https://www.ft.com/video/8292ff92-5ed6-4f0d-8a86-1b91a4e5c805?syn-25a6b1a6=1",
+   "published": "2026-12-24T05:00:00.000Z",
+   "description": "SpaceX's $1.8tn IPO: can Musk deliver?",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "An FT podcast pick: Try Unhedged",
+   "link": "https://www.ft.com/content/77325e2e-033b-458b-ad79-7ecd30fbbc9c?syn-25a6b1a6=1",
+   "published": "2026-12-24T05:00:00.000Z",
+   "description": "The Unhedged 2026 year-end quiz",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "This year’s stock market winners are…",
+   "link": "https://www.ft.com/content/ebb771af-1c4e-44e7-b165-633d298b05dd?syn-25a6b1a6=1",
+   "published": "2026-12-24T05:00:00.000Z",
+   "description": "We wrap up 2026 by looking at the stocks that thrived and the stocks that dived",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+   "link": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+   "published": "2026-12-24T05:00:18.000Z",
+   "description": "Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Trump family crypto ventures hard hit in digital assets slump",
+   "link": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
+   "published": "2026-12-24T05:00:18.000Z",
+   "description": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "UK imports of prefabricated Chinese steel more than doubled in 2026",
+   "link": "https://www.ft.com/content/3e01818c-77a3-499f-b30b-a23d62842be0?syn-25a6b1a6=1",
+   "published": "2026-12-24T05:00:27.000Z",
+   "description": "Influx of cheap products poses existential threat to domestic industry despite introduction of trade defences",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "The SpaceX moonshot | FT Film",
+   "link": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1",
+   "published": "2026-12-24T05:01:35.000Z",
+   "description": "SpaceX’s $1.8tn IPO: can Musk deliver?",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
+   "link": "https://www.fool.com/investing/2026/12/24/sp-500-growth-index-changed-its-rules-heres-what-means-for-millions-of-investors/?.tsrc=rss",
+   "published": "2026-12-24T05:37:48.000Z",
+   "description": "The rules that pick the stocks in your growth fund are not necessarily the ones that built its track record. That matters when you compare funds.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Ryan Detrick Says Don’t Bet Against Santa — But A Fourth Failed Rally Could Spell Trouble For Stocks In 2027",
+   "link": "https://stocktwits.com/news-articles/markets/equity/santa-claus-rally-ryan-detrick-sp500-2027-outlook/cNdkS89Ra7l?.tsrc=rss",
+   "published": "2026-12-24T05:43:55.000Z",
+   "description": "Carson Group’s Ryan Detrick said in Episode 220 of the Facts vs Feelings podcast that the S&P 500 index may end in high single digits or even hit double-digit gains due to a Santa Claus rally.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+   "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+   "published": "2026-12-24T06:00:02.000Z",
+   "description": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "The Stock Market Did Something This Fall That Only 8 Other Years Out of 76 Can Match. History Says How December Usually Ends.",
+   "link": "https://www.fool.com/investing/2026/12/24/the-stock-market-did-something-this-fall-that-only-8-other-years-out-of-76-can-match-history-says-how-december-usually-ends/?.tsrc=rss",
+   "published": "2026-12-24T06:01:02.000Z",
+   "description": "Going back to 1950, the S&P 500 has a perfect record in December after an autumn like this one. The index is on pace to keep it intact, but it isn't a sure thing.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin’s Santa Rally Faces A Hurdle – Coinbase Premium Turns Negative Again As Traders Dump At A Loss",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-santa-rally-2026-coinbase-premium-us-demand/cNdkk94Ra7m?.tsrc=rss",
+   "published": "2026-12-24T06:05:49.000Z",
+   "description": "Bitcoin is trading at a discount on Coinbase relative to Binance, indicating continued selling pressure from U.S.-based investors, according to CryptoQuant data.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Carlsberg and Pernod chase growth in India with stock market listings",
+   "link": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
+   "published": "2026-12-24T06:07:06.000Z",
+   "description": "Shares in Danish brewer’s local unit soar on their debut in Mumbai after near-$400mn IPO",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+   "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+   "published": "2026-12-24T06:07:43.000Z",
+   "description": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "published": "2026-12-24T06:41:17.000Z",
+   "description": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+   "source": "CNBC (markets)",
+   "sourceId": "cnbc_mkts",
+   "tier": "major"
+  },
+  {
+   "title": "Bitcoin holds near $47,600 as quantum-security push expands to banks",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-near-47-600-064129909.html?.tsrc=rss",
+   "published": "2026-12-24T06:41:29.000Z",
+   "description": "Investing.com -- Bitcoin held near $47,600 during Thursday’s Asian session after retreating from a rally above $49,000 earlier in the week, as Anthropic’s research into quantum-resistant cryptography helped ease concerns over blockchain security, while a fresh push by U.S. lawmakers put pressure on traditional financial institutions to prepare for similar threats.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+   "published": "2026-12-24T07:00:00.000Z",
+   "description": "",
+   "source": "European Central Bank (press)",
+   "sourceId": "ecb",
+   "tier": "official"
+  },
+  {
+   "title": "Metals One to take full control of Lions Bay in £6.5m share deal",
+   "link": "https://www.proactiveinvestors.com/companies/news/1104067/metals-one-to-take-full-control-of-lions-bay-in-6-5m-share-deal-1104067.html?.tsrc=rss",
+   "published": "2026-12-24T07:16:00.000Z",
+   "description": "Metals One PLC (AIM:MET1, OTCQB:MTOPF) has agreed to buy the rest of Lions Bay Resources for up to £6.5 million in shares, with half held back until a South African gold mine changes hands. The AIM-listed gold and uranium investor will issue 250 million shares at 1.3p each when the deal...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Worldcoin Rallies, Outpaces Bitcoin — Sam Altman’s 5 Principles For A New US AI Safety Agency And Eightco’s Massive WLD Bet Draw Attention",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/why-is-worldcoin-rising-wld-eightco-sam-altman/cNdkZB9Ra7Y?.tsrc=rss",
+   "published": "2026-12-24T07:20:25.000Z",
+   "description": "OpenAI has \"substantially slowed\" its capability improvements to focus on safety and security, CEO Sam Altman said.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "’Seemingly impossible’: William Blair bullish on SpaceX after Starship milestone",
+   "link": "https://www.investing.com/news/stock-market-news/seemingly-impossible-william-blair-bullish-on-spacex-after-starship-milestone-5103697",
+   "published": "2026-12-24T07:58:18.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Earnings call transcript: Ajax Engineering shares rise on Virya deal in Q3 2027",
+   "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-ajax-engineering-shares-rise-on-virya-deal-in-q3-2027-93CH-5103698",
+   "published": "2026-12-24T07:59:55.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Coinbase Just Erased $720 Billion From Its Stablecoin Forecast. Can Bitcoin Cope?",
+   "link": "https://beincrypto.com/coinbase-stablecoin-forecast-cut-bitcoin-demand/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-24T08:00:00.000Z",
+   "description": "Coinbase cut its 2028 stablecoin forecast by $720 billion, which could leave Bitcoin with less buying power.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+   "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "published": "2026-12-24T08:03:00.000Z",
+   "description": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington&#x2019;s move to restrict chip exports.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It)",
+   "link": "https://www.fool.com/investing/2026/12/24/prediction-the-s-and-p-500-will-end-2027-at-this-level-hint-ai-stocks-decide-it/?.tsrc=rss",
+   "published": "2026-12-24T08:05:01.000Z",
+   "description": "Which Wall Street firm nailed its prediction for 2026?",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why Is Intercontinental Exchange (ICE) Accepting USDC As Futures Margin?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/why-intercontinental-exchange-ice-accepting-080946483.html?.tsrc=rss",
+   "published": "2026-12-24T08:09:46.000Z",
+   "description": "Intercontinental Exchange (NYSE:ICE) will allow USD Coin (USDC) as eligible margin for crypto futures at ICE Futures U.S. The change applies to certain bitcoin and ether futures contracts listed on ICE Futures U.S., using Circle’s dollar-pegged stablecoin. ICE will hold USDC for margin purposes through regulated custodial arrangements, aligning the setup with existing futures collateral frameworks. Accepting USDC as futures margin at ICE Futures U.S. is only one piece of what is changing for...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Exclusive-Sports streamer DAZN explores sale, other options, sources say",
+   "link": "https://www.investing.com/news/stock-market-news/exclusivesports-streamer-dazn-explores-sale-other-options-sources-say-5102734",
+   "published": "2026-12-24T08:12:20.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bridgeline Digital earnings missed by $0.02, revenue fell short of estimates",
+   "link": "https://www.investing.com/news/earnings/bridgeline-digital-earnings-missed-by-002-revenue-fell-short-of-estimates-5103701",
+   "published": "2026-12-24T08:13:56.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally",
+   "link": "https://www.investing.com/news/stock-market-news/european-shares-inch-towards--1month-highs-as-uschina-truce-fuels-6day-rally-5103670",
+   "published": "2026-12-24T08:16:52.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Imperial Brands ‘minded to recommend’ fifth Altria, Japan Tobacco bid; shares jump",
+   "link": "https://www.investing.com/news/stock-market-news/imperial-brands-minded-to-recommend-fifth-altria-japan-tobacco-bid-shares-jump-5103700",
+   "published": "2026-12-24T08:18:07.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+   "link": "https://www.investing.com/news/stock-market-news/megaspeed-international-to-be-charged-in-singapore-court-on-monday-5103662",
+   "published": "2026-12-24T08:18:19.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Should You Buy Bonds in 2027? Here Are 3 Reasons to Think About It.",
+   "link": "https://www.fool.com/investing/2026/12/24/should-you-buy-bonds-in-2027-here-are-3-reasons-to-think-about-it/?.tsrc=rss",
+   "published": "2026-12-24T08:20:02.000Z",
+   "description": "Sometimes in investing, “boring” is better. Bonds might even outperform stocks in 2027.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "British stocks rise in Christmas Eve half-day trade in 6th session of gains",
+   "link": "https://www.investing.com/news/stock-market-news/british-stocks-rise-in-christmas-eve-halfday-trade-in-6th-session-of-gains-5103678",
+   "published": "2026-12-24T08:20:37.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "European shares gain on US-China trade truce optimism, lower oil",
+   "link": "https://www.investing.com/news/stock-market-news/european-shares-gain-on-uschina-trade-truce-optimism-lower-oil-5103704",
+   "published": "2026-12-24T08:36:22.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Asian currencies mixed as yuan, ringgit gain; dollar holds near 21-month high",
+   "link": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
+   "published": "2026-12-24T08:38:51.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
   }
  ]
 }

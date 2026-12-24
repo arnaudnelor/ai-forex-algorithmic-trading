@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:44:41.244Z",
+ "updated": "2026-12-24T08:53:42.145Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
@@ -4437,6 +4437,17 @@
    "source": "Forex Factory weekly calendar (faireconomy.media)"
   },
   {
+   "date": "2026-12-24T03:44:00.000Z",
+   "currency": "JPY",
+   "country": "Japan",
+   "title": "BOJ Gov Ueda Speaks",
+   "impact": "high",
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
    "date": "2026-12-24T04:35:00.000Z",
    "currency": "JPY",
    "country": "Japan",
@@ -4565,6 +4576,17 @@
    "impact": "holiday",
    "forecast": null,
    "previous": null,
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
+   "date": "2026-12-25T07:02:00.000Z",
+   "currency": "CNY",
+   "country": "China",
+   "title": "Foreign Direct Investment ytd/y",
+   "impact": "low",
+   "forecast": null,
+   "previous": "-2.4%",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
   },
