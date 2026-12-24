@@ -1,6 +1,17 @@
 {
- "generated_at": "2026-12-24T08:53:42.145Z",
+ "generated_at": "2026-12-24T10:58:40.829Z",
  "alerts": [
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Bitcoin Faces $10,000 Make-or-Break Move as Analyst Flags Critical Price Levels — Crypto Bettors Wager on BTC’s Fate",
+   "detail": "Yahoo Finance (headlines) · https://www.benzinga.com/markets/prediction-markets/26/12/64426649/bitcoin-faces-10000-make-or-break-move-as-analyst-flags-critical-price-levels-crypto-bettors-wager-on-btcs-fate?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "instruments": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ]
+  },
   {
    "kind": "central_bank",
    "severity": "warning",
