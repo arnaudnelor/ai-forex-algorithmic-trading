@@ -1,15 +1,49 @@
 {
- "generated_at": "2026-12-24T10:58:40.829Z",
+ "generated_at": "2026-12-24T17:17:27.565Z",
  "alerts": [
   {
    "kind": "news",
    "severity": "critical",
-   "title": "Bitcoin Faces $10,000 Make-or-Break Move as Analyst Flags Critical Price Levels — Crypto Bettors Wager on BTC’s Fate",
-   "detail": "Yahoo Finance (headlines) · https://www.benzinga.com/markets/prediction-markets/26/12/64426649/bitcoin-faces-10000-make-or-break-move-as-analyst-flags-critical-price-levels-crypto-bettors-wager-on-btcs-fate?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+   "instruments": [
+    "IDX_GSPC",
+    "IDX_NDX",
+    "IDX_DJI",
+    "ES",
+    "NQ"
+   ]
+  },
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Before the bell: Crypto turns green just in time for Christmas",
+   "detail": "Yahoo Finance (headlines) · https://www.thestreet.com/crypto/markets/before-the-bell-crypto-turns-green-just-in-time-for-christmas?.tsrc=rss",
    "instruments": [
     "BTC",
     "ETH",
-    "SOL"
+    "SOL",
+    "IDX_GSPC",
+    "IDX_NDX",
+    "IDX_DJI",
+    "ES",
+    "NQ"
+   ]
+  },
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Is It Too Early To Buy Sandisk Stock?",
+   "detail": "Yahoo Finance (headlines) · https://www.trefis.com/stock/sndk/articles/638437/is-it-too-early-to-buy-sandisk-stock/2026-12-24?.tsrc=rss",
+   "instruments": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "TSM",
+    "ASML",
+    "QCOM",
+    "MU",
+    "INTC"
    ]
   },
   {
@@ -17,13 +51,6 @@
    "severity": "warning",
    "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
    "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-   "instruments": []
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
-   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
    "instruments": []
   }
  ]
