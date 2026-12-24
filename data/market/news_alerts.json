@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:17:27.565Z",
+ "generated_at": "2026-12-24T17:57:07.250Z",
  "alerts": [
   {
    "kind": "news",
@@ -12,38 +12,6 @@
     "IDX_DJI",
     "ES",
     "NQ"
-   ]
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Before the bell: Crypto turns green just in time for Christmas",
-   "detail": "Yahoo Finance (headlines) · https://www.thestreet.com/crypto/markets/before-the-bell-crypto-turns-green-just-in-time-for-christmas?.tsrc=rss",
-   "instruments": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "IDX_GSPC",
-    "IDX_NDX",
-    "IDX_DJI",
-    "ES",
-    "NQ"
-   ]
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Is It Too Early To Buy Sandisk Stock?",
-   "detail": "Yahoo Finance (headlines) · https://www.trefis.com/stock/sndk/articles/638437/is-it-too-early-to-buy-sandisk-stock/2026-12-24?.tsrc=rss",
-   "instruments": [
-    "NVDA",
-    "AMD",
-    "AVGO",
-    "TSM",
-    "ASML",
-    "QCOM",
-    "MU",
-    "INTC"
    ]
   },
   {
