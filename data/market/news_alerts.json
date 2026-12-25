@@ -1,18 +1,4 @@
 {
- "generated_at": "2026-12-25T13:50:31.592Z",
- "alerts": [
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
-   "instruments": [
-    "IDX_GSPC",
-    "IDX_NDX",
-    "IDX_DJI",
-    "ES",
-    "NQ"
-   ]
-  }
- ]
+ "generated_at": "2026-12-25T16:53:41.796Z",
+ "alerts": []
 }
