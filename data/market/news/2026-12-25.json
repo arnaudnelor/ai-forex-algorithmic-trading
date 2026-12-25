@@ -1026,6 +1026,69 @@
    "source": "Yahoo Finance (headlines)",
    "sourceId": "yahoo",
    "tier": "aggregator"
+  },
+  {
+   "title": "Two-Thirds of US Crypto ETFs Earn Too Little to Break Even",
+   "link": "https://www.cryptoprowl.com/releases/two-thirds-of-us-crypto-etfs-earn-too-little-to-break-even-8542?.tsrc=rss",
+   "published": "2026-12-25T19:37:00.000Z",
+   "description": "Wall Street’s push to turn almost every crypto into an exchange-traded fund (ETF) has created a crowded market, with mo...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
+   "link": "https://www.fool.com/investing/2026/12/25/warren-buffett-said-this-is-the-best-investment-for-most-people-and-it-could-turn-usd500-per-month-into-usd1-7-million/?.tsrc=rss",
+   "published": "2026-12-25T19:50:02.000Z",
+   "description": "Buffett believed that most people shouldn’t pick stocks as he did. Instead, try a low-cost index fund like this one.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
+   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "published": "2026-12-25T20:12:00.000Z",
+   "description": "&#x201c;Her employer does not offer any retirement plan.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "published": "2026-12-25T20:30:00.000Z",
+   "description": "The National Security Agency warned that AI&#x2019;s ability to improve itself could overwhelm current security defenses.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+   "link": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
+   "published": "2026-12-25T20:36:17.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Coinbase says bug led to theft of small amount of corporate cash",
+   "link": "https://www.investing.com/news/company-news/coinbase-says-bug-led-to-theft-of-small-amount-of-corporate-cash-5104119",
+   "published": "2026-12-25T21:16:09.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
+   "link": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
+   "published": "2026-12-25T21:20:03.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
   }
  ]
 }
