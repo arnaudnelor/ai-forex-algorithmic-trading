@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:03:56.576Z",
+ "generated_at": "2026-12-25T08:10:10.532Z",
  "alerts": [
   {
    "kind": "news",
@@ -13,13 +13,6 @@
     "ES",
     "NQ"
    ]
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-   "detail": "European Central Bank (press) · https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-   "instruments": []
   }
  ]
 }

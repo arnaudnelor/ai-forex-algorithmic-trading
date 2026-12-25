@@ -288,6 +288,60 @@
    "source": "CNBC (top news)",
    "sourceId": "cnbc_top",
    "tier": "major"
+  },
+  {
+   "title": "China plans higher fiscal spending in 2027 to support economic growth",
+   "link": "https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069",
+   "published": "2026-12-25T06:18:36.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Japan stocks lower at close of trade; Nikkei 225 down 0.59%",
+   "link": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070",
+   "published": "2026-12-25T07:05:04.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin Is About to Do Something It Has Never Done. Can 2027 Fix It?",
+   "link": "https://beincrypto.com/bitcoin-price-breaking-yearly-pattern/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-25T07:07:27.000Z",
+   "description": "Bitcoin is on track for its first two losing years in a row. Rate hikes and weak demand cloud a 2027 rebound.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Newmont (NEM) Could Be 63% Overvalued On Gold Price Rebound And Margin Debate",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/newmont-nem-could-63-overvalued-070908295.html?.tsrc=rss",
+   "published": "2026-12-25T07:09:08.000Z",
+   "description": "Newmont (NEM) has been back in focus after gold prices bounced off recent lows, lifting the stock while investors recheck record operating margins, cost guidance and mixed signals from research providers. Over the past month, Newmont has logged a 30 day share price return of 9.0%, recovering some ground after a 90 day share price decline of 10.5% as gold rebounded and investors reacted to record operating margins, mixed research signals and upcoming full year results. Over a longer window,...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
+   "published": "2026-12-25T07:33:18.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-nears-50k-crypto-extends-080318114.html?.tsrc=rss",
+   "published": "2026-12-25T08:03:18.000Z",
+   "description": "Investing.com-- Bitcoin rose on Friday, extending a rebound from earlier this week as broader gains in risk-driven assets helped spur gains in cryptocurrencies.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
   }
  ]
 }
