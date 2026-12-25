@@ -342,6 +342,285 @@
    "source": "Yahoo Finance (headlines)",
    "sourceId": "yahoo",
    "tier": "aggregator"
+  },
+  {
+   "title": "Johnny Depp&#x2019;s property portfolio: From L.A. and the Bahamas to a French estate",
+   "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
+   "published": "2026-12-25T10:05:00.000Z",
+   "description": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "China Merchants Bank says leaked data claim is fake- Caixin Global Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/china-merchants-bank-says-leaked-data-claim-is-fake-caixin-global---investingcom-5104079",
+   "published": "2026-12-25T10:18:56.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "South Korea customs says suspected AI hack leaked personal data",
+   "link": "https://www.investing.com/news/economy-news/south-korea-customs-says-suspected-ai-hack-leaked-personal-data-5104080",
+   "published": "2026-12-25T10:49:52.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin crashed, but these 3 crypto projects made billions",
+   "link": "https://www.thestreet.com/crypto/markets/bitcoin-crashed-but-these-3-crypto-projects-made-billions?.tsrc=rss",
+   "published": "2026-12-25T11:00:00.000Z",
+   "description": "Cryptocurrencies crashed in 2026, but the companies behind digital dollars kept making money.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "InvestingPro’s Fair Value flagged TOP Financial’s 56% plunge one month early",
+   "link": "https://www.investing.com/news/investment-ideas/investingpros-fair-value-flagged-top-financials-56-plunge-one-month-early-93CH-5104081",
+   "published": "2026-12-25T11:02:10.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Fulgent Genetics surged 64% after InvestingPro flagged it as undervalued",
+   "link": "https://www.investing.com/news/investment-ideas/fulgent-genetics-surged-64-after-investingpro-flagged-it-as-undervalued-93CH-5104082",
+   "published": "2026-12-25T11:09:27.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
+   "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217?.tsrc=rss",
+   "published": "2026-12-25T11:11:01.000Z",
+   "description": "Apple was the best-performing asset examined, while Ethereum produced the largest loss.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Uzbek president promises banking privatisations and IPOs in 2027",
+   "link": "https://www.investing.com/news/stock-market-news/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-5104083",
+   "published": "2026-12-25T11:12:39.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "China’s central bank vows to maintain financial market stability",
+   "link": "https://www.investing.com/news/economy-news/chinas-central-bank-vows-to-maintain-financial-market-stability-5104084",
+   "published": "2026-12-25T11:13:11.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion",
+   "link": "https://investorshub.advfn.com/market-news/article/42228/oil-majors-face-growing-investor-interest-in-new-projects-as-combined-cash-holdings-reach-138-6-billion?.tsrc=rss",
+   "published": "2026-12-25T11:14:00.000Z",
+   "description": "The world’s five largest integrated oil companies are facing increased investor interest in expanding oil and gas production and refining capacity after higher energy prices supported profit growth, debt reduction and shareholder distributions. ExxonMobil (NYSE:XOM), Shell (LSE:SHEL), Chevron (NYSE:CVX), BP (LSE:BP.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
+   "link": "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
+   "published": "2026-12-25T11:18:20.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Starknet (STRK) Jumps 18% on Christmas, Beating Every Other Top 100 Coin",
+   "link": "https://beincrypto.com/starknet-price-rally-bitcoin-miners-vote/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-25T11:19:51.000Z",
+   "description": "Starknet token leads Christmas Day's top crypto gainers as STRK holders vote on a plan to pay Bitcoin miners.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "CleanSpark (CLSK) Joins the Santa Claus Rally. Is More Upside Ahead?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-clsk-joins-santa-claus-112826461.html?.tsrc=rss",
+   "published": "2026-12-25T11:28:26.000Z",
+   "description": "CleanSpark Inc. (NASDAQ:CLSK) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. CleanSpark rallied for a second day on Thursday, jumping 6.44 percent to close at $5.29 apiece, mirroring a Santa Claus rally in both the equities and crypto markets. Santa Claus rally is a term mainly used in the […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "published": "2026-12-25T11:30:00.000Z",
+   "description": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Strategy Inc. (MSTR) Stock Gets a Festive Lift. Here’s What’s Happening",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-inc-mstr-stock-gets-113128463.html?.tsrc=rss",
+   "published": "2026-12-25T11:31:28.000Z",
+   "description": "Strategy Inc. (NASDAQ:MSTR) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. Strategy Inc. (NASDAQ:MSTR) grew its share price by 7.31 percent on Thursday to finish at $65.90 as investors gobbled up its shares following Bitcoin’s surge to the $49,000 level. The climb was particularly influenced by what the markets […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-rally-sends-iren-114137410.html?.tsrc=rss",
+   "published": "2026-12-25T11:41:37.000Z",
+   "description": "IREN Ltd. (NASDAQ:IREN) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. IREN Ltd. climbed by 8.62 percent on Thursday to finish at $13.74 apiece, amid a Santa Claus rally in both the equities and the cryptocurrency markets, further supported by renewed AI optimism. Santa Claus rally is a term […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Galaxy Digital (GLXY) Rallies Into Year-End. Here’s What’s Driving the Gains",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/galaxy-digital-glxy-rallies-end-114428735.html?.tsrc=rss",
+   "published": "2026-12-25T11:44:28.000Z",
+   "description": "Galaxy Digital (NASDAQ:GLXY) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. Galaxy Digital saw its share price climb by 8.85 percent on Thursday to finish at $10.70 apiece, primarily driven by a Santa Claus rally coupled with Bitcoin’s surge to the $49,000 level. The stock rallied alongside Bitcoin mining […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin’s Biggest Mystery: Could Satoshi Nakamoto’s $50 Billion Fortune Wake Up in 2027? Blockstream CEO Adam Back It Might",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-biggest-mystery-could-satoshi-114504418.html?.tsrc=rss",
+   "published": "2026-12-25T11:45:04.000Z",
+   "description": "Quick Read Blockstream CEO Adam Back says Satoshi Nakamoto could eventually move an estimated 1.1 million BTC, worth roughly $50 billion, potentially bringing the Bitcoin creator’s long-dormant fortune back into focus. A move could have major implications for Bitcoin markets,...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+   "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+   "published": "2026-12-25T12:00:01.000Z",
+   "description": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "AI’s Build-Out Reaches “at Least 60% of the S&P 500,” per Steve Eisman. Index Holders Own the AI Trade Regardless",
+   "link": "https://www.tikr.com/blog/ais-build-out-reaches-at-least-60-of-the-sp-500-per-steve-eisman-index-holders-own-the-ai-trade-regardless?ref=yahoofinance&tlnk=yf-261225-wj398vc8&.tsrc=rss",
+   "published": "2026-12-25T12:06:23.000Z",
+   "description": "Key TakeawaysSteve Eisman counts at least 60% of the S&P 500 as tied to AI once power, industrial and financial companies join tech giants like Alphabet, Meta and Amazon. An S&P 500 fund can’t diversify away from that, so its holders own the AI trade whether they chose it or not.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Tech Tops 40% of the Market, Craig Johnson Says. That’s “Only Happened One Other Time.” Nvidia and Apple Should Worry",
+   "link": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc&.tsrc=rss",
+   "published": "2026-12-25T12:07:05.000Z",
+   "description": "Key TakeawaysPiper Sandler’s Craig Johnson said tech has grown to more than 40% of the investable US market, a level he says it has reached only once before, in 2000. That concentration is a real risk for index holders, and the risk is biggest for Apple.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas",
+   "link": "https://www.ccn.com/news/crypto/1000-bitcoin-ethereum-xrp-worth-next-christmas/?.tsrc=rss",
+   "published": "2026-12-25T12:07:16.000Z",
+   "description": "A hypothetical $1,000 XRP purchase would grow to $1,839 in ChatGPT’s central scenario by Christmas 2027. Ethereum finishes second at $1,590, ahead of Bitcoin at…",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Gold And A Softer Dollar Make These 3 Funds A Stranger Match Than You Think",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/gold-softer-dollar-3-funds-120912193.html?.tsrc=rss",
+   "published": "2026-12-25T12:09:12.000Z",
+   "description": "How can three funds tied to metals and miners react so differently when gold prices move, and how do you avoid owning the one that does not fit what you had in mind? As gold rises alongside a softer US dollar and investors weigh the chance of further Federal Reserve rate hikes, revenue per ounce can shift for miners selling unhedged output. That change filters directly into businesses inside Global X Copper Miners ETF (COPX), Global X Silver Miners ETF (SIL) and Global X Lithium & Battery...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher",
+   "link": "https://www.fool.com/investing/2026/12/25/1-unstoppable-cryptocurrency-to-buy-before-it-soars-even-higher/?.tsrc=rss",
+   "published": "2026-12-25T12:20:02.000Z",
+   "description": "This standout AI crypto is up 1,800% in 2026. Can it deliver an encore performance in 2027?",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
+   "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+   "published": "2026-12-25T12:30:00.000Z",
+   "description": "&#x201c;All he does is grunt and groan, and give people side-eye and the silent treatment.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Visa and Mastercard Stocks Just Hit Records in a Quarter When the S&P 500 Is Down",
+   "link": "https://247wallst.com/investing/2026/12/25/visa-and-mastercard-stocks-just-hit-records-in-a-quarter-when-the-sp-500-is-down/?.tsrc=rss",
+   "published": "2026-12-25T12:47:53.000Z",
+   "description": "Two payment giants are outrunning the market by the widest margin in over a decade, yet one of them carries hidden pressures that could slow its next chapter. Which record-setting stock still deserves your money?",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Russia’s Samolet secures about $2.3 bln debt restructuring deal with banks",
+   "link": "https://www.investing.com/news/company-news/russias-samolet-secures-about-23-bln-debt-restructuring-deal-with-banks-5104089",
+   "published": "2026-12-25T12:48:16.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Crypto’s Christmas Wishlist: What the Industry Needs to Make a Comeback in 2027",
+   "link": "https://www.ccn.com/news/crypto/crypto-christmas-wishlist-2027-market-recovery/?.tsrc=rss",
+   "published": "2026-12-25T13:07:16.000Z",
+   "description": "Crypto market capitalization fell 42.7% in 2026, highlighting the need for renewed institutional demand and improved global liquidity. Bitcoin and Ethereum ETFs recorded combined net…",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin Is Down for 2026. Is It a Buy for 2027?",
+   "link": "https://www.fool.com/investing/2026/12/25/bitcoin-is-down-for-2026-is-it-a-buy-for-2027/?.tsrc=rss",
+   "published": "2026-12-25T13:28:02.000Z",
+   "description": "Bitcoin's steep decline doesn't necessarily make it cheap.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "&#x2018;I&#x2019;m no Warren Buffett&#x2019;: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "published": "2026-12-25T13:30:00.000Z",
+   "description": "&#x201c;I have no other income beyond Social Security, which I started receiving at 62.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "If you invested $1,000 in Bitcoin, gold last Christmas, here’s what it’s worth today",
+   "link": "https://www.thestreet.com/crypto/investing/if-you-invested-1000-in-bitcoin-gold-last-christmas-heres-what-its-worth-today?.tsrc=rss",
+   "published": "2026-12-25T13:37:53.000Z",
+   "description": "While gold remains a reliable investment option, Bitcoin is also gaining popularity. What if you invested $1,000 in these assets last Christmas?",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
   }
  ]
 }
