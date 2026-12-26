@@ -1197,6 +1197,15 @@
    "source": "Yahoo Finance (headlines)",
    "sourceId": "yahoo",
    "tier": "aggregator"
+  },
+  {
+   "title": "This Equal-Weight S&P 500 ETF Received $16.5 Billion of New Investor Money in 2026. Should You Buy It in 2027?",
+   "link": "https://www.fool.com/investing/2026/12/25/this-equal-weight-s-and-p-500-etf-received-usd16-5-billion-of-new-investor-money-in-2026-should-you-buy-it-in-2027/?.tsrc=rss",
+   "published": "2026-12-25T23:50:01.000Z",
+   "description": "What’s the point of buying an S&P 500 ETF that might not beat the S&P 500?",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
   }
  ]
 }
