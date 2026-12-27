@@ -1,4 +1,19 @@
 {
- "generated_at": "2026-12-26T17:49:35.735Z",
- "alerts": []
+ "generated_at": "2026-12-27T18:12:49.858Z",
+ "alerts": [
+  {
+   "kind": "news",
+   "severity": "warning",
+   "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
+   "detail": "Investing.com (news) + 1 source(s) · https://www.investing.com/news/stock-market-news/bank-of-america-picks-top-us-consumer-staples-stocks-for-2027-5104203",
+   "instruments": [
+    "IDX_GSPC",
+    "IDX_NDX",
+    "IDX_DJI",
+    "ES",
+    "NQ",
+    "BAC"
+   ]
+  }
+ ]
 }

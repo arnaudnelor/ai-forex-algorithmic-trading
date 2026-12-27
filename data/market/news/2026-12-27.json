@@ -1,0 +1,464 @@
+{
+ "date": "2026-12-27",
+ "items": [
+  {
+   "title": "Private equity deal with corporate climate data group causes investor disquiet",
+   "link": "https://www.ft.com/content/c2084863-c2c0-41ab-b0be-40e166a62491?syn-25a6b1a6=1",
+   "published": "2026-12-27T05:00:11.000Z",
+   "description": "Critics say Permira’s agreement with CDP introduces a profit-driven business structure that will affect the flow of information",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Top trader raises alarm on ‘Balkanisation’ of food supply",
+   "link": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
+   "published": "2026-12-27T05:00:11.000Z",
+   "description": "New American and Chinese trading blocs reshape global food market, says Olam Agri boss",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Hormuz attacks cause ‘catastrophic’ oil spills",
+   "link": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
+   "published": "2026-12-27T05:00:11.000Z",
+   "description": "Seabed pollution threatens food chain and commercial fish stocks",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+   "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+   "published": "2026-12-27T05:00:20.000Z",
+   "description": "Stocks seen as protection against downturns have soared as AI rally has unwound",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+   "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+   "published": "2026-12-27T06:00:01.000Z",
+   "description": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;I&#x2019;m no Warren Buffett&#x2019;: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "published": "2026-12-27T06:27:00.000Z",
+   "description": "&#x201c;I have no other income beyond Social Security, which I started receiving at 62.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+   "link": "https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html",
+   "published": "2026-12-27T07:11:01.000Z",
+   "description": "Prime Minister Gadi Eisenkot ​has said he would ensure the right to protest but has vowed to crack down on the ensuing violence.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Israeli military kills Hezbollah commander, group says",
+   "link": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+   "published": "2026-12-27T07:53:10.000Z",
+   "description": "Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.66%",
+   "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193",
+   "published": "2026-12-27T12:45:04.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/27/bitcoin-is-down-nearly-19-in-a-month-why-are-ethereum-and-dogecoin-holding-up-better-than-btc/?.tsrc=rss",
+   "published": "2026-12-27T13:01:05.000Z",
+   "description": "A quantum scare, billions in forced liquidations, and heavy ETF outflows hit crypto at once, yet the damage was far from even. One major coin shrugged off most of the pain, and the reason may not be what traders assume.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
+   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "published": "2026-12-27T13:15:00.000Z",
+   "description": "&#x201c;Her employer does not offer any retirement plan.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Don&#x2019;t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+   "link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+   "published": "2026-12-27T13:15:00.000Z",
+   "description": "Oil and gold industries look particularly vulnerable to crashing, according to this research",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Bit Digital Q3: What Investors Should Know",
+   "link": "https://www.fool.com/earnings/takeaways/2026/12/27/bit-digital-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+   "published": "2026-12-27T13:18:18.000Z",
+   "description": "Bit Digital says funding buybacks by selling Ethereum would mean giving up staking rewards and some exposure to future gains.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Goldman’s 10 questions for 2026: What they predicted vs. what actually happened",
+   "link": "https://www.investing.com/news/economy-news/goldmans-10-questions-for-2026-what-they-predicted-vs-what-actually-happened-5104195",
+   "published": "2026-12-27T13:27:13.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "AbbVie is up 28% in 2026, with 24 Buys and 1 Sell. Here’s Where The Stock is Headed.",
+   "link": "https://247wallst.com/investing/2026/12/27/abbvie-is-up-28-in-2026-with-24-buys-and-1-sell/?.tsrc=rss",
+   "published": "2026-12-27T13:33:50.000Z",
+   "description": "Two blockbuster drugs have buried the Humira patent cliff, and Wall Street still leaves room on the table. What would AbbVie need to deliver in 2027 to turn a steady performer into a standout, and what could derail it?",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Are Growth Stocks Suddenly \"Historically\" Cheap? This Fidelity Expert Thinks So.",
+   "link": "https://www.fool.com/investing/2026/12/27/are-growth-stocks-suddenly-historically-cheap-this-fidelity-expert-thinks-so/?.tsrc=rss",
+   "published": "2026-12-27T13:35:02.000Z",
+   "description": "The recent stock market sell-off might have made growth stocks a better buy for 2027.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "AI, Inflation and Politics Shape Wall Street's Outlook",
+   "link": "https://finance.yahoo.com/video/ai-inflation-politics-shape-wall-133842881.html?.tsrc=rss",
+   "published": "2026-12-27T13:38:42.000Z",
+   "description": "Bloomberg's Tom Keene and Scarlet Fu join Bloomberg This Weekend to reflect on a turbulent year for financial markets and discuss the outlook for 2027, including persistent economic inequality, uncertainty over AI investment returns and investor appetite for major technology IPOs. Speaking with hosts David Gura and Christina Ruffini, Keene and Fu also examine the prospects for continued market volatility, Warren Buffett's investing legacy, the strength of the US dollar and the Federal Reserve's approach under Kevin Warsh.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+   "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+   "published": "2026-12-27T13:42:06.000Z",
+   "description": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Billionaire Bill Ackman's Largest Outside Holding Is Uber Stock. Here's Why.",
+   "link": "https://www.fool.com/investing/2026/12/27/billionaire-bill-ackman-s-largest-outside-holding-is-uber-stock-here-s-why/?.tsrc=rss",
+   "published": "2026-12-27T13:50:02.000Z",
+   "description": "One famous hedge fund manager appears to be betting that robotaxis could make this platform more valuable, not less.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Franco-Nevada Q3: Revenue Up 13% on Higher Prices",
+   "link": "https://www.fool.com/earnings/takeaways/2026/12/27/franco-nevada-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+   "published": "2026-12-27T13:59:06.000Z",
+   "description": "Franco-Nevada's CEO says he can't recall a period with more exploration success across its portfolio.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Wall Street&#x2019;s big year-end worry: Will Santa skip town for the 4th year in a row?",
+   "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+   "published": "2026-12-27T14:00:00.000Z",
+   "description": "The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Trump's index-style stocks won as his namesake brand lost $3 billion: Chart of the Day",
+   "link": "https://finance.yahoo.com/markets/article/trumps-index-style-stocks-won-as-his-namesake-brand-lost-3-billion-chart-of-the-day-140000459.html?.tsrc=rss",
+   "published": "2026-12-27T14:00:00.000Z",
+   "description": "Trump's index-style brokerage stocks beat the market in 2026, while Trump Media and World Liberty crashed.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "I put $5,000 in a 529 plan for my nephew &#x2014; his mother then adopted a $1,000 dog. Do I retaliate?",
+   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "published": "2026-12-27T14:15:00.000Z",
+   "description": "&#x201c;If they can afford a $1,000 dog, they don&#x2019;t need my help.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
+   "link": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html",
+   "published": "2026-12-27T14:15:01.000Z",
+   "description": "Parents can kelp kids recognize nervousness, feel supported and learn to cope, says child life specialist and therapist Kelsey Mora. Here are her tips by age.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+   "link": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+   "published": "2026-12-27T14:17:41.000Z",
+   "description": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
+   "link": "https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197",
+   "published": "2026-12-27T14:30:25.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Switzerland’s Rieter to cut 100 jobs at Heinsberg plant in Germany",
+   "link": "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
+   "published": "2026-12-27T14:30:54.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Paying Allstate Every Month Was One Option. Owning the Stock Turned $1,000 Into More Than $4,000 in a Decade",
+   "link": "https://247wallst.com/investing/2026/12/27/paying-allstate-every-month-was-one-option-owning-the-stock-turned-1000-into-more-than-4000-in-a-decade/?.tsrc=rss",
+   "published": "2026-12-27T14:34:07.000Z",
+   "description": "Drivers grumbled through years of brutal rate hikes while Allstate quietly rebuilt its margins. Now the insurer is sitting on a record buyback and a nagging question: has the pricing power behind the rally reached its limit?",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "One of Vanguard’s cheapest ETFs is quietly crushing the S&P 500",
+   "link": "https://www.thestreet.com/investing/vanguard-vtv-vs-voo-2026?.tsrc=rss",
+   "published": "2026-12-27T15:07:00.000Z",
+   "description": "A surprising market shift is raising new questions for investors.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "XRP could post worst-ever Q4 loss",
+   "link": "https://www.thestreet.com/crypto/markets/xrp-could-post-worst-ever-q4-loss?.tsrc=rss",
+   "published": "2026-12-27T15:19:37.000Z",
+   "description": "This year, XRP is poised to post its worst loss in a year’s fourth quarter.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The Best-Performing AI Stocks of 2026 Were Memory Stocks. Are They Buys for 2027?",
+   "link": "https://www.fool.com/investing/2026/12/27/the-best-performing-ai-stocks-of-2026-were-memory-stocks-are-they-buys-for-2027/?.tsrc=rss",
+   "published": "2026-12-27T15:20:02.000Z",
+   "description": "Micron and Sandisk could top the charts again in 2027.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+   "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+   "published": "2026-12-27T15:25:00.000Z",
+   "description": "Investors are often guilty of the &#x2018;gambler&#x2019;s fallacy.&#x2019; But here&#x2019;s how the odds actually work.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "published": "2026-12-27T15:30:00.000Z",
+   "description": "The National Security Agency warned that AI&#x2019;s ability to improve itself could overwhelm current security defenses.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+   "link": "https://www.investing.com/news/stock-market-news/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iranbacked-militia-5104199",
+   "published": "2026-12-27T15:42:23.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Energy Stocks Are Up 43% And Still The Cheapest",
+   "link": "https://www.trefis.com/stock/xle/articles/638666/energy-stocks-are-up-43-and-still-the-cheapest/2026-12-27?.tsrc=rss",
+   "published": "2026-12-27T15:55:07.000Z",
+   "description": "You felt it at the gas pump this year. Oil stocks felt it too, in a good way.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Prediction: Nvidia’s Next Growth Chapter Could Be Bigger Than Its First AI Boom",
+   "link": "https://247wallst.com/investing/2026/12/27/prediction-nvidias-next-growth-chapter-could-be-bigger-than-its-first-ai-boom/?.tsrc=rss",
+   "published": "2026-12-27T16:04:57.000Z",
+   "description": "Nvidia just posted its fastest product ramp ever, yet the stock keeps sliding while the CEO seat sits empty. The gap between the numbers and the share price may be hiding a rare setup for 2027.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "EOG Resources or RLI: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
+   "link": "https://www.tikr.com/blog/eog-resources-or-rli-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261227-7vv6478j&.tsrc=rss",
+   "published": "2026-12-27T16:09:08.000Z",
+   "description": "Key TakeawaysEOG Resources raised its regular dividend 8% in November to $4. 40 a share a year, a 3.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "If the Stock Market Crashes, History Says How Much Worse It Usually Gets After Wall Street Calls It a Bear Market",
+   "link": "https://www.fool.com/investing/2026/12/27/if-the-stock-market-crashes-history-says-how-much-worse-it-usually-gets-after-wall-street-calls-it-a-bear-market/?.tsrc=rss",
+   "published": "2026-12-27T16:13:02.000Z",
+   "description": "Investors who sell when stocks enter a bear market may be surprised at how little room they often have to buy back at a lower price.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "&#x2018;We&#x2019;ll never run out of money&#x2019;: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+   "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+   "published": "2026-12-27T16:25:00.000Z",
+   "description": "&#x201c;My career was in finance, so I am savvier than many about money.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
+   "link": "https://www.investing.com/news/stock-market-news/bank-of-america-picks-top-us-consumer-staples-stocks-for-2027-5104203",
+   "published": "2026-12-27T16:26:26.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+   "link": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
+   "published": "2026-12-27T16:30:23.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why Piper Sandler thinks a surprise housing rebound could play out in 2027",
+   "link": "https://www.investing.com/news/stock-market-news/why-piper-sandler-thinks-a-surprise-housing-rebound-could-play-out-in-2027-5104204",
+   "published": "2026-12-27T16:35:15.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "published": "2026-12-27T16:45:00.000Z",
+   "description": "&#x201c;I have $164,000 in equity in my home and own a piece of land valued at $60,000.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Israel’s central bank governor to step down early in March after eight years",
+   "link": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
+   "published": "2026-12-27T16:48:17.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-picks-top-u-165626159.html?.tsrc=rss",
+   "published": "2026-12-27T16:56:26.000Z",
+   "description": "Investing.com -- Bank of America has named its top U.S. consumer staples stocks for 2027, as the sector trades at elevated valuations following strong outperformance in 2026. With multiples now at 1.5x their relative price-to-earnings ratio versus the S&P 500, the key question heading into 2027 is whether fundamentals can catch up.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "published": "2026-12-27T17:00:00.000Z",
+   "description": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "AI debt insurance cost surges to record level",
+   "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+   "published": "2026-12-27T17:00:00.000Z",
+   "description": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "4 Dividend Stocks Retirees Should Own in the Final Week of the Year",
+   "link": "https://247wallst.com/investing/2026/12/27/4-dividend-stocks-retirees-should-own-in-the-final-week-of-the-year/?.tsrc=rss",
+   "published": "2026-12-27T17:00:50.000Z",
+   "description": "Year-end tax-loss selling can drag down solid companies for reasons that have nothing to do with their business. Four dividend payers from four sectors give retirees a way to turn that seasonal panic into income, but each one carries a risk worth weighing first.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Will the Stock Market Crash in 2027? What History Says.",
+   "link": "https://www.fool.com/investing/2026/12/27/will-the-stock-market-crash-in-2027-what-history-says/?.tsrc=rss",
+   "published": "2026-12-27T17:05:01.000Z",
+   "description": "While some investors are expecting a market crash, I would not bet on it.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
+   "link": "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
+   "published": "2026-12-27T17:34:52.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Greg Abel’s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
+   "link": "https://247wallst.com/investing/2026/12/27/greg-abels-first-year-running-berkshire-hathaway-has-turned-1000-into-more-than-1100-well-ahead-of-the-sp-500/?.tsrc=rss",
+   "published": "2026-12-27T17:34:58.000Z",
+   "description": "Greg Abel inherited a legend's empire, then lost the legend himself. Buybacks returned, cash got deployed, and a $10 billion Alphabet bet landed, but one warning sign in insurance could still test whether Berkshire's cheap valuation holds up.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  }
+ ]
+}
