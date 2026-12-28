@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T08:53:18.419Z",
+ "updated": "2026-12-28T19:03:17.352Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
    "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
    "ok": true,
-   "events": 37
+   "events": 38
   },
   {
    "url": "https://nfs.faireconomy.media/ff_calendar_nextweek.json",
@@ -4741,6 +4741,17 @@
    "impact": "low",
    "forecast": "0.5%",
    "previous": "0.9%",
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
+   "date": "2026-12-28T14:30:00.000Z",
+   "currency": "USD",
+   "country": "United States",
+   "title": "President Trump Speaks",
+   "impact": "medium",
+   "forecast": null,
+   "previous": null,
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
   },
