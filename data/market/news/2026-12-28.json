@@ -1010,6 +1010,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "Is this bitcoin's Santa Claus rally?",
+   "link": "http://videos.coindesk.com/previews/k3O4qzbG?.tsrc=rss",
+   "published": "2026-12-28T18:39:20.000Z",
+   "description": "Anchorage Digital Head of Research David Lawant joins CoinDesk's Markets Outlook to explain why the move to post-quantum signatures is now crypto's defining theme, and why he thinks Bitcoin will handle it better than outsiders expect. Plus, whether the year-end bounce is a Santa Claus rally, whether the Zcash trade can last, and Anchorage's experiment locking bitcoin in a post-quantum address under current consensus rules. - This episode is brought to you by Grayscale, the world's largest digital asset-focused investment platform. Grayscale's mission is to make digital asset investing simple a",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
    "title": "Update: Big Tech Sends US Equity Indexes Lower as Trump Clears Path for Chip Controls",
    "link": "https://finance.yahoo.com/markets/stocks/articles/big-tech-sends-us-equity-184304941.html?.tsrc=rss",
    "published": "2026-12-28T18:43:04.000Z",
@@ -1037,6 +1046,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "Sector Update: Energy Stocks Rise Monday Afternoon",
+   "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-monday-185911865.html?.tsrc=rss",
+   "published": "2026-12-28T18:59:11.000Z",
+   "description": "Energy stocks rose Monday afternoon with the NYSE Energy Sector Index and the State Street Energy Se",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
    "title": "My brother took in our father &#x2014; now he&#x2019;s evicting my sisters from our family home. What can I do?",
    "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
    "published": "2026-12-28T19:00:00.000Z",
@@ -1044,6 +1062,258 @@
    "source": "MarketWatch (top stories)",
    "sourceId": "mw_top",
    "tier": "major"
+  },
+  {
+   "title": "Magazine Luiza shares gain on JD.com stake talk",
+   "link": "https://www.investing.com/news/stock-market-news/magazine-luiza-shares-gain-on-jdcom-stake-talk-5104999",
+   "published": "2026-12-28T19:05:14.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+   "link": "https://www.investing.com/news/stock-market-news/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-5104903",
+   "published": "2026-12-28T19:06:21.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Cuba strike market jitters likely to fade unless conflict widens, deVere CEO says",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cuba-strike-market-jitters-likely-190909762.html?.tsrc=rss",
+   "published": "2026-12-28T19:09:09.000Z",
+   "description": "Investing.com -- Market jitters over the U.S. strike on Cuba are likely to fade unless the conflict widens, according to deVere Group CEO Nigel Green, who warned investors against rushing to sell.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "This map shows why the strike on Cuba is rattling the natural-gas market",
+   "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+   "published": "2026-12-28T19:10:00.000Z",
+   "description": "Oil and liquefied natural gas that are shipped from the Gulf of Mexico, also known as the Gulf of America, have to run past Cuba to reach the world.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Harvard Ave Acquisition postpones annual meeting to December 30 for vote tabulation",
+   "link": "https://www.investing.com/news/sec-filings/harvard-ave-acquisition-postpones-annual-meeting-to-december-30-for-vote-tabulation-93CH-5105002",
+   "published": "2026-12-28T19:12:32.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+   "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+   "published": "2026-12-28T19:13:57.000Z",
+   "description": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins &#x2014; what&#x2019;s next?",
+   "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+   "published": "2026-12-28T19:15:00.000Z",
+   "description": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "ChampionsGate Acquisition postpones annual meeting to December 31 for vote tabulation",
+   "link": "https://www.investing.com/news/sec-filings/championsgate-acquisition-postpones-annual-meeting-to-december-31-for-vote-tabulation-93CH-5105006",
+   "published": "2026-12-28T19:16:28.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Strategy Pauses Bitcoin Buying to Fund $243 Million STRC Buyback, Strive Adds 94 BTC",
+   "link": "https://www.cryptoprowl.com/releases/strategy-pauses-bitcoin-buying-to-fund-243-million-strc-buyback-strive-adds-94-btc-8547?.tsrc=rss",
+   "published": "2026-12-28T19:19:00.000Z",
+   "description": "Strategy (NASDAQ: $MSTR), the largest corporate holder of Bitcoin (CRYPTO: $BTC), did not buy any Bitcoin last week...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Roblox Stock's Run Was Hiding In Plain Sight",
+   "link": "https://www.trefis.com/stock/rblx/articles/639135/roblox-stock-s-run-was-hiding-in-plain-sight/2026-12-28?.tsrc=rss",
+   "published": "2026-12-28T19:22:09.000Z",
+   "description": "When a stock jumps the way Roblox has, most people assume something sudden set it off. The shares rose about 63% from June 26 to Thursday's close, against about 2% for the S&P 500, taking them from about $48 to about $78. Yet its own filings had shown for months that it was losing less on each dollar of sales while the stock fell. We think the run was readable before June, even if its timing was not.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "CN Healthy Food Tech Group agrees to sell China grain food unit for $29.3 million",
+   "link": "https://www.investing.com/news/sec-filings/cn-healthy-food-tech-group-agrees-to-sell-china-grain-food-unit-for-293-million-93CH-5105011",
+   "published": "2026-12-28T19:22:49.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "KEO Energy Designated as Offtaker Under Petrourdaneta Crude Oil Swap Arrangement with PDVSA",
+   "link": "https://finance.yahoo.com/energy/articles/keo-energy-designated-offtaker-under-192500876.html?.tsrc=rss",
+   "published": "2026-12-28T19:25:00.000Z",
+   "description": "STOCKHOLM, SE / ACCESS Newswire / December 28, 2026 / AB (publ) (\"\" or the \"Company\") (Nasdaq Stockholm:KEOC) announces that PetroUrdaneta, S. (\"PetroUrdaneta\") and PDVSA Petróleo, S.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The &#x2018;Dogs of the Dow&#x2019; have lagged the S&P 500 for years. This blue-chip strategy does better.",
+   "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+   "published": "2026-12-28T19:31:00.000Z",
+   "description": "When picking dividend stocks, look beyond simply the yield",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Stock market sinks after U.S. airstrikes against Cuba",
+   "link": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/?.tsrc=rss",
+   "published": "2026-12-28T19:31:14.000Z",
+   "description": "Market reaction is muted compared with the start of the Iran war, with one analyst citing the \"absence of energy supply risk.\"",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "SCHD Is Beating the S&P 500 by the Most Since It Launched",
+   "link": "https://247wallst.com/investing/2026/12/28/schd-is-beating-the-sp-500-by-the-most-since-it-launched/?.tsrc=rss",
+   "published": "2026-12-28T19:32:25.000Z",
+   "description": "After three years of trailing badly, a dividend fund is crushing the index while its price climbs. But a closer look at what changed this year shows why investors may want to check what they are paying before buying in.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Wall Street dips as China chip curbs, Cuba attack dampen risk appetite",
+   "link": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
+   "published": "2026-12-28T19:37:14.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Gold prices on track for worst year in over a decade — here’s where they could go in 2027",
+   "link": "https://nypost.com/2026/12/28/business/gold-prices-on-track-for-worst-year-in-over-a-decade-heres-where-they-could-go-in-2027/?.tsrc=rss",
+   "published": "2026-12-28T19:38:14.000Z",
+   "description": "Gold futures could surge toward $5,000 again, according to experts.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Could You Have Seen Venture Global Stock's Run Coming?",
+   "link": "https://www.trefis.com/stock/vg/articles/639132/could-you-have-seen-venture-global-stock-s-run-coming/2026-12-28?.tsrc=rss",
+   "published": "2026-12-28T19:44:27.000Z",
+   "description": "Venture Global stock returned about 66% between December 23, 2025, and December 24, 2026, far ahead of the 8.8% the S&P 500 returned over the same dates. The company produces and sells liquefied natural gas, or LNG, and the rise followed a year in which a newer export plant, Plaquemines, became its biggest business. The question is whether that change was visible before the shares moved, and whether it still is.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+   "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+   "published": "2026-12-28T19:49:20.000Z",
+   "description": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Here's How Investing $400 a Month in VYM Could Take You From $0 to $252,000 in 20 Years",
+   "link": "https://www.fool.com/investing/2026/12/28/here-s-how-investing-usd400-a-month-in-vym-could-take-you-from-usd0-to-usd252-000-in-20-years/?.tsrc=rss",
+   "published": "2026-12-28T19:50:02.000Z",
+   "description": "High-yield dividend stocks are often known as “slow and steady” compared to growth stocks. But sometimes, slow and steady wins the race.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "China’s JD in talks to buy minority stake in Brazil’s Magazine Luiza, Valor reports",
+   "link": "https://www.investing.com/news/stock-market-news/chinas-jd-in-talks-to-buy-minority-stake-in-brazils-magazine-luiza-valor-reports-5105020",
+   "published": "2026-12-28T19:54:22.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Rivian and Nio Fall 5% as EV Stocks Retreat Days Before Fourth-Quarter Delivery Reports and Chip Curbs Weigh on Tech",
+   "link": "https://247wallst.com/investing/2026/12/28/rivian-and-nio-fall-5-as-ev-stocks-retreat-days-before-fourth-quarter-delivery-reports-and-chip-curbs-weigh-on-tech/?.tsrc=rss",
+   "published": "2026-12-28T19:57:40.000Z",
+   "description": "Rivian needs a record quarter from its new R2 to hit guidance, while Nio faces a shrinking delivery outlook and fresh chip rules from Washington. Which EV maker has more to prove when the numbers land?",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "U.S. strikes military targets in Havana amid hemispheric push, Jefferies comments",
+   "link": "https://www.investing.com/news/stock-market-news/us-strikes-military-targets-in-havana-amid-hemispheric-push-jefferies-comments-93CH-5105021",
+   "published": "2026-12-28T19:59:09.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "BC-Gold-Silver",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200014354.html?.tsrc=rss",
+   "published": "2026-12-28T20:00:14.000Z",
+   "description": "NEW YORK (AP) — Futures trading on the NY Merc Monday:Open High Low Settle Chg.'s open int 369,279 up 256 SILVER 5,000 troy oz.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "BC-OILS",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200019772.html?.tsrc=rss",
+   "published": "2026-12-28T20:00:19.000Z",
+   "description": "NEW YORK (AP) — Futures trading on the New York Mercantile Exchange Monday:Open High Low Settle Chg.'s open int 1,850,120 up 2,487 HEATING OIL 42,000 gal, cents per gal Jan 27 316.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+   "link": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+   "published": "2026-12-28T20:02:19.000Z",
+   "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027?",
+   "link": "https://www.fool.com/investing/2026/12/28/micron-is-falling-today-is-the-artificial-intelligence-ai-stock-a-buy-for-2027/?.tsrc=rss",
+   "published": "2026-12-28T20:05:02.000Z",
+   "description": "Should investors treat recent sell-offs for Micron as a buying opportunity?",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Moving $500,000 From an S&P 500 Fund Into JEPQ at the End of 2022 Would Have Paid About $282,000 in Checks. The Cost So Far Is About $36,000",
+   "link": "https://247wallst.com/personal-finance/2026/12/28/moving-500000-from-an-sp-500-fund-into-jepq-at-the-end-of-2022-would-have-paid-about-282000-in-checks-the-cost-so-far-is-about-36000/?.tsrc=rss",
+   "published": "2026-12-28T20:06:22.000Z",
+   "description": "A retiree swapped his S&P 500 fund for a high-yield covered-call ETF and has banked a small fortune in monthly checks. Four years later, the real scorecard tells a different story, and the tax bill could make it worse.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
   }
  ]
 }

@@ -1,12 +1,18 @@
 {
- "generated_at": "2026-12-28T19:03:17.352Z",
+ "generated_at": "2026-12-28T20:23:18.635Z",
  "alerts": [
   {
    "kind": "news",
    "severity": "critical",
-   "title": "US FDA ends all COVID-19 medical device emergency use authorizations",
-   "detail": "Investing.com (news) · https://www.investing.com/news/stock-market-news/us-fda-ends-all-covid19-medical-device-emergency-use-authorizations-5104954",
-   "instruments": []
+   "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+   "instruments": [
+    "IDX_GSPC",
+    "IDX_NDX",
+    "IDX_DJI",
+    "ES",
+    "NQ"
+   ]
   },
   {
    "kind": "news",
