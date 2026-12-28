@@ -200,6 +200,33 @@
    "tier": "aggregator"
   },
   {
+   "title": "Year in a word: The house",
+   "link": "https://www.ft.com/content/07415b7e-ac43-42e8-ae36-7d0b9039c149?syn-25a6b1a6=1",
+   "published": "2026-12-28T05:00:12.000Z",
+   "description": "Scott Bessent is daring you to bet against him",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Liquidity is not everything in markets",
+   "link": "https://www.ft.com/content/316e35fa-4968-472d-bfae-c5560dc9dea4",
+   "published": "2026-12-28T05:00:21.000Z",
+   "description": "Is the ease of reshuffling assets between investors really that vital in economic terms?",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Botched mis-selling redress harms UK reputation",
+   "link": "https://www.ft.com/content/d8989d32-b61d-472d-9beb-707413363beb",
+   "published": "2026-12-28T05:00:21.000Z",
+   "description": "FCA must be seen to be holding those responsible for car finance compensation fiasco to account",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
    "title": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
    "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html?.tsrc=rss",
    "published": "2026-12-28T05:13:40.000Z",
@@ -263,6 +290,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "Private equity is coming for your pension pot",
+   "link": "https://www.ft.com/content/fa6123b4-1ecc-4906-a0f5-cc9a379b6c8a?syn-25a6b1a6=1",
+   "published": "2026-12-28T05:46:01.000Z",
+   "description": "The idea of funnelling more of the UK’s defined contribution schemes into private assets appeals to lots of different constituencies",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
    "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
    "link": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
    "published": "2026-12-28T06:00:01.000Z",
@@ -308,6 +344,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "Zacks Industry Outlook Highlights ExxonMobil, Chevron, BP and Shell",
+   "link": "https://finance.yahoo.com/energy/articles/zacks-industry-outlook-highlights-exxonmobil-061000450.html?.tsrc=rss",
+   "published": "2026-12-28T06:10:00.000Z",
+   "description": "ExxonMobil, Chevron, BP and Shell have been highlighted in this Industry Outlook article.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
    "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
    "link": "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264",
    "published": "2026-12-28T06:18:23.000Z",
@@ -332,6 +377,186 @@
    "description": "Investing.com -- Bitcoin slipped below $48,500 during Monday’s Asian session as technology stocks retreated after U.S. President Donald Trump said he would allow legislation tightening restrictions on advanced chip exports to China to become law, reviving concerns over trade tensions and their impact on global risk appetite.",
    "source": "Yahoo Finance (headlines)",
    "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock Market News for Dec 28, 2026",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-28-065500909.html?.tsrc=rss",
+   "published": "2026-12-28T06:55:00.000Z",
+   "description": "Wall Street ended higher on Thursday, as investors weighed President Donald Trump's plan to sign the AI chip export restrictions bill against China's warning of retaliatory measures, keeping U.S.-China trade tensions in focus.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Company News for Dec 28, 2026",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-28-2026-070800222.html?.tsrc=rss",
+   "published": "2026-12-28T07:08:00.000Z",
+   "description": "Companies In The Article Are:XIFR,ARES,GNRC,GSHD and COIN",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "World’s Top-Performing Stock Markets In 2026 — Did Wall Street Keep Up?",
+   "link": "https://stocktwits.com/news-articles/markets/equity/spy-qqq-dia-2026-rally-south-korea-taiwan-outperform-china-lags-wall-street/cNdMXVERa94?.tsrc=rss",
+   "published": "2026-12-28T07:11:42.000Z",
+   "description": "South Korean stocks are poised to be the biggest winners among major global equity markets, with Taiwan coming in second.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why is Asaka Riken stock surging today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-asaka-riken-stock-surging-today-93CH-5104280",
+   "published": "2026-12-28T07:33:25.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why is Sam Chun Dang Pharm stock rallying today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-sam-chun-dang-pharm-stock-rallying-today-93CH-5104281",
+   "published": "2026-12-28T07:33:35.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why is Dolphin Drilling stock climbing today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-dolphin-drilling-stock-climbing-today-93CH-5104282",
+   "published": "2026-12-28T07:33:56.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Not Micron. Not AMD. The Hottest Stock in the S&P 500 Is a COVID-19 Darling Now Up Roughly 750% This Year",
+   "link": "https://www.fool.com/investing/2026/12/28/not-micron-not-amd-the-hottest-stock-in-the-s-and-p-500-is-a-covid-19-darling-now-up-roughly-750-this-year/?.tsrc=rss",
+   "published": "2026-12-28T07:48:02.000Z",
+   "description": "Artificial intelligence dominated the headlines this year. But the best performer in the S&P 500 wasn't a pure-play AI stock.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Coinbase hit by Christmas Day hack via deposit bug, shares fall overnight",
+   "link": "https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
+   "published": "2026-12-28T07:52:59.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Wells Fargo Experts: S&P 500 Could Gain 12%-14% in 2027",
+   "link": "https://www.fool.com/investing/2026/12/28/wells-fargo-experts-s-and-p-500-could-gain-12-14-in-2027/?.tsrc=rss",
+   "published": "2026-12-28T08:00:02.000Z",
+   "description": "A major bank’s analysts are predicting a better-than-average year for U.S. large-cap stocks in 2027. See what the latest research suggests.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Oil, Bitcoin and Gold Markets React As Trump Strikes Cuba",
+   "link": "https://beincrypto.com/oil-prices-trump-cuba-strike-bitcoin/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-28T08:02:57.000Z",
+   "description": "Oil prices rose about 1% after Trump's Cuba strike, but Bitcoin fell first. See what it means for US gas prices.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+   "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+   "published": "2026-12-28T08:06:21.000Z",
+   "description": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Why Bitcoin Miners Are at the Heart of Starknet’s 49% Price Rally",
+   "link": "https://beincrypto.com/bitcoin-miners-heart-starknet-rally/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-28T08:09:42.000Z",
+   "description": "Bitcoin miners could soon earn another cryptocurrency without buying new equipment or increasing their electricity consumption.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "SPY, QQQ, DIA, GLD Slip And USO Gains After Trump Announces ‘Precision Strike’ On Cuba To ‘Eliminate Its Offensive Drone And Missile Program’",
+   "link": "https://stocktwits.com/news-articles/markets/equity/spy-qqq-dia-gold-oil-uso-trump-us-strike-cuba-market-reaction/cNdMh4WRa9X?.tsrc=rss",
+   "published": "2026-12-28T08:10:14.000Z",
+   "description": "In a post on Truth Social, Trump said that the attack on Cuba had destroyed a military facility and naval shipyard in the Port of Havana.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Apple Beats Nvidia In AI’s Biggest Year — Dan Niles Says AI Stocks Could Hit A ‘Rough’ Patch In Q1 2027 Before The Rebound",
+   "link": "https://stocktwits.com/news-articles/markets/equity/apple-beats-nvidia-2026-dan-niles-ai-stocks-hit-rough-patch-in-q1-2027-before-the-rebound/cNdMhe0Ra9g?.tsrc=rss",
+   "published": "2026-12-28T08:11:42.000Z",
+   "description": "Dan Niles expects AI stocks to struggle in early 2027 amid regulatory and funding pressures but hopes for a recovery after.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Metaplanet-linked wallets receive 2,272 BTC, mostly from QCP Capital",
+   "link": "https://cryptonews.com/news/metaplanet-112m-bitcoin-transfer-qcp-capital/?.tsrc=rss",
+   "published": "2026-12-28T08:14:19.000Z",
+   "description": "Wallets linked to Japanese Bitcoin treasury company Metaplanet received 2,272 BTC, roughly $112.18 million, on Sunday, most of it sent by crypto trading firm QCP Capital, according to on-chain data from Onchain Lens.Metaplanet has not said what the coins are for. The transfers land weeks after the company gave itself ...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "European shares edge up toward 1-month highs, bucking global tech slide",
+   "link": "https://www.investing.com/news/stock-market-news/european-shares-edge-up-toward-1month-highs-bucking-global-tech-slide-5104273",
+   "published": "2026-12-28T08:15:55.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "US Money Supply Is Growing, But Bitcoin Isn’t Biting Yet — Analysts See A Potential 2027–2029 Breakout",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/us-money-supply-is-growing-but-bitcoin-isn-t-biting-yet-analysts-see-a-potential-2027-2029-breakout/cNdMhWNRa9W?.tsrc=rss",
+   "published": "2026-12-28T08:18:33.000Z",
+   "description": "Bitcoin was still down about 46% over the past year, despite the record money supply.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Trump says U.S. launches ‘precision strike’ against Cuba",
+   "link": "https://www.investing.com/news/world-news/trump-says-us-launches-strike-on-cuban-military-facility-in-havana-5104283",
+   "published": "2026-12-28T08:20:51.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Global equity funds draw largest weekly inflow in five weeks",
+   "link": "https://www.investing.com/news/economy-news/global-equity-funds-draw-largest-weekly-inflow-in-five-weeks-5104286",
+   "published": "2026-12-28T08:24:51.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "European shares muted as energy gains offset tech losses",
+   "link": "https://www.investing.com/news/stock-market-news/european-shares-muted-as-energy-gains-offset-tech-losses-5104287",
+   "published": "2026-12-28T08:30:33.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
    "tier": "aggregator"
   }
  ]
