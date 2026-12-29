@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:00:22.317Z",
+ "updated": "2026-12-29T21:14:35.323Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
@@ -4860,7 +4860,7 @@
    "country": "United States",
    "title": "Crude Oil Inventories",
    "impact": "low",
-   "forecast": null,
+   "forecast": "-0.5M",
    "previous": "0.8M",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"

@@ -1143,6 +1143,492 @@
    "source": "Yahoo Finance (headlines)",
    "sourceId": "yahoo",
    "tier": "aggregator"
+  },
+  {
+   "title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
+   "published": "2026-12-29T14:00:00.000Z",
+   "description": "U.S. natural gas pipeline exports to Mexico averaged a record 7.6 billion cubic feet per day (Bcf/d) in the third quarter of 2026, marking the fourth consecutive year that summer exports set a record. Rising natural gas consumption in Mexico, particularly in the electric power sector, and declining domestic production have increased Mexico's reliance on U.S. natural gas.",
+   "source": "US EIA (Today in Energy)",
+   "sourceId": "eia",
+   "tier": "official"
+  },
+  {
+   "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
+   "link": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1",
+   "published": "2026-12-29T14:00:02.000Z",
+   "description": "Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+   "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+   "published": "2026-12-29T14:03:05.000Z",
+   "description": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
+   "link": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
+   "published": "2026-12-29T14:12:06.000Z",
+   "description": "Grantor-retained annuity trusts let investors pass stock gains to heirs with little or no gift tax.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+   "link": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+   "published": "2026-12-29T14:51:07.000Z",
+   "description": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins &#x2014; what&#x2019;s next?",
+   "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+   "published": "2026-12-29T16:12:00.000Z",
+   "description": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
+   "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "published": "2026-12-29T16:35:00.000Z",
+   "description": "&#x201c;I have a $700,000 investment account.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Amazon shares are doing something unusual",
+   "link": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+   "published": "2026-12-29T16:55:33.000Z",
+   "description": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+   "link": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
+   "published": "2026-12-29T16:56:12.000Z",
+   "description": "Experts flag four prediction market risks, from unclear settlement rules to thin trading and parlays. Here’s what to look for before you trade.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;The house feels hostile as we age&#x2019;: We spent $35,000 making our &#x2018;forever&#x2019; home safe for our retirement",
+   "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+   "published": "2026-12-29T17:04:00.000Z",
+   "description": "Our home of 30 years isn&#x2019;t meant for aging in place, but we can&#x2019;t afford to leave it.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+   "link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
+   "published": "2026-12-29T17:26:00.000Z",
+   "description": "Aptiv&#x2019;s stock selloff this year just got it booted from the S&P 500 &#x2014; it is going all the way down to the S&P SmallCap 600.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Want to work less but not ready to retire? Here&#x2019;s how to make the shift.",
+   "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+   "published": "2026-12-29T17:52:00.000Z",
+   "description": "Author of &#x201c;The Shift Playbook&#x201d; and others who have made the switch share their advice on this big move.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "I'm buying Ferrari stock for a competitive edge few companies can match",
+   "link": "https://www.cnbc.com/2026/12/29/sarat-sethi-buying-ferrari-stock-for-a-competitive-edge-few-companies-can-match.html",
+   "published": "2026-12-29T17:58:57.000Z",
+   "description": "Ferrari's limited production and loyal customer base give the luxury automaker a competitive edge and position it for long-term growth. Investor Sarat Sethi is buying.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "What if there&#x2019;s no &#x2018;Santa Claus rally&#x2019; again this year? Why investors shouldn&#x2019;t panic about 2027.",
+   "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+   "published": "2026-12-29T18:05:00.000Z",
+   "description": "Stock-market declines between Christmas and New Year&#x2019;s aren&#x2019;t the kiss of death",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+   "link": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
+   "published": "2026-12-29T18:28:32.000Z",
+   "description": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Moderna wins U.S. appeal, avoids $1.3 billion payment in Arbutus patent settlement",
+   "link": "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html",
+   "published": "2026-12-29T18:32:46.000Z",
+   "description": "The U.S. Court of Appeals for the Federal Circuit overturned a Delaware federal court's decision that the law did not apply to Moderna",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Net-zero economy? GDP could show no growth at the end of 2026 &#x2014; but don&#x2019;t be fooled.",
+   "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+   "published": "2026-12-29T18:43:00.000Z",
+   "description": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Where can you borrow up to $500 fast?",
+   "link": "https://www.cnbc.com/select/how-to-borrow-500-dollars/",
+   "published": "2026-12-29T18:57:39.000Z",
+   "description": "Most lenders have loan limits in the thousands but we've scouted banks, credit unions, cash advance apps and other options for small-dollar loans.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+   "published": "2026-12-29T19:00:00.000Z",
+   "description": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "source": "Federal Reserve (press releases)",
+   "sourceId": "fed",
+   "tier": "official"
+  },
+  {
+   "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+   "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+   "published": "2026-12-29T19:01:43.000Z",
+   "description": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+   "link": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
+   "published": "2026-12-29T19:27:36.000Z",
+   "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Gifting $19,000 tax-free sounds simple &#x2014; until family expectations and strings attached get in the way",
+   "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+   "published": "2026-12-29T19:33:00.000Z",
+   "description": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Software over semis? 5 stocks to own in 2027",
+   "link": "https://www.thestreet.com/video/software-over-semis-5-stocks-to-own-in-2027-2?.tsrc=rss",
+   "published": "2026-12-29T19:45:16.000Z",
+   "description": "As the S&P 500 trades near key levels heading into 2027, Equity Armor Investments CIO Brian Stutland shares his market outlook and why he favors AI software and cloud stocks.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Coinbase's Estimated $86 Million Theft Is A Small Bill",
+   "link": "https://www.trefis.com/stock/coin/articles/639754/coinbase-s-estimated-86-million-theft-is-a-small-bill/2026-12-29?.tsrc=rss",
+   "published": "2026-12-29T19:56:49.000Z",
+   "description": "If you own Coinbase Global stock, the Christmas Day theft probably feels like the news that matters. Coinbase's chief security officer said a bug let hackers siphon corporate cash from the exchange. An outside estimate puts the loss at about $86 million, though Coinbase hasn't given a figure. That is real money, but it comes to about a fifth of the cash the business brought in from operations in the single quarter that ended in September. For an owner, the bigger question is bitcoin, because Coi",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Greg Abel's First Year Running Berkshire Hathaway Is Almost Over. Here's My Top Buy for the New Year.",
+   "link": "https://www.fool.com/investing/2026/12/29/greg-abel-s-first-year-running-berkshire-hathaway-is-almost-over-here-s-my-top-buy-for-the-new-year/?.tsrc=rss",
+   "published": "2026-12-29T19:59:02.000Z",
+   "description": "Berkshire Hathaway may have a new CEO, but it's seen the same old results -- and a surprising new stock pick.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "BC-Gold-Silver",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200014328.html?.tsrc=rss",
+   "published": "2026-12-29T20:00:14.000Z",
+   "description": "NEW YORK (AP) — Futures trading on the NY Merc Tuesday:Open High Low Settle Chg.'s open int 369,535 down 1,479 SILVER 5,000 troy oz.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "BC-OILS",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200019241.html?.tsrc=rss",
+   "published": "2026-12-29T20:00:19.000Z",
+   "description": "NEW YORK (AP) — Futures trading on the New York Mercantile Exchange Tuesday:Open High Low Settle Chg.'s open int 1,852,607 down 15,435 HEATING OIL 42,000 gal, cents per gal Jan 27 315.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Analyst sees Bitcoin hitting $80K in 2027 but there's a catch",
+   "link": "https://www.thestreet.com/crypto/investing/analyst-sees-bitcoin-hitting-80k-in-2027-but-theres-a-catch?.tsrc=rss",
+   "published": "2026-12-29T20:05:12.000Z",
+   "description": "A new 2027 outlook sees Bitcoin recovering to $80,000, but only if developers first address the quantum concerns.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Is BP (LSE:BP.) Below Fair Value As Oil Prices Support Shares?",
+   "link": "https://finance.yahoo.com/energy/articles/bp-lse-bp-below-fair-200958013.html?.tsrc=rss",
+   "published": "2026-12-29T20:09:58.000Z",
+   "description": "BP plc has delivered a 110.5% share price return over the past five years, and with the stock recently supported by higher oil prices and fresh exploration activity, the live question is whether that performance is backed by the cash it can generate. With a Discounted Cash Flow (DCF) intrinsic value estimate available, investors now have a structured way to test how closely BP's current market price lines up with its underlying cash flows. Over 5 years BP shares are up 110.5%, which puts...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "This Pipeline Stock Yields Nearly 6% and Generates Almost Twice the Cash Needed to Cover Its Payout",
+   "link": "https://247wallst.com/investing/2026/12/29/this-pipeline-stock-yields-nearly-6-and-generates-almost-twice-the-cash-needed-to-cover-its-payout/?.tsrc=rss",
+   "published": "2026-12-29T20:17:55.000Z",
+   "description": "Data centers, LNG terminals and power plants all need gas moved, and three pipeline operators collect fees whatever energy costs. One of them hides a payout cushion that dwarfs its peers, but a catch could trip up new buyers.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "3 Reasons Why You Should Not Buy the S&P 500 in 2027",
+   "link": "https://www.fool.com/investing/2026/12/29/3-reasons-why-you-should-not-buy-the-s-and-p-500-in-2027/?.tsrc=rss",
+   "published": "2026-12-29T20:20:02.000Z",
+   "description": "The S&P 500 index is not a good investment in 2027 for short-term savers, long-term pessimists, or people who can perfectly predict the future.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great?",
+   "link": "https://www.fool.com/investing/2026/12/29/the-world-s-biggest-bitcoin-etf-has-given-up-all-its-gains-is-it-time-to-buy-or-is-the-quantum-risk-too-great/?.tsrc=rss",
+   "published": "2026-12-29T20:20:02.000Z",
+   "description": "Just as Bitcoin ETFs have made it easier for investors to gain exposure to the cryptocurrency, they’ve also made it easier to sell.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Canadian stock movers: oil shares climb as gold miners and cannabis names retreat",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-stock-movers-oil-shares-202009112.html?.tsrc=rss",
+   "published": "2026-12-29T20:20:09.000Z",
+   "description": "Imperial Oil led gains among major energy companies, rising 2.59% to C$171.95, while Canadian Natural Resources climbed 1.36% to C$66.93 and Cenovus Energy added 0.82% to C$38.09. Methanex gained 1.77% to C$89.15, while Northland Power advanced 1.54% to C$25.06.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Next Technology Holding COO Nan Ding resigns, board initiates search for successor",
+   "link": "https://www.investing.com/news/sec-filings/next-technology-holding-coo-nan-ding-resigns-board-initiates-search-for-successor-93CH-5106446",
+   "published": "2026-12-29T20:28:28.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Walt Disney Stock Is Priced Ahead Of Its Profits",
+   "link": "https://www.trefis.com/stock/dis/articles/639726/walt-disney-stock-is-priced-ahead-of-its-profits/2026-12-29?.tsrc=rss",
+   "published": "2026-12-29T20:30:05.000Z",
+   "description": "When a stock gains about 42% in six months while the S&P 500 ends roughly flat, owners tend to assume the business behind it took off. Walt Disney's business did get better over the fiscal year that ended in early October. But since then the shares have kept climbing on the same twelve months of profit. Today's price is paying in advance for growth that management has promised and not yet reported.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why USA Rare Earth Stock Is Gaining Today",
+   "link": "https://www.fool.com/investing/2026/12/29/why-usa-rare-earth-stock-is-gaining-today/?.tsrc=rss",
+   "published": "2026-12-29T20:36:01.000Z",
+   "description": "USA Rare Earth stock has rallied more than 30% over the last week.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Xerox and Kodak cyber thesis weighed: what the numbers show",
+   "link": "https://www.investing.com/news/stock-market-news/xerox-and-kodak-cyber-thesis-weighed-what-the-numbers-show-93CH-5106455",
+   "published": "2026-12-29T20:40:12.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Kratos vs Rocket Lab: how the two space stocks compare",
+   "link": "https://www.investing.com/news/stock-market-news/kratos-vs-rocket-lab-how-the-two-space-stocks-compare-93CH-5106456",
+   "published": "2026-12-29T20:40:54.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "CXMT’s five-year market impact on Samsung, SK Hynix and Micron",
+   "link": "https://www.investing.com/news/stock-market-news/cxmts-fiveyear-market-impact-on-samsung-sk-hynix-and-micron-93CH-5106458",
+   "published": "2026-12-29T20:41:17.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Sector Update: Energy",
+   "link": "https://finance.yahoo.com/energy/articles/sector-energy-204309534.html?.tsrc=rss",
+   "published": "2026-12-29T20:43:09.000Z",
+   "description": "Energy stocks were higher late Tuesday afternoon, with the NYSE Energy Sector Index rising 1.1% and",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Global Water Resources director buys $3,233 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/global-water-resources-director-buys-3233-in-stock-93CH-5106461",
+   "published": "2026-12-29T20:45:48.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "RCI Hospitality interim CFO buys $8,600 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/rci-hospitality-interim-cfo-buys-8600-in-company-stock-93CH-5106462",
+   "published": "2026-12-29T20:46:05.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Culp CEO Robert George Culp IV buys $18,418 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/culp-ceo-robert-george-culp-iv-buys-18418-in-company-stock-93CH-5106463",
+   "published": "2026-12-29T20:46:07.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "AI chip equipment leaders: fundamentals and valuations across regions",
+   "link": "https://www.investing.com/news/stock-market-news/ai-chip-equipment-leaders-fundamentals-and-valuations-across-regions-93CH-5106464",
+   "published": "2026-12-29T20:46:44.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Goldman Sachs throws a Fed interest-rate curveball for 2027",
+   "link": "https://www.thestreet.com/fed/goldman-sachs-fed-interest-rate-curveball-2027?.tsrc=rss",
+   "published": "2026-12-29T20:47:00.000Z",
+   "description": "One cooling trend could change the Fed path.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "ServiceNow’s 2027 rebound case after a 48% selloff",
+   "link": "https://www.investing.com/news/stock-market-news/servicenows-2027-rebound-case-after-a-48-selloff-93CH-5106466",
+   "published": "2026-12-29T20:49:10.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Las Vegas Sands stock outlook: value case and sector context",
+   "link": "https://www.investing.com/news/stock-market-news/las-vegas-sands-stock-outlook-value-case-and-sector-context-93CH-5106468",
+   "published": "2026-12-29T20:49:29.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Phoenix Energy CEO Adam Ferrari to Appear on ‘Flipping the Barrel’ Podcast Dec. 29",
+   "link": "https://finance.yahoo.com/energy/articles/phoenix-energy-ceo-adam-ferrari-205300904.html?.tsrc=rss",
+   "published": "2026-12-29T20:53:00.000Z",
+   "description": "IRVINE, Calif., December 29, 2026--Phoenix Energy One, LLC (\"Phoenix Energy\" or the \"Company\"), an energy company focused on oil and gas exploration and production across key U.S. basins, with a primary footprint in the Williston Basin, today announced that founder and CEO Adam Ferrari is the featured guest on a new episode of Flipping the Barrel, the energy industry podcast with the mission of \"Empowering Energy Leaders.\"",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Sector Update: Financial Stocks Lower Late Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-lower-afternoon-210056793.html?.tsrc=rss",
+   "published": "2026-12-29T21:00:56.000Z",
+   "description": "Financial stocks were softer in late Tuesday afternoon trading, with the NYSE Financial Index decrea",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Sector Update: Energy Stocks Gain Late Afternoon",
+   "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-afternoon-210130758.html?.tsrc=rss",
+   "published": "2026-12-29T21:01:30.000Z",
+   "description": "Energy stocks were higher late Tuesday afternoon, with the NYSE Energy Sector Index rising 1.1% and",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Aptiv Is Out of the S&P 500, and It’s Going Strait to the Small-Cap Index",
+   "link": "https://247wallst.com/investing/2026/12/29/aptiv-is-out-of-the-sp-500-and-its-going-strait-to-the-small-cap-index/?.tsrc=rss",
+   "published": "2026-12-29T21:02:45.000Z",
+   "description": "Aptiv just lost its S&P 500 seat, yet the stock barely flinched. With a $700 million chip cost surge looming and a buyback plan riding on one number, the real test for holders starts in February.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The Pentagon Just Took Micron's Biggest Chinese Rival off Its Military List. Here's What Worries Me More About Micron Stock.",
+   "link": "https://www.fool.com/investing/2026/12/29/the-pentagon-just-took-micron-s-biggest-chinese-rival-off-its-military-list-here-s-what-worries-me-more-about-micron-stock/?.tsrc=rss",
+   "published": "2026-12-29T21:03:01.000Z",
+   "description": "The timing of the Chinese memory chip company's expansion could prove particularly challenging for its U.S. rival.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+   "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+   "published": "2026-12-29T21:08:46.000Z",
+   "description": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Dow and S&P 500 see their first &#x2018;death crosses&#x2019; since April 2025",
+   "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+   "published": "2026-12-29T21:12:00.000Z",
+   "description": "The &#x2018;death cross&#x2019; is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
   }
  ]
 }
