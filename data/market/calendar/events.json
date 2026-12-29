@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:23:18.635Z",
+ "updated": "2026-12-29T02:58:54.357Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
@@ -4794,7 +4794,7 @@
    "country": "United Kingdom",
    "title": "Nationwide HPI m/m",
    "impact": "low",
-   "forecast": null,
+   "forecast": "-0.1%",
    "previous": "-0.2%",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -4849,7 +4849,7 @@
    "country": "United States",
    "title": "Chicago PMI",
    "impact": "low",
-   "forecast": "56.1",
+   "forecast": "56.2",
    "previous": "57.4",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -4893,7 +4893,7 @@
    "country": "China",
    "title": "Manufacturing PMI",
    "impact": "low",
-   "forecast": "49.3",
+   "forecast": "49.4",
    "previous": "49.4",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -4926,7 +4926,7 @@
    "country": "United States",
    "title": "Unemployment Claims",
    "impact": "low",
-   "forecast": "189K",
+   "forecast": "188K",
    "previous": "181K",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
