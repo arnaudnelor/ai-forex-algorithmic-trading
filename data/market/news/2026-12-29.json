@@ -387,6 +387,456 @@
    "source": "CNBC (top news)",
    "sourceId": "cnbc_top",
    "tier": "major"
+  },
+  {
+   "title": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "published": "2026-12-29T04:25:00.000Z",
+   "description": "The National Security Agency warned that AI&#x2019;s ability to improve itself could overwhelm current security defenses.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Shell targeted in series of climate legal test cases",
+   "link": "https://www.ft.com/content/91002361-0c18-452a-bb6f-4acc71f083eb?syn-25a6b1a6=1",
+   "published": "2026-12-29T05:00:03.000Z",
+   "description": "Oil and gas group has become ‘central character’ in litigation, say experts",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
+   "link": "https://www.ft.com/content/72d3fbd6-3511-476d-9477-6d137de86b6b?syn-25a6b1a6=1",
+   "published": "2026-12-29T05:00:04.000Z",
+   "description": "Industry players seeing historic levels of wealth generation as attacks on vessels and bad weather hit key shipping routes",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "European IPOs buck global trend to shrink in 2026",
+   "link": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
+   "published": "2026-12-29T05:00:12.000Z",
+   "description": "Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "10 ‘grey swans’ for markets in 2027",
+   "link": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2?syn-25a6b1a6=1",
+   "published": "2026-12-29T05:00:12.000Z",
+   "description": "Some scenarios that might be underpriced by investors in the year ahead",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+   "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+   "published": "2026-12-29T05:17:31.000Z",
+   "description": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Treasury yields rise as investors await Fed Minutes",
+   "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+   "published": "2026-12-29T09:23:15.000Z",
+   "description": "",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Minutes of the Standards Advisory Panel - November 2026",
+   "link": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+   "published": "2026-12-29T09:52:26.000Z",
+   "description": "The latest meeting of the Standards Advisory Panel (SAP)",
+   "source": "Bank of England (news)",
+   "sourceId": "boe",
+   "tier": "official"
+  },
+  {
+   "title": "Singer B&#xf8;rns sells charming L.A. bungalow for $1.3 million, just 2 years after buying it",
+   "link": "https://www.marketwatch.com/story/singer-brns-sells-charming-l-a-bungalow-for-1-3-million-just-2-years-after-buying-it-7125ca41?mod=mw_rss_topstories",
+   "published": "2026-12-29T10:01:00.000Z",
+   "description": "&#x201c;Electric Love&#x201d; hitmaker B&#xf8;rns has sold his California property for $1.3 million&#x2014;just two years after he purchased it.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Taylor Swift&#x2019;s former Beverly Hills estate, where she wrote &#x2018;1989,&#x2019; sells for $6.9 million",
+   "link": "https://www.marketwatch.com/story/taylor-swifts-former-beverly-hills-estate-where-she-wrote-1989-sells-for-6-9-million-6523fbca?mod=mw_rss_topstories",
+   "published": "2026-12-29T10:03:00.000Z",
+   "description": "Taylor Swift&#x2019;s former California estate, which served as her home during one of the most transformative periods of her music career, has changed ownership for $6.9 million.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+   "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+   "published": "2026-12-29T10:23:53.000Z",
+   "description": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "US takes record share of private capital fundraising despite Trump turbulence",
+   "link": "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1",
+   "published": "2026-12-29T11:00:02.000Z",
+   "description": "Funds based in the US received more than three-fifths of new cash allocated to private capital in 2026",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing",
+   "link": "https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84",
+   "published": "2026-12-29T11:08:44.000Z",
+   "description": "Telecoms group to sell majority stake in Wyre to French private equity firm Ardian for €711mn",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "My brother left 70% of his estate to charities. Can I challenge these beneficiary designations?",
+   "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+   "published": "2026-12-29T11:15:00.000Z",
+   "description": "&#x201c;Both of my brothers have struggled with mental illness throughout their lives.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "AI could bust the encryption that guards bank accounts within 5 years, experts say. Protect your money now",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ai-could-bust-encryption-guards-113000054.html?.tsrc=rss",
+   "published": "2026-12-29T11:30:00.000Z",
+   "description": "In a worst-case scenario, cyberattacks could knock out power grids, disrupt communications and leave households without access to critical supplies for days.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "2027 Could Bring More Volatility. Here Are 3 Habits That Help Investors Stay Calm.",
+   "link": "https://www.fool.com/investing/2026/12/29/2027-could-bring-more-volatility-here-are-3-habits-that-help-investors-stay-calm/?.tsrc=rss",
+   "published": "2026-12-29T11:30:01.000Z",
+   "description": "This has been a wild year on Wall Street, and the stock market in 2027 might be in for another bumpy ride. Use these three investor mindsets to stay calm and disciplined for long-term gains.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "NGL Energy Partners LP Announces Sale of Grand Mesa Pipeline",
+   "link": "https://finance.yahoo.com/energy/articles/ngl-energy-partners-lp-announces-113100912.html?.tsrc=rss",
+   "published": "2026-12-29T11:31:00.000Z",
+   "description": "TULSA, Okla., December 29, 2026--NGL Energy Partners LP Announces Sale of Grand Mesa Pipeline",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Asian Markets Gain at Tuesday's Close as Concerns Ease Over Potential Broader US, Cuba Conflict",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-gain-tuesday-apos-113426988.html?.tsrc=rss",
+   "published": "2026-12-29T11:34:26.000Z",
+   "description": "Asian markets gained at Tuesday's close as concerns over a potential broader conflict between the US",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "What's The Best Case For Bloom Energy Stock Now?",
+   "link": "https://www.trefis.com/stock/be/articles/639738/what-s-the-best-case-for-bloom-energy-stock-now/2026-12-29?.tsrc=rss",
+   "published": "2026-12-29T11:35:23.000Z",
+   "description": "Bloom Energy stock has more than doubled over the past year, while the S&P 500 gained about 8%. The company's sales more than doubled too, so if you own the stock or are weighing it, it's hard to see what could still lift it when so much good news is already in the results. On its October 22 call, management said what it hears from customers is enough to start preparing for its next stage of factory growth. So how far is Bloom planning to go.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "What Could Send MP Materials Stock Higher?",
+   "link": "https://www.trefis.com/stock/mp/articles/639746/what-could-send-mp-materials-stock-higher/2026-12-29?.tsrc=rss",
+   "published": "2026-12-29T11:35:23.000Z",
+   "description": "MP Materials stock has lost about 23% over the past year, while the S&P 500 gained about 8%. Yet the company is building a business that could matter more than anything it sells today, and on its November 5 call management said the full earnings from it should become visible in 2028. So what is MP Materials building, and how far along is it.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
+   "link": "https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html",
+   "published": "2026-12-29T11:42:01.000Z",
+   "description": "Amazon, Meta, Navan and Shopify are among Wall Street analysts' top stock picks for 2027.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Why Salesforce Stock's Worst May Not Be Over",
+   "link": "https://www.trefis.com/stock/crm/articles/639696/why-salesforce-stock-s-worst-may-not-be-over/2026-12-29?.tsrc=rss",
+   "published": "2026-12-29T11:45:20.000Z",
+   "description": "When a stock has already lost a lot, it's tempting to think the worst must be over. Salesforce stock has lost more than 40% over the past year, while the S&P 500 gained about 8%, so that slide came while the wider market was rising. If the market does turn, a fall would come on top of that slide. In past sell-offs, Salesforce has usually fallen further than the market and has sometimes been slow to get back.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "How Risky Is Archer Aviation Stock?",
+   "link": "https://www.trefis.com/stock/achr/articles/639692/how-risky-is-archer-aviation-stock/2026-12-29?.tsrc=rss",
+   "published": "2026-12-29T11:50:38.000Z",
+   "description": "Archer Aviation, which is building the Midnight electric air taxi, has seen its stock fall about 65% over the past year, while the S&P 500 gained about 8%. That slide is not a market sell-off, so a market downturn would come on top of it. If stocks in general turn lower, how much harder does Archer usually fall, and how long has it taken to get back.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "AST SpaceMobile Holders Could Lose More In A Sell-Off",
+   "link": "https://www.trefis.com/stock/asts/articles/639693/ast-spacemobile-holders-could-lose-more-in-a-sell-off/2026-12-29?.tsrc=rss",
+   "published": "2026-12-29T11:50:38.000Z",
+   "description": "If you own AST SpaceMobile, it's tempting to think the worst is behind you, since the stock closed on Monday about 80% below its late-May high. But that slide came while the broader market held up, so a market sell-off would come on top of it. In most past sell-offs, this stock has fallen much harder than the market. So if you're rethinking the stock, how much more could you lose if the market turns.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin’s ‘Lost Decade’ May Already Be Half Over — Why Benjamin Cowen Is Buying Despite $35K Risk",
+   "link": "https://www.ccn.com/news/crypto/bitcoin-benjamin-cowen-lost-decade-already-half-over/?.tsrc=rss",
+   "published": "2026-12-29T11:52:16.000Z",
+   "description": "Benjamin Cowen believes Bitcoin may already be more than halfway through a lost decade. The analyst identified $35,000 as a key risk but has already…",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why Wells Fargo says \"a Santa Claus rally is no crystal ball\"",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-wells-fargo-says-santa-115224769.html?.tsrc=rss",
+   "published": "2026-12-29T11:52:24.000Z",
+   "description": "Investing.com -- Investors should not use the Santa Claus rally to predict how stocks will perform next year, according to Wells Fargo, which said in a new note that it expects the bull market to continue in 2027.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Moderna Stock's Hardest Days May Not Be Behind It",
+   "link": "https://www.trefis.com/stock/mrna/articles/639691/moderna-stock-s-hardest-days-may-not-be-behind-it/2026-12-29?.tsrc=rss",
+   "published": "2026-12-29T11:55:10.000Z",
+   "description": "Moderna stock slipped about 6% on Monday, December 28, but it is still up more than 600% over the past year and kept climbing through the fall while the S&P 500 slipped. After a run like that, it is easy to treat Moderna as a company whose hardest days are behind it. Its record says otherwise. In market sell-offs, the stock has usually fallen much further than the S&P 500, and more than once it needed years to get back.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The race to build self-improving AI has an unconventional contender",
+   "link": "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories",
+   "published": "2026-12-29T12:00:00.000Z",
+   "description": "Ben Goertzel, who helped popularize the concept of artificial general intelligence, believes the next major AI breakthrough could come from outside Big Tech.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Abcourt Mines Presents its November Gold Production and Continues its Development at the Sleeping Giant",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/abcourt-mines-presents-november-gold-120000670.html?.tsrc=rss",
+   "published": "2026-12-29T12:00:00.000Z",
+   "description": "ROUYN-NORANDA, Canada, Dec. 29, 2026 (GLOBE NEWSWIRE) -- Abcourt Mines Inc. (“Abcourt” or the “Company”) (TSX Venture: ABI) (OTCQB: ABMBF) presents the results of its mining and processing operations at the Sleeping Giant mine for the month of November 2026, as well as a detailed update on the progress of its underground development work. Following the planned maintenance shutdown in October, the resumption of operations in November made it possible to record progress across all key performance",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Equal-Weight Fund RSP Made $7.9 Billion In Gains In A Year. Its Owners Owed No Tax On Them",
+   "link": "https://www.trefis.com/stock/rsp/articles/639505/equal-weight-fund-rsp-made-7-9-billion-in-gains-in-a-year-its-owners-owed-no-tax-on-them/2026-12-29?.tsrc=rss",
+   "published": "2026-12-29T12:00:56.000Z",
+   "description": "Say you're thinking about buying RSP outside your retirement accounts. It's a fund that owns the S&P 500, the big US companies, in equal amounts.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "$100,000 In Nasdaq Fund QQQ: $50,000 Of It Copies Your S&P 500 Fund",
+   "link": "https://www.trefis.com/stock/qqq/articles/639503/100-000-in-nasdaq-fund-qqq-50-000-of-it-copies-your-s-p-500-fund/2026-12-29?.tsrc=rss",
+   "published": "2026-12-29T12:00:56.000Z",
+   "description": "Say you have $1 million in VOO. It is a fund of the S&P 500, about 500 of the biggest US companies. Now you put $100,000 into QQQ, a fund of about 100 big companies on the Nasdaq exchange. What did you just buy.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The “Magnificent Seven” Could See Slower Earnings Growth Than the Rest of the Market in 2027. Here's the ETF to Buy.",
+   "link": "https://www.fool.com/investing/2026/12/29/the-magnificent-seven-could-see-slower-earnings-growth-than-the-rest-of-the-market-in-2027-heres-the-etf-to-buy/?.tsrc=rss",
+   "published": "2026-12-29T12:02:02.000Z",
+   "description": "Broader earnings growth should mean broader stock performance in 2027.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Wall Street Sees a Fifth Straight Up Year for the S&P 500. The Last Fifth Year Was 2007",
+   "link": "https://247wallst.com/investing/2026/12/29/wall-street-sees-a-fifth-straight-up-year-for-the-sp-500-the-last-fifth-year-was-2007/?.tsrc=rss",
+   "published": "2026-12-29T12:02:29.000Z",
+   "description": "Strategists see nothing but upside for 2027, yet the last time stocks strung together this many winning years, the celebration ended badly. A rising-rate Fed and two key dates could decide whether history repeats.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+   "link": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+   "published": "2026-12-29T12:03:33.000Z",
+   "description": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "$100,000 In Bitcoin Fund GBTC Costs $1,250 A Year Extra. Leaving May Now Be Free Of Tax",
+   "link": "https://www.trefis.com/stock/gbtc/articles/639486/100-000-in-bitcoin-fund-gbtc-costs-1-250-a-year-extra-leaving-may-now-be-free-of-tax/2026-12-29?.tsrc=rss",
+   "published": "2026-12-29T12:05:41.000Z",
+   "description": "Say you own GBTC. It is a fund that holds bitcoin and nothing else. For a long time, it was the easy way to own some in a brokerage account.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Lesaka Technologies begins share buyback under $15M program",
+   "link": "https://www.investing.com/news/company-news/lesaka-technologies-begins-share-buyback-under-15m-program-93CH-5105927",
+   "published": "2026-12-29T12:08:28.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Vector Science files FDA 510(k) for VectorMist catheter device",
+   "link": "https://www.investing.com/news/company-news/vector-science-files-fda-510k-for-vectormist-catheter-device-93CH-5105928",
+   "published": "2026-12-29T12:08:29.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "PyroGenesis sells Montreal facility for $5.5M in sale-leaseback deal",
+   "link": "https://www.investing.com/news/company-news/pyrogenesis-sells-montreal-facility-for-55m-in-saleleaseback-deal-93CH-5105929",
+   "published": "2026-12-29T12:08:31.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "BioHarvest hits $100M in VINIA sales, lands first CDMO deal",
+   "link": "https://www.investing.com/news/company-news/bioharvest-hits-100m-in-vinia-sales-lands-first-cdmo-deal-93CH-5105930",
+   "published": "2026-12-29T12:08:42.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Liberty Global sells 56.8% Wyre stake to Ardian for €711m",
+   "link": "https://www.investing.com/news/company-news/liberty-global-sells-568-wyre-stake-to-ardian-for-711m-93CH-5105931",
+   "published": "2026-12-29T12:08:43.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Mobix Labs sees 10%-12% revenue rise in fiscal Q1 2027",
+   "link": "https://www.investing.com/news/company-news/mobix-labs-sees-1012-revenue-rise-in-fiscal-q1-2027-93CH-5105932",
+   "published": "2026-12-29T12:08:44.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "NGL Energy Partners Sells Grand Mesa Pipeline",
+   "link": "https://finance.yahoo.com/energy/articles/ngl-energy-partners-sells-grand-120919655.html?.tsrc=rss",
+   "published": "2026-12-29T12:09:19.000Z",
+   "description": "NGL Energy Partners (NGL) has executed a definitive agreement to sell its Grand Mesa Pipeline and re",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "European shares hover at 7-week highs amid Cuba caution, Fed cues",
+   "link": "https://www.investing.com/news/stock-market-news/european-shares-hover-at-7week-highs-amid--tech-caution-fed-cues-5105789",
+   "published": "2026-12-29T12:12:13.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "TJ Maxx, Ross vie for rural America in wave of small-town retail investment",
+   "link": "https://www.investing.com/news/stock-market-news/tj-maxx-ross-vie-for-rural-america-in-wave-of-smalltown-retail-investment-5105926",
+   "published": "2026-12-29T12:12:38.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Poundstretcher files for administration, putting 3,000 jobs at risk",
+   "link": "https://www.investing.com/news/stock-market-news/poundstretcher-files-for-administration-putting-3000-jobs-at-risk-5105934",
+   "published": "2026-12-29T12:13:06.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Where Will VDC Be in 20 Years? Here's What History Suggests.",
+   "link": "https://www.fool.com/investing/2026/12/29/where-will-vdc-be-in-20-years-here-s-what-history-suggests/?.tsrc=rss",
+   "published": "2026-12-29T12:20:02.000Z",
+   "description": "This consumer staples ETF has been on a hot streak in 2026, but its long-term track record points to slower-but-steady returns.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Nvidia vs Anthropic: Who will dominate the AI trade in 2027?",
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-vs-anthropic-who-will-dominate-the-ai-trade-in-2027-5105912",
+   "published": "2026-12-29T12:20:36.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?",
+   "link": "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories",
+   "published": "2026-12-29T12:28:00.000Z",
+   "description": "With the 10-year Treasury yield above 5%, economist Mark Zandi puts a number on how much more the economy can take. Plus, how Google got Gemini back in the AI race.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
+   "link": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories",
+   "published": "2026-12-29T12:30:00.000Z",
+   "description": "Databricks, Lambda AI and Nscale are other potential IPO candidates for 2027.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "published": "2026-12-29T12:30:00.000Z",
+   "description": "&#x201c;My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
   }
  ]
 }

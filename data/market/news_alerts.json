@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-29T04:02:04.928Z",
+ "generated_at": "2026-12-29T12:36:07.790Z",
  "alerts": [
+  {
+   "kind": "central_bank",
+   "severity": "warning",
+   "title": "Minutes of the Standards Advisory Panel - November 2026",
+   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+   "instruments": []
+  },
   {
    "kind": "news",
    "severity": "critical",
