@@ -254,10 +254,136 @@
    "tier": "major"
   },
   {
+   "title": "Glenbrook Capital buys $57,704 in SenesTech stock",
+   "link": "https://www.investing.com/news/insider-trading-news/glenbrook-capital-buys-57704-in-senestech-stock-93CH-5105719",
+   "published": "2026-12-29T02:46:04.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
    "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
    "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
    "published": "2026-12-29T02:47:37.000Z",
    "description": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Why is China Vanke stock sliding today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-china-vanke-stock-sliding-today-93CH-5105720",
+   "published": "2026-12-29T02:50:26.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "PU Prime’s Dream Fund Brings Christmas Gifts to 200 Children in Bogotá Through Community Initiative",
+   "link": "https://www.investing.com/news/company-news/pu-primes-dream-fund-brings-christmas-gifts-to-200-children-in-bogota-through-community-initiative-5105724",
+   "published": "2026-12-29T02:54:16.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin Futures Open Interest Hits 14-Month High As Traders Brace For A Big Price Move, Glassnode Says",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-futures-open-interest-hits-14-month-high-as-traders-brace-for-a-big-price-move-glassnode-says/cNdwXzzRaaq?.tsrc=rss",
+   "published": "2026-12-29T02:58:05.000Z",
+   "description": "Bitcoin buyers returned over the holidays, but the premium to keep long positions open remained small, suggesting limited appetite from bulls.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Overnight Amid Cuba Attacks — DIA, IONQ, USAR, AZN In Focus",
+   "link": "https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-trump-cuba-attacks-fed-minutes-santa-rally/cNdwgGTRaaA?.tsrc=rss",
+   "published": "2026-12-29T02:59:35.000Z",
+   "description": "The U.S. launched strikes on Cuba’s capital, Havana, on Monday, destroying a military facility and a naval shipyard, sending markets lower after two consecutive sessions of gains.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
+   "link": "https://www.thestreet.com/investing/stocks/nvidia-micron-stocks-sp-500-2027-earnings-fate?.tsrc=rss",
+   "published": "2026-12-29T03:03:00.000Z",
+   "description": "Two chip giants carry almost half the load.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Paysafe risk chief Richard Swales sells $47k in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/paysafe-risk-chief-richard-swales-sells-47k-in-company-stock-93CH-5105725",
+   "published": "2026-12-29T03:15:49.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Chinese AI app Tipsy doubles valuation to over $1 billion, Bloomberg reports",
+   "link": "https://www.investing.com/news/stock-market-news/chinese-ai-app-tipsy-doubles-valuation-to-over-1-billion-bloomberg-reports-5105727",
+   "published": "2026-12-29T03:24:30.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Moderna (MRNA) Hits a Wall Before 2027 After an 858% Run",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-mrna-hits-wall-2027-033111399.html?.tsrc=rss",
+   "published": "2026-12-29T03:31:11.000Z",
+   "description": "Moderna Inc. (NASDAQ:MRNA) is one of the 10 Stocks Investors Are Dumping Ahead of 2027. Moderna dropped for a second day on Monday, losing 6.39 percent to close at $234.82 apiece, on what appeared to be caused by profit-taking following this year’s impressive run. The stock soared by as much as 858 percent this year […]",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs",
+   "link": "https://www.investing.com/news/stock-market-news/asia-stocks-rebound-as-investors-shrug-off-us-strikes-on-cuba-chip-curbs-5105729",
+   "published": "2026-12-29T03:33:39.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Hong Kong home prices ease for a second month in November",
+   "link": "https://www.investing.com/news/economy-news/hong-kong-home-prices-ease-for-a-second-month-in-november-5105730",
+   "published": "2026-12-29T03:36:17.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Trump’s Taiwan remarks raise concerns over US policy shift",
+   "link": "https://www.investing.com/news/stock-market-news/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-5105728",
+   "published": "2026-12-29T03:42:20.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
+   "link": "https://www.fool.com/investing/2026/12/28/nvidia-is-down-over-20-for-2026-the-s-and-p-500-is-up-8-here-s-what-usd10-000-in-each-could-be-worth-in-2030/?.tsrc=rss",
+   "published": "2026-12-29T03:50:02.000Z",
+   "description": "Nvidia should crush the S&P 500 over the next few years.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
+   "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+   "published": "2026-12-29T03:55:19.000Z",
+   "description": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
    "source": "CNBC (top news)",
    "sourceId": "cnbc_top",
    "tier": "major"
