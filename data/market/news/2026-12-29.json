@@ -837,6 +837,312 @@
    "source": "MarketWatch (top stories)",
    "sourceId": "mw_top",
    "tier": "major"
+  },
+  {
+   "title": "How weak U.S. Treasury auctions are leading global bond markets lower",
+   "link": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
+   "published": "2026-12-29T12:36:00.000Z",
+   "description": "It&#x2019;s been a difficult year for bond markets with surging demand from hyperscalers colliding with record government deficits and mounting inflationary pressures.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "What Next For Clear Secure Stock After The Jump?",
+   "link": "https://www.trefis.com/stock/you/articles/639828/what-next-for-clear-secure-stock-after-the-jump/2026-12-29?.tsrc=rss",
+   "published": "2026-12-29T12:50:39.000Z",
+   "description": "Clear Secure stock rose 6.5% on Monday, December 28, while the S&P 500 slipped 0.2%. The company had no earnings report on the calendar and no S&P index change from December 22 to December 28, and it filed nothing with the SEC on December 28. The gain stood apart from its group, so what matters now is its next report, on the quarter that ends in December, and whether revenue lands in the range the company set.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
+   "link": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html",
+   "published": "2026-12-29T12:53:48.000Z",
+   "description": "China bought more than 700,000 metric tons of U.S. soybeans overnight, Reuters reported, bringing Beijing closer ​to fulfilling its annual ​commitment.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "What if the market’s next big pain trade is higher rates and lower stocks?",
+   "link": "https://finance.yahoo.com/markets/articles/market-next-big-pain-trade-125825373.html?.tsrc=rss",
+   "published": "2026-12-29T12:58:25.000Z",
+   "description": "Investing.com -- Investors may be caught off guard by higher interest rates and lower stock prices in 2027, according to BTIG, which believes most of the market expects rates to fall.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Rio Grande Resources Secures Federal and State Permits for Inaugural 4,000 m Drill Program at Poverty Creek Gold-Silver Project, New Mexico",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/rio-grande-resources-secures-federal-130000183.html?.tsrc=rss",
+   "published": "2026-12-29T13:00:00.000Z",
+   "description": "Fully Permitted Inaugural 10-Hole Drill Program Targeting Depths of up to 1,300 Feet (396 Metres) per Hole is Expected to Commence in Early January 2027VANCOUVER, BC / ACCESS Newswire / December 29, 2026 / Ltd. (CSE:RGR)(OTCQB:RGRLF) (\"Rio Grande\" or \"RIO\" or the \"Company\") is pleased to announce that it has secured federal and state regulatory permits for its highly anticipated inaugural drill program at the Poverty Creek area of the Company's 100%-owned Winston Gold-Silver Project (\"Winston\" o",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "How Trump’s Cuba gamble could hit British gas bills",
+   "link": "https://uk.finance.yahoo.com/news/trump-cuba-gamble-could-hit-130047785.html?.tsrc=rss",
+   "published": "2026-12-29T13:00:47.000Z",
+   "description": "When US Air Force F-35s attacked Cuba’s naval shipyard in Havana’s Casablanca district early on Dec 28, global energy traders barely blinked.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Canada futures slip as stocks reopen after holiday; 5% yields, Cuba strikes weigh",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/canada-futures-slip-stocks-reopen-130341046.html?.tsrc=rss",
+   "published": "2026-12-29T13:03:41.000Z",
+   "description": "Investing.com - Futures tracking Canada’s main stock index slipped 0.3% on Tuesday as Bay Street prepared to reopen from the Boxing Day holiday, catching up to a softer Wall Street handover, elevated U.S. Treasury yields, and fresh geopolitical nerves entering the final three trading sessions of 2026.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "4 S&P 500 Healthcare Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
+   "link": "https://247wallst.com/investing/2026/12/29/4-sp-500-healthcare-dividend-stocks-that-struggled-in-2026-and-can-rebound-in-2027/?.tsrc=rss",
+   "published": "2026-12-29T13:05:12.000Z",
+   "description": "While the S&P 500 climbed in 2026, four big healthcare payers of dividends stumbled, each for a different reason. One has a breakup plan, another a pet-owner problem. Which comeback looks strongest, and what could derail it?",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Waiting On Nvidia Paid Off Only Half The Time",
+   "link": "https://www.trefis.com/stock/nvda/articles/639784/waiting-on-nvidia-paid-off-only-half-the-time/2026-12-29?.tsrc=rss",
+   "published": "2026-12-29T13:05:19.000Z",
+   "description": "If you've been holding off on buying Nvidia until the new China chip decision hits the stock, the plan makes sense on its face: let the bad news land, then buy cheaper. Nvidia's own history doesn't back it up. Since 2003 the stock has had 75 days when it fell 5% or more while the broader market held, and a month later it was cheaper only about half the time. Waiting for the hit has been a coin flip, so the better question is whether you could own Nvidia through a fall that keeps going.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "3 Dividend Stocks to Watch as Tanker Rates Surge in 2026",
+   "link": "https://finance.yahoo.com/energy/articles/3-dividend-stocks-watch-tanker-130714611.html?.tsrc=rss",
+   "published": "2026-12-29T13:07:14.000Z",
+   "description": "Oil is still flowing, but the Hormuz crisis and Iran war have turned the tanker world into one of the loudest pricing stories of 2026, with supertanker rates peaking above US$1.4m a day and profits for major crude carriers sitting around US$27b year to date. Dividend hunters suddenly have fresh reasons to look at energy infrastructure and shipping exposure. This article unpacks three stocks linked to this freight shock and how this backdrop could matter for your portfolio. The three stocks...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stocks making the biggest moves premarket: IonQ, Coinbase, Broadcom & more",
+   "link": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-29T13:07:23.000Z",
+   "description": "Follow along as CNBC highlights the biggest moves of the day.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "US Stock Market Today: S&P 500 Futures Edge Lower As Higher Rates Tighten Screws",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130726886.html?.tsrc=rss",
+   "published": "2026-12-29T13:07:26.000Z",
+   "description": "The Morning Bull - US Market Morning Update Tuesday, Dec, 29 2026 US futures point slightly lower as investors center on rates, not headlines. The mood is cautious. The latest 25 basis point Fed hike and an explicit signal of more tightening in 2027 are setting the tone before the open. The 10 year Treasury yield sits at 5.04%, alongside a 30 year mortgage rate of 7.21%. Those levels, combined with markets pricing an 89% probability of another rate increase in January, keep the focus firmly...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Lowe's Is Growing Around Its Do-It-Yourself Slowdown",
+   "link": "https://www.trefis.com/stock/low/articles/639799/lowe-s-is-growing-around-its-do-it-yourself-slowdown/2026-12-29?.tsrc=rss",
+   "published": "2026-12-29T13:10:16.000Z",
+   "description": "You may think of Lowe's Companies as the store homeowners visit for weekend projects, and you pay about 18 times its earnings over the past year for it, less than the S&P 500's roughly 22. On its February 2025 earnings call, management pointed to \"pressure on DIY discretionary spending\". On its November 18 call, it made its case through contractors, online sales and two acquired businesses. We think the do-it-yourself slowdown has not gone away, and Lowe's is growing around it.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why Caterpillar Is More Than A Data-Center Power Stock",
+   "link": "https://www.trefis.com/stock/cat/articles/639795/why-caterpillar-is-more-than-a-data-center-power-stock/2026-12-29?.tsrc=rss",
+   "published": "2026-12-29T13:10:16.000Z",
+   "description": "It's easy to think of Caterpillar today as a maker of power equipment for data centers, and that is what management talked up on its October 29 call. Sales of its power-generation equipment to end customers grew 75% in the September quarter, driven by turbines and large engines for data centers, management said. What management no longer emphasizes is the merchandising programs it credited in 2025 with lifting machine sales. We think that quiet change is reassuring, because Caterpillar's constru",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "I&#x2019;m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
+   "link": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
+   "published": "2026-12-29T13:11:00.000Z",
+   "description": "&#x201c;Would allocating 1% to 5% of my portfolio to prediction markets be prudent, and could it provide a meaningful hedge against broader market risk?&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Burford Capital updates executive contracts and grants long-term RSU awards",
+   "link": "https://www.investing.com/news/sec-filings/burford-capital-updates-executive-contracts-and-grants-longterm-rsu-awards-93CH-5106020",
+   "published": "2026-12-29T13:15:55.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Clearmind completes first AUD patient cohort dosing in trial",
+   "link": "https://www.investing.com/news/company-news/clearmind-completes-first-aud-patient-cohort-dosing-in-trial-93CH-5106024",
+   "published": "2026-12-29T13:20:25.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Maple Leaf Foods COO Adam Grogan dies unexpectedly",
+   "link": "https://www.investing.com/news/company-news/maple-leaf-foods-coo-adam-grogan-dies-unexpectedly-93CH-5106025",
+   "published": "2026-12-29T13:20:26.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "SES AI signs LOI for up to 250,000 drone battery cells",
+   "link": "https://www.investing.com/news/company-news/ses-ai-signs-loi-for-up-to-250000-drone-battery-cells-93CH-5106026",
+   "published": "2026-12-29T13:20:32.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitrue AI Adds a Real-Time News Terminal to the Chart",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitrue-ai-adds-a-realtime-news-terminal-to-the-chart-5106031",
+   "published": "2026-12-29T13:22:47.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Teucrium Commodity Trust to liquidate 7RCC Spot Bitcoin and Carbon Credit ETF",
+   "link": "https://www.investing.com/news/sec-filings/teucrium-commodity-trust-to-liquidate-7rcc-spot-bitcoin-and-carbon-credit-etf-93CH-5106032",
+   "published": "2026-12-29T13:22:49.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Factbox-Global finance industry grapples with surge in cyberattacks",
+   "link": "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5106010",
+   "published": "2026-12-29T13:24:17.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Chevron Owners Are Watching The Wrong Price",
+   "link": "https://www.trefis.com/stock/cvx/articles/639829/chevron-owners-are-watching-the-wrong-price/2026-12-29?.tsrc=rss",
+   "published": "2026-12-29T13:25:24.000Z",
+   "description": "Most people who own Chevron think of it as an oil company, so they watch the price of crude. The stock returned about 47% with dividends over the past year, against about 8% for the S&P 500. But in the three months to September, Chevron's oil and gas fields earned less while its refineries earned more, and management expects refining margins to ease in time. So we think the next six months for Chevron turn on how long those refining profits last. Below are the events most likely to move Chevron",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Carnival's $2.3 Billion Fuel Bill Matters More Than Cuba",
+   "link": "https://www.trefis.com/stock/ccl/articles/639825/carnival-s-2-3-billion-fuel-bill-matters-more-than-cuba/2026-12-29?.tsrc=rss",
+   "published": "2026-12-29T13:25:24.000Z",
+   "description": "When cruise stocks drop on the day the US strikes Cuba, the natural reading is that the risk sits on the map. Carnival Corporation fell about 2% on Monday while the S&P 500 fund barely moved, and cruise lines were singled out among the day's movers. Yet oil, the price that sets Carnival's fuel bill, fell that day. We think Cuba is the headline, while the bill that decides Carnival's profit is fuel, paid by a company that still owes far more than its main rival relative to its stock market value.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Hoth Therapeutics reports GDNF preclinical data in liver disease",
+   "link": "https://www.investing.com/news/company-news/hoth-therapeutics-reports-gdnf-preclinical-data-in-liver-disease-93CH-5106049",
+   "published": "2026-12-29T13:32:31.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Wall St set for muted open as AI trade worries, rising yields dent sentiment",
+   "link": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
+   "published": "2026-12-29T13:36:17.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Geopolitics, Labor Market and AI Among Key Factors Shaping Canada's Economic Outlook for New Year, TD Says",
+   "link": "https://finance.yahoo.com/economy/articles/geopolitics-labor-market-ai-among-133620816.html?.tsrc=rss",
+   "published": "2026-12-29T13:36:20.000Z",
+   "description": "Canada's economic outlook for 2027 will depend on geopolitical developments, US trade relations, lab",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "PetMeds closes $30.75M sale-leaseback, targets $20M cost cuts",
+   "link": "https://www.investing.com/news/company-news/petmeds-closes-3075m-saleleaseback-targets-20m-cost-cuts-93CH-5106053",
+   "published": "2026-12-29T13:36:32.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Here&#x2019;s how to get your spark back at work in the new year",
+   "link": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
+   "published": "2026-12-29T13:38:00.000Z",
+   "description": "U.S. worker engagement fell to 29% this year &#x2014; the lowest it&#x2019;s been since 2011.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
+   "link": "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html",
+   "published": "2026-12-29T13:40:11.000Z",
+   "description": "BTIG blamed weaker cryptocurrency prices and a recent security incident involving corporate funds for its reduced share price forecast.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-134109778.html?.tsrc=rss",
+   "published": "2026-12-29T13:41:09.000Z",
+   "description": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.03% and the actively t",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Update: US Equity Futures Drop Slightly Pre-Bell as Traders Continue to Assess Impact of US Attack on Cuba",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-drop-slightly-134904039.html?.tsrc=rss",
+   "published": "2026-12-29T13:49:04.000Z",
+   "description": "(Updates with economic data, recent oil price movement, world markets' overview and corporate stock",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+   "link": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+   "published": "2026-12-29T13:58:12.000Z",
+   "description": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Why Cuba isn’t moving markets",
+   "link": "https://finance.yahoo.com/video/why-cuba-isnt-moving-markets-135929636.html?.tsrc=rss",
+   "published": "2026-12-29T13:59:29.000Z",
+   "description": "After a brief uptick following the reported US attack on Cuba, markets (^GSPC, ^IXIC, ^DJI) are mixed just days later. Roundhill Investments chief investment strategist Drew Pettit joins Jake Conley and Brooke DiPalma on The 8:30 to discuss why it isn't having a greater impact on markets.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
   }
  ]
 }
