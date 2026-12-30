@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:56:19.757Z",
+ "updated": "2026-12-30T02:43:01.365Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
@@ -4860,7 +4860,7 @@
    "country": "United States",
    "title": "Crude Oil Inventories",
    "impact": "low",
-   "forecast": "-0.5M",
+   "forecast": "0.5M",
    "previous": "0.8M",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"
@@ -4937,7 +4937,7 @@
    "country": "United States",
    "title": "Natural Gas Storage",
    "impact": "low",
-   "forecast": null,
+   "forecast": "-92B",
    "previous": "-101B",
    "actual": null,
    "source": "Forex Factory weekly calendar (faireconomy.media)"

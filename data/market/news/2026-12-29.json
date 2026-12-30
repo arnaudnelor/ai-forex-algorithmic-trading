@@ -1809,6 +1809,114 @@
    "source": "Investing.com (news)",
    "sourceId": "investing",
    "tier": "aggregator"
+  },
+  {
+   "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Reuters",
+   "link": "https://www.cnbc.com/2026/12/29/trump-briefed-israeli-intelligence-cuba-drone-threat.html",
+   "published": "2026-12-29T22:58:16.000Z",
+   "description": "President Trump received information from Israeli intelligence that indicated Iran had delivered drones to Cuba, which they could use to attack the U.S.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
+   "link": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1",
+   "published": "2026-12-29T23:02:55.000Z",
+   "description": "Court says letting Wall Street firms pay $100,000 a month to view market-moving posts early is most likely against the law",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "AI&#x2019;s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+   "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+   "published": "2026-12-29T23:11:00.000Z",
+   "description": "Some experts see the coming hearings as just &#x2018;political theater,&#x2019; while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Did Pipeline And Carbon Storage Plans Just Shift Suncor's (TSX:SU) Investment Narrative?",
+   "link": "https://finance.yahoo.com/energy/articles/did-pipeline-carbon-storage-plans-231246951.html?.tsrc=rss",
+   "published": "2026-12-29T23:12:46.000Z",
+   "description": "Suncor Energy is part of a Canadian oilsands alliance preparing for key 2027 milestones, including the proposed Pacific Link crude pipeline from Edmonton to the west coast and the Pathways carbon storage project, following recent sector updates on regulatory filings and project timing. The coordination between Pacific Link capacity planning and the Pathways emissions storage initiative signals that future oilsands output and carbon management could be increasingly linked for Suncor Energy’s...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why Micron Stock Keeps Falling",
+   "link": "https://www.fool.com/investing/2026/12/29/why-micron-stock-keeps-falling/?.tsrc=rss",
+   "published": "2026-12-29T23:25:01.000Z",
+   "description": "The memory shortage has been great for Micron. Investors are wondering how much longer it will last.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "If You Invest $1,000 in VOO Today, Here's What History Says It Could Be Worth in 10 Years",
+   "link": "https://www.fool.com/investing/2026/12/29/if-you-invest-usd1-000-in-voo-today-here-s-what-history-says-it-could-be-worth-in-10-years/?.tsrc=rss",
+   "published": "2026-12-29T23:25:02.000Z",
+   "description": "The Vanguard S&P 500 ETF is still a rock-solid long-term investment.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Should You Buy Boeing Stock Now Or Wait?",
+   "link": "https://www.trefis.com/stock/ba/articles/639225/should-you-buy-boeing-stock-now-or-wait/2026-12-29?.tsrc=rss",
+   "published": "2026-12-29T23:29:04.000Z",
+   "description": "Boeing stock has lost more than a third of its value since its late-January high, and it has not bounced back. At about $162 a share, the price appears to assume Boeing could soon turn its sales into far more cash, even though its airplane business still runs at a loss. If you want to own Boeing, the question is whether buying now is too early.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/?.tsrc=rss",
+   "published": "2026-12-29T23:40:08.000Z",
+   "description": "Geopolitical tensions and renewed pressure on technology stocks rattled Wall Street as investors reassessed the outlook for equities heading into 2027.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Nordson Stock Has One Thing Left To Prove",
+   "link": "https://www.trefis.com/stock/ndsn/articles/639178/nordson-stock-has-one-thing-left-to-prove/2026-12-29?.tsrc=rss",
+   "published": "2026-12-29T23:47:04.000Z",
+   "description": "Nordson shares have returned more than a third over the past year with dividends included, while the S&P 500 returned about 9%. The company's fastest-growing business now brings in about a quarter of its sales, and whether that growth keeps going is not settled. That matters to anyone who owns the stock at its current price.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why Fortinet Stock Was Up Today",
+   "link": "https://www.fool.com/investing/2026/12/29/why-fortinet-stock-is-up-today/?.tsrc=rss",
+   "published": "2026-12-29T23:53:02.000Z",
+   "description": "A hack at Google is giving cybersecurity stocks a lift, and Fortinet was already on a tear.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why Brink's Stock Topped the Market on Tuesday",
+   "link": "https://www.fool.com/investing/2026/12/29/why-brink-s-stock-topped-the-market-on-tuesday/?.tsrc=rss",
+   "published": "2026-12-29T23:53:11.000Z",
+   "description": "An analyst at a prominent white-shoe investment bank substantially raised his price target.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+   "published": "2026-12-29T23:59:49.000Z",
+   "description": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
   }
  ]
 }
