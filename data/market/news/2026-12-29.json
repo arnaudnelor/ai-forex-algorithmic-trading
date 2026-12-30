@@ -1226,6 +1226,15 @@
    "tier": "major"
   },
   {
+   "title": "Cash, paper and landline phones. These stocks win as cyber risks mount in 2027",
+   "link": "https://www.cnbc.com/2026/12/29/cash-paper-and-landline-phones-these-stocks-win-as-cyber-risks-mount-in-2027-.html",
+   "published": "2026-12-29T17:01:54.000Z",
+   "description": "Analog transactions, records and devices are suddenly back in vogue.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
    "title": "&#x2018;The house feels hostile as we age&#x2019;: We spent $35,000 making our &#x2018;forever&#x2019; home safe for our retirement",
    "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
    "published": "2026-12-29T17:04:00.000Z",
@@ -1809,6 +1818,15 @@
    "source": "Investing.com (news)",
    "sourceId": "investing",
    "tier": "aggregator"
+  },
+  {
+   "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+   "link": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+   "published": "2026-12-29T22:24:58.000Z",
+   "description": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
   },
   {
    "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Reuters",

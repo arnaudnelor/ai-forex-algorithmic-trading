@@ -369,6 +369,393 @@
    "source": "Investing.com (news)",
    "sourceId": "investing",
    "tier": "aggregator"
+  },
+  {
+   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+   "published": "2026-12-30T04:51:27.000Z",
+   "description": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Wild swings in metals markets leave traders bracing for turbulence ahead",
+   "link": "https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee?syn-25a6b1a6=1",
+   "published": "2026-12-30T05:00:13.000Z",
+   "description": "‘Insanely volatile’ trading triggered by geopolitics, speculators and global race for resources",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
+   "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+   "published": "2026-12-30T05:00:13.000Z",
+   "description": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure is expected to be $1.2tn in 2027",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Biggest hedge funds thrive in banner fundraising year for sector",
+   "link": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
+   "published": "2026-12-30T05:00:13.000Z",
+   "description": "Industry benefited from investor fatigue with the private equity sector after years of low distributions",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Year in a word: Chokepoint",
+   "link": "https://www.ft.com/content/84dd0eeb-50b0-4b0b-adf9-3bbbe10e7c5a?syn-25a6b1a6=1",
+   "published": "2026-12-30T05:00:13.000Z",
+   "description": "A narrow waterway in the Gulf proved to be a source of leverage",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Bitcoin heads for worst year since FTX collapse over encryption fears",
+   "link": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7?syn-25a6b1a6=1",
+   "published": "2026-12-30T05:00:24.000Z",
+   "description": "Investors worry that advances in AI and quantum computing could leave wallets open to attack",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "published": "2026-12-30T06:23:11.000Z",
+   "description": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+   "link": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+   "published": "2026-12-30T06:44:35.000Z",
+   "description": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Solana Had Only 2 Green Months in 2026. Can 2027 Break the Pattern?",
+   "link": "https://beincrypto.com/solana-price-record-losing-months-2026/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-30T08:28:35.000Z",
+   "description": "Solana price is set to end 2026 with a record 10 losing months as Solana ETFs post their first quarterly outflow.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "S&P 500 Flashes First ‘Death Cross’ Since Trump’s Liberation Day — Strategist Flags Bigger Threat To AI Boom In 2027",
+   "link": "https://stocktwits.com/news-articles/markets/equity/sp500-first-death-cross-trump-liberation-day-strategist-threat-ai-boom-2027/cNdyM3nRaQE?.tsrc=rss",
+   "published": "2026-12-30T08:36:29.000Z",
+   "description": "Historically, the S&P 500 was higher a year after a death cross 71.1% of the time, gaining an average of 6.4%.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Some Analysts See Bitcoin at $100,000. Bettors Are Not Convinced",
+   "link": "https://beincrypto.com/bitcoin-100000-2027-analysts-bettors/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-30T09:08:19.000Z",
+   "description": "Standard Chartered expects Bitcoin at $100,000 by the end of 2027. Polymarket traders give that price just over a 1-in-4 chance.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "DAL And RCL Crushed Travel Peers In 2026 – How Delta Airlines And Royal Caribbean Outran Energy Shock",
+   "link": "https://stocktwits.com/news-articles/markets/equity/dal-rcl-crushed-travel-peers-2026-delta-airlines-royal-caribbean-outran-energy-shock/cNdyHJdRaQ4?.tsrc=rss",
+   "published": "2026-12-30T09:16:58.000Z",
+   "description": "Delta and Royal Caribbean outperformed travel rivals in 2026 despite soaring fuel costs, as premium customers and pricing power lifted the stocks.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Berkshire Hathaway Stock Is on Pace for Its 11th Straight Winning Year. Can It Win Again in 2027?",
+   "link": "https://www.fool.com/investing/2026/12/30/berkshire-hathaway-stock-is-on-pace-for-its-11th-straight-winning-year-can-it-win-again-in-2027/?.tsrc=rss",
+   "published": "2026-12-30T09:22:02.000Z",
+   "description": "Berkshire Hathaway is built for this.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Fed minutes, AI financing and cyberattacks - what’s moving markets",
+   "link": "https://finance.yahoo.com/markets/articles/fed-minutes-ai-financing-cyberattacks-093439242.html?.tsrc=rss",
+   "published": "2026-12-30T09:34:39.000Z",
+   "description": "Investing.com - OpenAI highlighted the enormous capital commitments underpinning the sector’s expansion. At the same time, a wave of cyberattacks, including a reported breach involving Google’s Gemini AI models, added to concerns about the security risks accompanying increasingly powerful artificial intelligence tools.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bulgaria's stock market beat Wall Street: How did the rest of Europe fare in 2026?",
+   "link": "https://www.euronews.com/2026/12/30/bulgarias-stock-market-beat-wall-street-how-did-the-rest-of-europe-fare-in-2026?.tsrc=rss",
+   "published": "2026-12-30T09:48:18.000Z",
+   "description": "One European stock market nearly doubled in 2026, while Wall Street gained just 8%. Euronews ranked 24 European markets, with two neighbours on the Danube taking the top spots.View on euronews",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "21shares Adds Ethereum, Solana and Dogecoin ETFs to Its List of U.S. Fund Closures",
+   "link": "https://unchainedcrypto.com/21shares-adds-ethereum-solana-and-dogecoin-etfs-to-its-list-of-u-s-fund-closures/?.tsrc=rss",
+   "published": "2026-12-30T10:00:36.000Z",
+   "description": "Nine of the issuer’s 15 U.S. ETFs are now set to close, and together they hold about 2% of its U.S. fund assets.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years",
+   "link": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
+   "published": "2026-12-30T10:03:00.000Z",
+   "description": "Rob Gronkowski may be known for his larger-than-life personality, Super Bowl rings, and party-boy reputation, but the NFL legend has revealed that when it comes to money, he has been surprisingly conservative.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Prediction: A Bear Market Is Coming. This Investing Strategy Is the Best Way to Prepare.",
+   "link": "https://www.fool.com/investing/2026/12/30/prediction-a-bear-market-is-coming-this-investing-strategy-is-the-best-way-to-prepare/?.tsrc=rss",
+   "published": "2026-12-30T10:10:01.000Z",
+   "description": "Stocks have soared in recent years, but the momentum is slowing.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+   "link": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+   "published": "2026-12-30T10:13:40.000Z",
+   "description": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Will the Santa Claus rally show up for Wall Street this year?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-rally-show-wall-101423844.html?.tsrc=rss",
+   "published": "2026-12-30T10:14:23.000Z",
+   "description": "Investing.com -- Wall Street’s Santa Claus rally window opened on Thursday, but technical analysts say weak market breadth and a looming bearish chart signal known as a death cross are at odds with hopes for a strong finish.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "&#x2018;I found him researching a trip to Japan&#x2019;: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+   "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+   "published": "2026-12-30T10:15:00.000Z",
+   "description": "&#x201c;I don&#x2019;t like the idea of him being retired while I&#x2019;m still working.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "published": "2026-12-30T10:15:02.000Z",
+   "description": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Moderna avoids $1.3 billion payout in Covid vaccine patent case",
+   "link": "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html",
+   "published": "2026-12-30T10:17:05.000Z",
+   "description": "The U.S. Court of Appeals for the Federal Circuit said a federal law shielded Moderna from owing more money to Arbutus Biopharma and Genevant Sciences.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Prediction: A $1,000 Investment in AMD Stock Will Be Worth This Much in 5 Years",
+   "link": "https://www.fool.com/investing/2026/12/30/prediction-a-usd1-000-investment-in-amd-stock-will-be-worth-this-much-in-5-years/?.tsrc=rss",
+   "published": "2026-12-30T10:26:01.000Z",
+   "description": "AMD is primed for a big jump over the next five years, even in a conservative scenario.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "SCHD Beat the S&P 500 in 2026. Can It Do It Again in 2027?",
+   "link": "https://247wallst.com/investing/etf/2026/12/30/schd-beat-the-sp-500-in-2026-can-it-do-it-again-in-2027/?.tsrc=rss",
+   "published": "2026-12-30T10:26:48.000Z",
+   "description": "Investors who dumped this dividend ETF during the 2023 bull run are now rushing back. A rules-based index quietly set up its portfolio before the AI bubble cracked, and the real question is whether that luck holds or the skill behind it does.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Can the S&P 500 Rally Without a Rate Cut in 2027? The Case For and Against",
+   "link": "https://beincrypto.com/raymond-james-fed-signal-lift-stocks/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-30T10:50:24.000Z",
+   "description": "Raymond James CIO Larry Adam sees the end of Fed hikes as a catalyst for stocks, but another strategist sees a drop risk.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Crude Oil, Tech Auto Outlook Lift Asian Stock Marlets",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/crude-oil-tech-auto-outlook-105404426.html?.tsrc=rss",
+   "published": "2026-12-30T10:54:04.000Z",
+   "description": "Asian stock markets gained ground on Wednesday, as tech issues held firm, China automakers gained on",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Clifton Mining Company (OTCBB: CFTN) (Clifton) - \"December 2026 Report\"",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/clifton-mining-company-otcbb-cftn-110000632.html?.tsrc=rss",
+   "published": "2026-12-30T11:00:00.000Z",
+   "description": "Notice of December 2026 Distribution – American Silver, LLC declared a $0.85 per member share distribution, which totaled $1,564,071.40 distributed to the Company, its largest single shareholder. For more information about the American Silver, LLC companies and products, please see the following websites: https://silverbiotics.com/, www.ablmedical.com, and https://ablmfg.com/.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The Q-day threat became real this year. It might get even more real in 2027.",
+   "link": "https://finance.yahoo.com/technology/article/the-q-day-threat-became-real-this-year-it-might-get-even-more-real-in-2027-110000565.html?.tsrc=rss",
+   "published": "2026-12-30T11:00:00.000Z",
+   "description": "Next year will be defined by companies bracing for a new computing paradigm.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "How to thrive in volatile markets",
+   "link": "https://www.ft.com/content/6a94a2ee-cba9-410a-ad85-e7d09ef7e2d9?syn-25a6b1a6=1",
+   "published": "2026-12-30T11:00:03.000Z",
+   "description": "Stoicism, diversification and taking a long view can all help",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Tech investors power record year for sports team takeovers",
+   "link": "https://www.ft.com/content/236a090e-fb4d-497c-8bac-1222342a4b0e?syn-25a6b1a6=1",
+   "published": "2026-12-30T11:00:03.000Z",
+   "description": "Lakers and Seahawks deals lead $62bn M&A boom as the super-rich seek assets immune to AI disruption",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+   "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits?.tsrc=rss",
+   "published": "2026-12-30T11:01:03.000Z",
+   "description": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Accelerant Holdings shareholders approve merger with Cherry Tree BidCo",
+   "link": "https://www.investing.com/news/sec-filings/accelerant-holdings-shareholders-approve-merger-with-cherry-tree-bidco-93CH-5107201",
+   "published": "2026-12-30T11:06:24.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027",
+   "link": "https://stocktwits.com/news-articles/markets/equity/tesla-gains-since-spacex-merger-talks-collapsed-signal-shift-in-investor-focus-says-baird-flags-two-potential-catalysts-for-2027/cNdyU4ERaQa?.tsrc=rss",
+   "published": "2026-12-30T11:06:32.000Z",
+   "description": "Baird expects Tesla to gradually ramp up Optimus production at its Fremont facility.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Coinbase stock rating reiterated by William Blair amid crypto winter",
+   "link": "https://www.investing.com/news/analyst-ratings/coinbase-stock-rating-reiterated-by-william-blair-amid-crypto-winter-93CH-5107206",
+   "published": "2026-12-30T11:07:01.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Fed minutes to detail debate over inflation, longer-term economic changes",
+   "link": "https://www.investing.com/news/economy-news/fed-minutes-to-detail-debate-over-inflation-longerterm-economic-changes-5107207",
+   "published": "2026-12-30T11:07:14.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "European shares extend gains to 9th session, shrugging off cyberattack jitters",
+   "link": "https://www.investing.com/news/stock-market-news/european-shares-extend-gains-to-9th-session-shrugging-off-cyberattack-jitters-5107133",
+   "published": "2026-12-30T11:10:16.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "News Corp confirms ongoing $1 billion stock repurchase program",
+   "link": "https://www.investing.com/news/sec-filings/news-corp-confirms-ongoing-1-billion-stock-repurchase-program-93CH-5107210",
+   "published": "2026-12-30T11:10:19.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "How InvestingPro’s Fair Value spotted Sirius XM’s 63% rally",
+   "link": "https://www.investing.com/news/investment-ideas/how-investingpros-fair-value-spotted-sirius-xms-63-rally-93CH-5107211",
+   "published": "2026-12-30T11:11:15.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Ford names new China president to accelerate transformation",
+   "link": "https://www.investing.com/news/stock-market-news/ford-names-new-china-president-to-accelerate-transformation-5107185",
+   "published": "2026-12-30T11:12:23.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Analysis-Investors eye space as extension of AI infrastructure bets​",
+   "link": "https://www.investing.com/news/economy-news/analysisinvestors-eye-space-as-extension-of-ai-infrastructure-bets-5107202",
+   "published": "2026-12-30T11:12:40.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Circle Internet Group stock rating reiterated by William Blair amid crypto headwinds",
+   "link": "https://www.investing.com/news/analyst-ratings/circle-internet-group-stock-rating-reiterated-by-william-blair-amid-crypto-headwinds-93CH-5107213",
+   "published": "2026-12-30T11:12:54.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Musk’s Tesla set to end delivery slump as Europe gains offset China, US declines",
+   "link": "https://www.investing.com/news/stock-market-news/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines-5107188",
+   "published": "2026-12-30T11:13:05.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
   }
  ]
 }

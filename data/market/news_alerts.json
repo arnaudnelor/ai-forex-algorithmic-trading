@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T03:46:42.557Z",
+ "generated_at": "2026-12-30T11:21:55.891Z",
  "alerts": [
   {
    "kind": "news",
@@ -15,13 +15,6 @@
    "severity": "warning",
    "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
    "detail": "Federal Reserve (press releases) · https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
-   "instruments": []
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Minutes of the Standards Advisory Panel - November 2026",
-   "detail": "Bank of England (news) · https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
    "instruments": []
   }
  ]
