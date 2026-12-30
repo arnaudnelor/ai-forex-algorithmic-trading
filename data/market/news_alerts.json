@@ -1,22 +1,11 @@
 {
- "generated_at": "2026-12-30T18:45:48.459Z",
+ "generated_at": "2026-12-30T19:34:46.809Z",
  "alerts": [
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Where Investors Are Moving Their Money After Bitcoin Just Crashed From $120K to $48K",
-   "detail": "Yahoo Finance (headlines) · https://247wallst.com/videos/where-investors-are-moving-their-money-after-bitcoin-just-crashed-from-120k-to-48k/?.tsrc=rss",
-   "instruments": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ]
-  },
   {
    "kind": "central_bank",
    "severity": "warning",
-   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-   "detail": "Federal Reserve (press releases) · https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "detail": "Federal Reserve (press releases) · https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
    "instruments": []
   }
  ]

@@ -1424,6 +1424,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next.",
+   "link": "https://www.fool.com/investing/2026/12/30/bitcoin-has-always-been-highly-cyclical-history-says-this-will-happen-next/?.tsrc=rss",
+   "published": "2026-12-30T18:30:01.000Z",
+   "description": "The world’s top cryptocurrency could be nearing its cyclical trough.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
    "title": "Exclusive-Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
    "link": "https://www.investing.com/news/stock-market-news/exclusivecyberattack-on-it-provider-affects-dozens-of-italian-financial-firms-sources-say-5107701",
    "published": "2026-12-30T18:30:25.000Z",
@@ -1448,6 +1457,240 @@
    "description": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
    "source": "MarketWatch (top stories)",
    "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Sector Update: Energy Stocks Decline in Afternoon Trading",
+   "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-decline-afternoon-184436023.html?.tsrc=rss",
+   "published": "2026-12-30T18:44:36.000Z",
+   "description": "Energy stocks were lower Wednesday afternoon, with the NYSE Energy Sector Index decreasing 0.8% and",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Update: US Equity Indexes Fall as Markets Weigh Diverging Signals From Washington, Havana",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-markets-184945804.html?.tsrc=rss",
+   "published": "2026-12-30T18:49:45.000Z",
+   "description": "(Updates with economic data, recent oil price movement, world markets' overview, and corporate stock",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Cuba holds 4% of world's cobalt reserves but its main mine stands idle",
+   "link": "http://www.intellinews.com/cuba-holds-4-of-worlds-cobalt-reserves-but-its-main-mine-stands-idle/?.tsrc=rss",
+   "published": "2026-12-30T18:51:16.000Z",
+   "description": "IntelliNews summary: The widely quoted 6% share of world nickel reserves dates from 2021 and is probably below 4% now. Sherritt needs a second US licence and more than CAD500mn ($347mn) to restart the Moa mine.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Oklo Is Down 5% Today and 73% This Year as NuScale and Other Nuclear Stocks Slide. Can OKLO Stock Hit $25 by 2027?",
+   "link": "https://247wallst.com/investing/2026/12/30/oklo-is-down-5-today-and-73-this-year-as-nuscale-and-other-nuclear-stocks-slide-can-oklo-stock-hit-25-by-2027/?.tsrc=rss",
+   "published": "2026-12-30T18:53:32.000Z",
+   "description": "Oklo has shed most of its value this year, and a delayed Aurora timeline and a halved analyst target have shaken the believers. What would have to go right at the NRC and in customer contracts for the rebound to happen?",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins &#x2014; what&#x2019;s next?",
+   "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+   "published": "2026-12-30T18:54:00.000Z",
+   "description": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Snap to pay up to $500 million, overhaul platform to settle US teen addiction claims",
+   "link": "https://www.investing.com/news/stock-market-news/snapchat-parent-settles-with-states-over-claims-of-harm-to-teen-mental-health-5107427",
+   "published": "2026-12-30T18:54:41.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "European medtech stocks: valuation map and Smith & Nephew outlook",
+   "link": "https://finance.yahoo.com/healthcare/articles/european-medtech-stocks-valuation-map-185911972.html?.tsrc=rss",
+   "published": "2026-12-30T18:59:11.000Z",
+   "description": "Investing.com -- European medtech sentiment looks cautiously constructive. The evidence is mostly US-led, and no detailed European note was available in full.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "published": "2026-12-30T19:00:00.000Z",
+   "description": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "source": "Federal Reserve (press releases)",
+   "sourceId": "fed",
+   "tier": "official"
+  },
+  {
+   "title": "Banks tighten cyber defences amid wave of year-end attacks",
+   "link": "https://www.investing.com/news/stock-market-news/banks-tighten-cyber-defences-amid-wave-of-yearend-attacks-5107437",
+   "published": "2026-12-30T19:00:31.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
+   "link": "https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441",
+   "published": "2026-12-30T19:00:43.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Initial jobless claims headline Thursday’s economic calendar on New Year’s Eve",
+   "link": "https://www.investing.com/news/stock-market-news/initial-jobless-claims-headline-thursdays-economic-calendar-on-new-years-eve-93CH-5107724",
+   "published": "2026-12-30T19:00:43.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Sector Update: Financial Stocks Retreat Wednesday Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-wednesday-190045260.html?.tsrc=rss",
+   "published": "2026-12-30T19:00:45.000Z",
+   "description": "Financial stocks were lower in Wednesday afternoon trading, with the NYSE Financial Index decreasing",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "South Korea blocks Naver’s $11 billion takeover of crypto exchange operator",
+   "link": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081",
+   "published": "2026-12-30T19:00:54.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The VIX is at its lowest level since October &#x2014; and that could spell trouble for stocks in the new year",
+   "link": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+   "published": "2026-12-30T19:01:00.000Z",
+   "description": "Wall Street&#x2019;s &#x2018;fear index&#x2019; is flashing complacency just as a flood of economic data approaches",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Markets in 2026: Bombs, bonds and bots",
+   "link": "https://www.investing.com/news/economy-news/markets-in-2026-bombs-bonds-and-bots-5107292",
+   "published": "2026-12-30T19:01:07.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "50 Years on Top Isn’t Saving Ford Stock",
+   "link": "https://247wallst.com/investing/2026/12/30/50-years-on-top-isnt-saving-ford-stock/?.tsrc=rss",
+   "published": "2026-12-30T19:02:55.000Z",
+   "description": "Ford just celebrated half a century of outselling every other pickup in America, yet shareholders have little to cheer. Behind the trophy sit warranty bills, an EV money pit, and a rival that turns trucks into profit faster.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Cisco, Rubrik among market cap stock movers on Wednesday",
+   "link": "https://www.investing.com/news/stock-market-news/cisco-rubrik-among-market-cap-stock-movers-on-wednesday-93CH-5107726",
+   "published": "2026-12-30T19:05:36.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Almost all Fed monetary policy committee participants see more rate hikes likely",
+   "link": "https://www.investing.com/news/economy-news/almost-all-fed-monetary-policy-committee-participants-see-more-rate-hikes-likely-5107723",
+   "published": "2026-12-30T19:05:56.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Oil Refiners Poised for 'Above-Midcycle' Profitability in 2027 Amid Supply Disruptions, TPH Says",
+   "link": "https://finance.yahoo.com/energy/articles/oil-refiners-poised-apos-above-191012873.html?.tsrc=rss",
+   "published": "2026-12-30T19:10:12.000Z",
+   "description": "US oil refiners are expected to see \"above-midcycle\" profitability in 2027 as ongoing conflicts in R",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Long-Term Signal Says 'Buy the Dip' on This Gold Mining Stock",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/long-term-signal-says-buy-191533573.html?.tsrc=rss",
+   "published": "2026-12-30T19:15:33.000Z",
+   "description": "AEM has its fair share of pessimists in the options pits, but could start 2027 strong",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "This Fund Manager Says UBER, LYFT Are Being ‘Disrupted’ Amid Rise In Autonomous Driving",
+   "link": "https://stocktwits.com/news-articles/markets/equity/this-fund-manager-says-uber-lyft-are-being-disrupted-amid-rise-in-autonomous-driving/cNdzBflRaQz?.tsrc=rss",
+   "published": "2026-12-30T19:19:38.000Z",
+   "description": "Fears over self-driving rivals and shifting market sentiment have pushed Uber and Lyft toward their steepest annual stock drops since 2022.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key",
+   "link": "https://stocktwits.com/news-articles/markets/equity/wall-street-expects-gold-silver-to-recover-after-crashing-to-multi-year-lows-why-fed-rate-hike-breather-could-be-the-key/cNdzBfmRaQC?.tsrc=rss",
+   "published": "2026-12-30T19:19:39.000Z",
+   "description": "JPMorgan expects gold to climb to $4,500 per ounce by Q4 2027, driven by lower crude prices and an eventual Fed pause.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Binance Research's 2026 review finds a new kind of Bitcoin cycle",
+   "link": "https://www.thestreet.com/crypto/markets/binance-researchs-2026-review-finds-a-new-kind-of-bitcoin-cycle?.tsrc=rss",
+   "published": "2026-12-30T19:24:09.000Z",
+   "description": "Binance Research’s 2026 review finds Bitcoin’s shallowest crash was its riskiest, parlays drove prediction markets and keys caused most losses.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
+   "link": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
+   "published": "2026-12-30T19:28:00.000Z",
+   "description": "Handling high housing costs and annoying co-workers were prominent themes in this year&#x2019;s questions",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "published": "2026-12-30T19:30:00.000Z",
+   "description": "The National Security Agency warned that AI&#x2019;s ability to improve itself could overwhelm current security defenses.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "published": "2026-12-30T19:30:33.000Z",
+   "description": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
    "tier": "major"
   }
  ]
