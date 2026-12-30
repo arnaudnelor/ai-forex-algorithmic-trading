@@ -1,13 +1,15 @@
 {
- "generated_at": "2026-12-30T11:55:12.947Z",
+ "generated_at": "2026-12-30T18:45:48.459Z",
  "alerts": [
   {
    "kind": "news",
    "severity": "critical",
-   "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
-   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
+   "title": "Where Investors Are Moving Their Money After Bitcoin Just Crashed From $120K to $48K",
+   "detail": "Yahoo Finance (headlines) · https://247wallst.com/videos/where-investors-are-moving-their-money-after-bitcoin-just-crashed-from-120k-to-48k/?.tsrc=rss",
    "instruments": [
-    "MU"
+    "BTC",
+    "ETH",
+    "SOL"
    ]
   },
   {

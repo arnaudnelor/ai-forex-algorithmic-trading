@@ -936,6 +936,519 @@
    "source": "MarketWatch (top stories)",
    "sourceId": "mw_top",
    "tier": "major"
+  },
+  {
+   "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+   "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+   "published": "2026-12-30T13:25:09.000Z",
+   "description": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+   "published": "2026-12-30T13:48:53.000Z",
+   "description": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+   "published": "2026-12-30T14:00:00.000Z",
+   "description": "Pipelines that move crude oil produced in Saudi Arabia, the United Arab Emirates (UAE), and Iraq while avoiding the Strait of Hormuz have served as vital outlets for transporting crude oil out of the Middle East since March 2026. Several pipelines move crude oil to the ports of Yanbu, Saudi Arabia; Fujairah, United Arab Emirates; and Ceyhan, T�rkiye. Shipments from these ports more than doubled from about 2.4 million barrels per day (b/d) in 2025 to an average of about 5.5 million b/d from March through November 2026, according to data from Vortexa. Several countries are expanding options to m",
+   "source": "US EIA (Today in Energy)",
+   "sourceId": "eia",
+   "tier": "official"
+  },
+  {
+   "title": "George Soros gives Open Society Foundations control of family office",
+   "link": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e?syn-25a6b1a6=1",
+   "published": "2026-12-30T14:00:03.000Z",
+   "description": "Billionaire investor says he plans to rename Soros Fund Management in first big change at his organisation in more than a decade",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Reckitt to pay up to $425 million to settle over 15,000 U.S. baby formula claims",
+   "link": "https://www.cnbc.com/2026/12/30/reckitt-to-pay-up-to-425-million-to-settle-over-15000-us-baby-formula-claims.html",
+   "published": "2026-12-30T14:04:39.000Z",
+   "description": "Reckitt will pay up ​to $425 million to settle ​over 15,000 claims alleging its Mead Johnson unit's baby formula caused a severe bowel illness.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "After years of waiting, some rare disease patients got first treatments this year",
+   "link": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+   "published": "2026-12-30T14:07:31.000Z",
+   "description": "Roughly half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
+   "link": "https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html",
+   "published": "2026-12-30T14:09:48.000Z",
+   "description": "NRG Energy on Wednesday ⁠signed a 15-year deal to supply about 1 GW of ​power to a ​cloud and ​AI hyperscaler in Texas.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Major Economic Indicators Latest Numbers",
+   "link": "https://www.bls.gov/bls/",
+   "published": "2026-12-30T15:02:04.000Z",
+   "description": "Consumer Price Index (CPI): -0.1% in Nov 2026 News Release Historical Data Unemployment Rate: 4.0% in Nov 2026 News Release Historical Data Payroll Employment: -6,000(p) in Nov 2026 News Release Historical Data Average Hourly Earnings: +$0.08(p) in Nov 2026 News Release Historical Data Producer Price Index - Final Demand: -0.1%(p) in Nov 2026 News Release Historical Data Employment Cost Index (ECI): +0.8% in 3rd Qtr of 2026 News Release Historical Data Productivity: +4.9%(r) in 3rd Qtr of 2026 News Release Historical Data U.S. Import Price Index: +0.8% in Nov 2026 News Release Historical Data ",
+   "source": "US Bureau of Labor Statistics",
+   "sourceId": "bls",
+   "tier": "official"
+  },
+  {
+   "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
+   "link": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1",
+   "published": "2026-12-30T15:27:47.000Z",
+   "description": "War in Iran upended bonds, gold and currencies, while investors grew nervous of the AI boom",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
+   "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
+   "link": "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html",
+   "published": "2026-12-30T15:35:46.000Z",
+   "description": "Fundstrat’s Tom Lee sees fading tariff and oil pressures giving the Fed room to soften its stance. He targets 8,900 for the S&P 500 by year-end 2027.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Gifting $19,000 tax-free sounds simple &#x2014; until family expectations and strings attached get in the way",
+   "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+   "published": "2026-12-30T15:56:00.000Z",
+   "description": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Social Security&#x2019;s new name for age 62 comes with a warning &#x2014; a &#x2018;minimum&#x2019; claim could now lock in a 45% cut for life",
+   "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+   "published": "2026-12-30T15:57:00.000Z",
+   "description": "The new names are honest. The trust fund is not: the &#x201c;standard&#x201d; benefit is scheduled to pay 78% in late 2032.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Internet access is an &#x2018;essential tool for life&#x2019; &#x2014; but the cost is keeping older people offline and putting them at risk",
+   "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+   "published": "2026-12-30T16:04:00.000Z",
+   "description": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected &#x2014; at a time when more services, from Social Security to banking to medical care, are carried out online.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Kering CEO de Meo apologizes after calling Gucci's top clients 'crazies'",
+   "link": "https://www.cnbc.com/2026/12/30/kering-ceo-de-meo-apologizes-after-calling-guccis-top-clients-crazies.html",
+   "published": "2026-12-30T16:18:18.000Z",
+   "description": "Kering CEO Luca de Meo apologized on Wednesday in an online video for calling Gucci's wealthiest clients \"crazies\" one could \"milk like cows.\"",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+   "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+   "published": "2026-12-30T16:34:00.000Z",
+   "description": "Four of MarketWatch&#x2019;s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+   "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+   "published": "2026-12-30T16:35:48.000Z",
+   "description": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote &#x2014; and the next one.",
+   "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+   "published": "2026-12-30T16:41:00.000Z",
+   "description": "Federal Reserve officials adopted a more aggressive stance in December on how high they might have to raise U.S. interest rates to tame inflation, but were they even more worried than they let on?",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
+   "link": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html",
+   "published": "2026-12-30T16:43:50.000Z",
+   "description": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "What if there&#x2019;s no &#x2018;Santa Claus rally&#x2019; again this year? Why investors shouldn&#x2019;t panic about 2027.",
+   "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+   "published": "2026-12-30T17:01:00.000Z",
+   "description": "Stock-market declines between Christmas and New Year&#x2019;s aren&#x2019;t the kiss of death",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Coinbase chief security officer on Christmas Day hacks: There was no access to customer accounts",
+   "link": "https://www.cnbc.com/video/2026/12/30/coinbase-chief-security-officer-on-christmas-day-hacks-there-was-no-access-to-customer-accounts.html",
+   "published": "2026-12-30T17:09:19.000Z",
+   "description": "Coinbase chief security officer Jeff Lunglhofer joins ‘Squawk on the Street’ to discuss the Christmas Day cyber exploit and its impact on the firm.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "We Asked ChatGPT What Could Make XRP Lose Another Half of Its Value",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/30/we-asked-chatgpt-what-could-make-xrp-lose-another-half-of-its-value/?.tsrc=rss",
+   "published": "2026-12-30T17:30:32.000Z",
+   "description": "XRP just suffered its worst quarter on record, and ChatGPT sees three conditions that could push it even lower. Bitcoin, ETF outflows, and Ripple's escrow supply each hold a piece of the puzzle, and one price level signals trouble first.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Restaurant bankruptcies hit record high in 2026",
+   "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+   "published": "2026-12-30T17:39:28.000Z",
+   "description": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Update: US Equity Indexes Fall in Midday Trading as Tensions With Cuba Escalate",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-midday-174016184.html?.tsrc=rss",
+   "published": "2026-12-30T17:40:16.000Z",
+   "description": "(Updates with economic data, recent oil price movement, world markets' overview, and corporate stock",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Netflix Is Down Over 30% This Year but Here’s What $1,000 Invested 10 Years Ago Is Worth Today",
+   "link": "https://247wallst.com/investing/2026/12/30/netflix-is-down-over-30-this-year-but-heres-what-1000-invested-10-years-ago-is-worth-today/?.tsrc=rss",
+   "published": "2026-12-30T17:47:09.000Z",
+   "description": "Netflix has shed over $135B in market value this year, yet one group of investors is still sitting on a fortune. The gap between buyers from 2016 and buyers from 2021 reveals how much timing really matters.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "45 Years of History Shows: It's Almost Never 'Too Late' to Buy SPY -- if You Can Do This One Thing",
+   "link": "https://www.fool.com/investing/2026/12/30/45-years-of-history-shows-it-s-almost-never-too-late-to-buy-spy-if-you-can-do-this-one-thing/?.tsrc=rss",
+   "published": "2026-12-30T17:50:01.000Z",
+   "description": "Stock market history shows that even if you bought shares in the S&P 500 at the worst time each year, you still would've earned strong long-term returns.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stocks making the biggest moves Wednesday: SpaceX, Okta, United Airlines, Snap & more",
+   "link": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-30T17:51:39.000Z",
+   "description": "Follow along as CNBC highlights the biggest moves of the day.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "The market is shifting away from growth stocks. Here's what to watch in 2027",
+   "link": "https://www.cnbc.com/2026/12/30/the-market-is-shifting-away-from-growth-stocks-heres-what-to-watch-in-2027.html",
+   "published": "2026-12-30T18:00:01.000Z",
+   "description": "Todd Gordon examines the shift from growth to value stocks and the key factors that could determine whether the trend continues in 2027.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Russia's Urals discount hits record above $42 as crude slips below $50",
+   "link": "http://www.intellinews.com/russias-urals-discount-hits-record-above-42-as-crude-slips-below-50/?.tsrc=rss",
+   "published": "2026-12-30T18:06:26.000Z",
+   "description": "Russia is selling some of its flagship Urals crude for less than $50 a barrel, at a record discount to world prices, Bloomberg reported on December 29. Urals loaded at the Black Sea fetched $48.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Russian-flagged tankers carry 43% of shadow fleet oil exports - KSE Institute",
+   "link": "http://www.intellinews.com/russian-flagged-tankers-carry-43-of-shadow-fleet-oil-exports-kse-institute/?.tsrc=rss",
+   "published": "2026-12-30T18:06:27.000Z",
+   "description": "IntelliNews summary: EU-designated tankers carried 61% of Russia’s seaborne oil in November; 460 of 625 designated ships loaded at Russian ports after designation. Russian insurance was identified for 75 shadow tankers; 73 were sanctioned by at least one jurisdiction.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "CleanSpark Is Down 75% From Its June High. What Will It Take to Get Back to $19?",
+   "link": "https://www.tikr.com/blog/cleanspark-is-down-73-from-its-june-high-what-will-it-take-to-get-back-to-19?ref=yahoofinance&tlnk=yf-261230-g8xhccxc&.tsrc=rss",
+   "published": "2026-12-30T18:09:06.000Z",
+   "description": "Key TakeawaysCleanSpark is down 75% from its June high because bitcoin fell and AI data center stocks sold off, which also hit IREN and MARA Holdings. CleanSpark is missing a signed Texas tenant.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-us-180916043.html?.tsrc=rss",
+   "published": "2026-12-30T18:09:16.000Z",
+   "description": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Did The Market Get Marvell Stock Right?",
+   "link": "https://www.trefis.com/stock/mrvl/articles/640161/did-the-market-get-marvell-stock-right/2026-12-30?.tsrc=rss",
+   "published": "2026-12-30T18:10:04.000Z",
+   "description": "Marvell Technology stock gained about 86% in the year to Tuesday, December 29, while the S&P 500 returned about 8%. Along the way, Nvidia took a stake in Marvell in March, and on December 1 Marvell raised its sales outlook again. For that price to make sense, Marvell's sales have to keep speeding up, and its profit and cash have to keep pace.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns",
+   "link": "https://finance.yahoo.com/markets/article/stock-market-factors-are-converging-for-a-sloppier-mess-in-2027-strategist-warns-181153852.html?.tsrc=rss",
+   "published": "2026-12-30T18:11:53.000Z",
+   "description": "The AI trade could get ugly in 2027, according to Future Standard chief market strategist Troy Gayeski.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+   "link": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+   "published": "2026-12-30T18:14:38.000Z",
+   "description": "As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "published": "2026-12-30T18:15:00.000Z",
+   "description": "&#x201c;It&#x2019;s far easier to live off a pile of money than to wonder if you will even earn that pile.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Can Post-Quantum Cryptography Stop AI? Why Nobody Knows What’s Safe",
+   "link": "https://unchainedcrypto.com/can-post-quantum-cryptography-stop-ai-why-nobody-knows-whats-safe/?.tsrc=rss",
+   "published": "2026-12-30T18:15:00.000Z",
+   "description": "In August, Superluminal founder Doug Colkitt mocked people who sold bitcoin over quantum computers. Now he says the AI threat is even worse, because nobody knows which cryptography is safe. From Unchained, the no-hype resource for all things crypto.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Renn Fund director Anita L. Allen buys $16 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/renn-fund-director-anita-l-allen-buys-16-in-common-stock-93CH-5107695",
+   "published": "2026-12-30T18:15:55.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Where Investors Are Moving Their Money After Bitcoin Just Crashed From $120K to $48K",
+   "link": "https://247wallst.com/videos/where-investors-are-moving-their-money-after-bitcoin-just-crashed-from-120k-to-48k/?.tsrc=rss",
+   "published": "2026-12-30T18:16:00.000Z",
+   "description": "Bitcoin is trending in the wrong direction as 2026 comes to a close. 24/7 Wall St. Analysts Lee Jackson and Doug McIntyre are breaking down some of the reasons for this, and discussing where many investors are opting to put their money instead. Comparing a potential crypto collapse to the dot-com crash, when even giants like Apple, Amazon, and Nvidia fell into the single digits, the two discuss what happens if massive amounts of digital wealth suddenly need a new home. Sharing a Warren Buffett-style skepticism toward digital assets altogether, Lee also explains why losing investor trust would ",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Global Net Lease stock hits 52-week low at 5.84 USD",
+   "link": "https://www.investing.com/news/company-news/global-net-lease-stock-hits-52week-low-at-584-usd-93CH-5107696",
+   "published": "2026-12-30T18:16:06.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Cleveland-Cliffs Stock Jumped 36% in 10 Days as the CEO’s Son Takes the Top Job",
+   "link": "https://247wallst.com/investing/2026/12/30/cleveland-cliffs-stock-jumped-36-in-10-days-as-the-ceos-son-takes-the-top-job/?.tsrc=rss",
+   "published": "2026-12-30T18:17:31.000Z",
+   "description": "A father steps aside, a son steps up, and shareholders fund a $25 million handoff. Meanwhile, a steel rally lifts a stock weighed down by $7.6 billion in net debt, and the real driver may surprise you.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Swiss bank Julius Baer settles Madoff-linked legal dispute",
+   "link": "https://www.investing.com/news/stock-market-news/swiss-bank-julius-baer-settles-madofflinked-legal-dispute-5107497",
+   "published": "2026-12-30T18:18:19.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Cybersecurity ETF alternatives as the sector trades at overbought levels",
+   "link": "https://www.investing.com/news/stock-market-news/cybersecurity-etf-alternatives-as-the-sector-trades-at-overbought-levels-93CH-5107699",
+   "published": "2026-12-30T18:19:48.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "If You'd Invested $10,000 in the S&P 500 on the Last Day of 2025, You'd Have $10,980",
+   "link": "https://www.fool.com/investing/2026/12/30/if-you-d-invested-usd10-000-in-the-s-and-p-500-on-the-last-day-of-2025-you-d-have-usd10-980/?.tsrc=rss",
+   "published": "2026-12-30T18:20:02.000Z",
+   "description": "Most of this year’s market return might have gone to people who ignored their accounts in December.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Southern's Data Center Growth Faces Dilution Risk",
+   "link": "https://www.trefis.com/stock/so/articles/640234/southern-so-could-gain-a-third-if-sales-grow/2026-12-30?.tsrc=rss",
+   "published": "2026-12-30T18:20:50.000Z",
+   "description": "Southern says it has raised its dividend for 25 years in a row, which makes it look like a stock you hold for income rather than growth. Yet its sales have grown close to 8% or faster in each of the past two years, after barely growing the year before. The shares returned about 11.5% over the past year with dividends, ahead of the S&P 500. How much upside is left depends on whether that faster growth lasts.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64513545/big-tech-sp500-spending-2027?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "published": "2026-12-30T18:23:19.000Z",
+   "description": "Wall Street expects five tech giants to spend more on capital investments next year than the rest of the S&P 500 combined. Amazon (NASDAQ:AMZN), Alphabet (NASDAQ:GOOGL) (NASDAQ:GOOG), Microsoft (NASDAQ:MSFT), Meta Platforms (NASDAQ:META) and Oracle (NYSE:ORCL) could spend a combined $1.2...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin is headed for its first back-to-back losing years ever: ' The depths of despair'",
+   "link": "https://finance.yahoo.com/markets/article/bitcoin-is-headed-for-its-first-back-to-back-losing-years-ever--the-depths-of-despair-182345963.html?.tsrc=rss",
+   "published": "2026-12-30T18:23:45.000Z",
+   "description": "Bitcoin is about to post back-to-back losing years for the first time.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Google says the Gemini hack was material. It hasn’t said why",
+   "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+   "published": "2026-12-30T18:24:15.000Z",
+   "description": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Omnicell stock hits 52-week low at 31.05 USD",
+   "link": "https://www.investing.com/news/company-news/omnicell-stock-hits-52week-low-at-3105-usd-93CH-5107700",
+   "published": "2026-12-30T18:24:26.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "US Dollar Nudges Higher Against Canada's Loonie on Rate Hike Expectations",
+   "link": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-nudges-higher-against-182446896.html?.tsrc=rss",
+   "published": "2026-12-30T18:24:46.000Z",
+   "description": "The US dollar nudged higher against Canada's currency on Wednesday, climbing for the second straight",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Equities Fall Intraday as Markets Await Fed Minutes",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-markets-await-182522336.html?.tsrc=rss",
+   "published": "2026-12-30T18:25:22.000Z",
+   "description": "US benchmark equity indexes were lower intraday ahead of the release of the minutes of the Federal R",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Base metals ETFs to watch heading into 2027",
+   "link": "https://www.investing.com/news/stock-market-news/base-metals-etfs-to-watch-heading-into-2027-93CH-5107702",
+   "published": "2026-12-30T18:27:46.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Could 2027 be the year for industrials and pharma stocks?",
+   "link": "https://finance.yahoo.com/video/could-2027-be-the-year-for-industrials-and-pharma-stocks-182825618.html?.tsrc=rss",
+   "published": "2026-12-30T18:28:25.000Z",
+   "description": "Yahoo Finance's Jake Conley and his panel of experts weigh in on the sectors they are keeping an eye on that could potentially outperform in 2027. Today's Market Hang panel consists of Macro Talk News founder Hope King, Zacks Investment Research stock strategist Ethan Feller, Roundhill Investments ETF strategist Thomas DiFazio, and FAS Wealth Partners chief investment strategist Mike Rode.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Tyson Foods vs. Sysco: catalyst comparison and valuation signals",
+   "link": "https://www.investing.com/news/stock-market-news/tyson-foods-vs-sysco-catalyst-comparison-and-valuation-signals-93CH-5107703",
+   "published": "2026-12-30T18:28:38.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "European medtech stocks: valuation map and Smith & Nephew outlook",
+   "link": "https://www.investing.com/news/stock-market-news/european-medtech-stocks-valuation-map-and-smith--nephew-outlook-93CH-5107704",
+   "published": "2026-12-30T18:29:11.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Exclusive-Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
+   "link": "https://www.investing.com/news/stock-market-news/exclusivecyberattack-on-it-provider-affects-dozens-of-italian-financial-firms-sources-say-5107701",
+   "published": "2026-12-30T18:30:25.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+   "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+   "published": "2026-12-30T18:32:33.000Z",
+   "description": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here&#x2019;s how stocks have typically performed.",
+   "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+   "published": "2026-12-30T18:34:00.000Z",
+   "description": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
   }
  ]
 }
