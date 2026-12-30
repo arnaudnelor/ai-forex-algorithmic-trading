@@ -101,6 +101,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "Japanese stock market suffers worst year for listings in over a decade",
+   "link": "https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1",
+   "published": "2026-12-30T01:36:40.000Z",
+   "description": "No companies went public on Tokyo Stock Exchange’s top tier, with the lowest overall total since 2013",
+   "source": "Financial Times (markets headlines)",
+   "sourceId": "ft",
+   "tier": "major"
+  },
+  {
    "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
    "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
    "published": "2026-12-30T01:45:00.000Z",
@@ -239,6 +248,123 @@
    "title": "Changer+ Stablecoin Wallet Launches Industry-First Wallet Score for All Users After 1.5M+ Global Installations",
    "link": "https://www.investing.com/news/cryptocurrency-news/changer-stablecoin-wallet-launches-industryfirst-wallet-score-for-all-users-after-15m-global-installations-5107037",
    "published": "2026-12-30T02:32:14.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Expensify CFO Ryan Schaffer sells $5,445 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/expensify-cfo-ryan-schaffer-sells-5445-in-company-stock-93CH-5107049",
+   "published": "2026-12-30T02:45:54.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Expensify director Daniel Vidal sells $11,101 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/expensify-director-daniel-vidal-sells-11101-in-common-stock-93CH-5107050",
+   "published": "2026-12-30T02:45:56.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Expensify director Jason Mills sells $11,766 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/expensify-director-jason-mills-sells-11766-in-company-stock-93CH-5107051",
+   "published": "2026-12-30T02:45:56.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Expensify director sells $13,968 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/expensify-director-sells-13968-in-common-stock-93CH-5107052",
+   "published": "2026-12-30T02:45:56.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Expensify CEO sells $4,105 in shares to cover taxes",
+   "link": "https://www.investing.com/news/insider-trading-news/expensify-ceo-sells-4105-in-shares-to-cover-taxes-93CH-5107053",
+   "published": "2026-12-30T02:45:57.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Oracle borrowing up to $16 billion to buy OpenAI’s jalapeño chips, the Information reports",
+   "link": "https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061",
+   "published": "2026-12-30T02:54:19.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
+   "link": "https://www.investing.com/news/stock-market-news/miami-airport-flags-caribbean-travel-disruption-following-us-attacks-on-cuba-5105907",
+   "published": "2026-12-30T03:00:23.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Oracle seeks to borrow up to $16 bln to buy OpenAI’s chips - The Information",
+   "link": "https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068",
+   "published": "2026-12-30T03:06:12.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+   "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+   "published": "2026-12-30T03:07:50.000Z",
+   "description": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Prediction: The Semiconductor ETF Will Close Out 2027 Near This Price After 4 Straight Years of Beating the S&P 500",
+   "link": "https://www.fool.com/investing/2026/12/29/prediction-the-semiconductor-etf-will-close-out-2027-near-this-price-after-4-straight-years-of-beating-the-s-and-p-500/?.tsrc=rss",
+   "published": "2026-12-30T03:11:02.000Z",
+   "description": "Another year of impressive earnings growth for chipmakers could translate to a surprisingly modest gain for the fund.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+   "link": "https://www.investing.com/news/stock-market-news/us-house-panel-sets-february-hearing-with-leading-ai-executives-5106260",
+   "published": "2026-12-30T03:12:41.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+   "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+   "published": "2026-12-30T03:26:36.000Z",
+   "description": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Amazon’s low-price promise is about to go on trial",
+   "link": "https://www.investing.com/news/stock-market-news/amazons-lowprice-promise-is-about-to-go-on-trial-5107078",
+   "published": "2026-12-30T03:30:59.000Z",
    "description": "",
    "source": "Investing.com (news)",
    "sourceId": "investing",
