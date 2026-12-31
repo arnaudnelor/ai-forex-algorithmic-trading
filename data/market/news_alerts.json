@@ -1,44 +1,18 @@
 {
- "generated_at": "2026-12-31T17:55:18.787Z",
+ "generated_at": "2026-12-31T22:52:16.710Z",
  "alerts": [
   {
    "kind": "news",
    "severity": "critical",
-   "title": "America's Emergency Oil Reserve Nears a Legal Limit",
-   "detail": "Yahoo Finance (headlines) · https://beincrypto.com/us-emergency-oil-reserve-legal-limit/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
    "instruments": [
-    "CL",
-    "BZ",
-    "RB",
-    "USDCAD",
-    "XOM",
-    "CVX",
-    "COP",
-    "GC",
-    "USDCHF",
-    "USDJPY"
+    "IDX_GSPC",
+    "IDX_NDX",
+    "IDX_DJI",
+    "ES",
+    "NQ"
    ]
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Josh Brown says this 'toll booth' stock is breaking out right as 2026 wraps up",
-   "detail": "CNBC (top news) · https://www.cnbc.com/2026/12/31/josh-brown-verisign-stock-breakout.html",
-   "instruments": []
-  },
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "3 to 6 months of expenses isn't enough anymore. Here's how much you need in your emergency fund in 2027",
-   "detail": "CNBC (top news) · https://www.cnbc.com/select/how-much-money-emergency-fund/",
-   "instruments": []
-  },
-  {
-   "kind": "central_bank",
-   "severity": "warning",
-   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-   "detail": "Federal Reserve (press releases) · https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-   "instruments": []
   }
  ]
 }
