@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-30T19:34:46.809Z",
+ "generated_at": "2026-12-31T00:41:38.007Z",
  "alerts": [
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+   "instruments": []
+  },
   {
    "kind": "central_bank",
    "severity": "warning",
