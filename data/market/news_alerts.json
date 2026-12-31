@@ -1,6 +1,24 @@
 {
- "generated_at": "2026-12-31T17:33:01.276Z",
+ "generated_at": "2026-12-31T17:55:18.787Z",
  "alerts": [
+  {
+   "kind": "news",
+   "severity": "critical",
+   "title": "America's Emergency Oil Reserve Nears a Legal Limit",
+   "detail": "Yahoo Finance (headlines) · https://beincrypto.com/us-emergency-oil-reserve-legal-limit/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "instruments": [
+    "CL",
+    "BZ",
+    "RB",
+    "USDCAD",
+    "XOM",
+    "CVX",
+    "COP",
+    "GC",
+    "USDCHF",
+    "USDJPY"
+   ]
+  },
   {
    "kind": "news",
    "severity": "critical",

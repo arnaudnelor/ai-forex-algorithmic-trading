@@ -1235,12 +1235,30 @@
    "tier": "aggregator"
   },
   {
+   "title": "This Overlooked Corner of the Stock Market Beat the S&P 500 Over 35 Years. Is It Time to Buy Again?",
+   "link": "https://www.fool.com/investing/2026/12/31/overlooked-corner-stock-market-beat-sp-500-over-35-years-is-it-time-to-buy-again/?.tsrc=rss",
+   "published": "2026-12-31T17:20:02.000Z",
+   "description": "Midsized U.S. companies outperformed both large caps and small caps for more than three decades, yet large caps have won over the past 10 years.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
    "title": "HB Fuller Company stock hits 52-week low at 44.91 USD",
    "link": "https://www.investing.com/news/company-news/hb-fuller-company-stock-hits-52week-low-at-4491-usd-93CH-5108971",
    "published": "2026-12-31T17:22:47.000Z",
    "description": "",
    "source": "Investing.com (news)",
    "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "America's Emergency Oil Reserve Nears a Legal Limit",
+   "link": "https://beincrypto.com/us-emergency-oil-reserve-legal-limit/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-31T17:24:21.000Z",
+   "description": "The US emergency oil reserve is one weekly draw from a legal limit as Trump weighs new Iran strikes. See what changes.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
    "tier": "aggregator"
   },
   {
@@ -1251,6 +1269,132 @@
    "source": "CNBC (top news)",
    "sourceId": "cnbc_top",
    "tier": "major"
+  },
+  {
+   "title": "MHD stock hits 52-week low at 9.81 USD",
+   "link": "https://www.investing.com/news/company-news/mhd-stock-hits-52week-low-at-981-usd-93CH-5108982",
+   "published": "2026-12-31T17:33:51.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Lineage Inc stock hits 52-week low at 29.15 USD",
+   "link": "https://www.investing.com/news/company-news/lineage-inc-stock-hits-52week-low-at-2915-usd-93CH-5108983",
+   "published": "2026-12-31T17:34:23.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Trump vetoes amendment to infrastructure bill as Democrats ready to control Congress",
+   "link": "https://www.investing.com/news/commodities-news/trump-vetoes-amendment-to-infrastructure-bill-as-democrats-ready-to-control-congress-5108401",
+   "published": "2026-12-31T17:36:19.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Lam Research stock hits 52-week low at 171.21 USD",
+   "link": "https://www.investing.com/news/company-news/lam-research-stock-hits-52week-low-at-17121-usd-93CH-5108984",
+   "published": "2026-12-31T17:36:38.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Amkor Technology stock hits 52-week low at $28.94",
+   "link": "https://www.investing.com/news/company-news/amkor-technology-stock-hits-52week-low-at-2894-93CH-5108985",
+   "published": "2026-12-31T17:37:34.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Osi Systems stock hits 52-week low at 178.98 USD",
+   "link": "https://www.investing.com/news/company-news/osi-systems-stock-hits-52week-low-at-17898-usd-93CH-5108986",
+   "published": "2026-12-31T17:38:06.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "TTAM stock hits 52-week low at 9.26 USD",
+   "link": "https://www.investing.com/news/company-news/ttam-stock-hits-52week-low-at-926-usd-93CH-5108987",
+   "published": "2026-12-31T17:39:20.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/?.tsrc=rss",
+   "published": "2026-12-31T17:39:25.000Z",
+   "description": "Stocks are sliding midday, weighed down by rate-hike bets and rising crude amid concerns that tensions in Iran may re-escalate, today, Dec. 31, 2026.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "A Year in Interviews: 6 Industry Leaders Who Helped Explain Private Markets in 2026",
+   "link": "https://www.benzinga.com/markets/private-markets/26/12/64536962/a-year-in-interviews-6-industry-leaders-who-helped-explain-private-markets-in-2026?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "published": "2026-12-31T17:39:54.000Z",
+   "description": "Private markets faced significant changes in 2026, as investors navigated growing private credit concerns, AI-driven opportunities, shifting venture capital valuations and rising corporate distress. Throughout the year, Benzinga spoke with executives, investors and industry experts about the trends reshaping the...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks",
+   "link": "https://www.investing.com/news/stock-market-news/bmw-toyota-and-mercedesbenz-set-to-recall-over-900000-vehicles-in-china-over-safety-risks-5108587",
+   "published": "2026-12-31T17:42:45.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Analysis-Wars, hacks and the AI race top investors’ 2027 geopolitical risk watchlist",
+   "link": "https://www.investing.com/news/economy-news/analysiswars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchlist-5108464",
+   "published": "2026-12-31T17:43:04.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
+   "link": "https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
+   "published": "2026-12-31T17:43:42.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Update: US Equity Indexes Fall as Oil Prices Surge on Geopolitical Concerns",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-oil-174904667.html?.tsrc=rss",
+   "published": "2026-12-31T17:49:04.000Z",
+   "description": "(Updates indexes.) US equity indexes fell Thursday afternoon as oil prices surged amid renewed co",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Oil Prices Surge as Trump Reportedly Considers Major Strikes Against Iran",
+   "link": "https://finance.yahoo.com/energy/articles/oil-prices-surge-trump-reportedly-174957439.html?.tsrc=rss",
+   "published": "2026-12-31T17:49:57.000Z",
+   "description": "Oil prices jumped Thursday following news reports that US President Donald Trump was considering maj",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
   }
  ]
 }
