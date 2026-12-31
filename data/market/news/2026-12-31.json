@@ -128,6 +128,24 @@
    "tier": "aggregator"
   },
   {
+   "title": "Oil royalty company unveils $250 million buyback after major overhaul",
+   "link": "https://www.thestreet.com/investing/stocks/pbt-land-minerals-oil-royalty-company-unveils-250-million-buyback-after-overhaul?.tsrc=rss",
+   "published": "2026-12-31T00:37:00.000Z",
+   "description": "The recently restructured energy company is rolling out a capital return program; its stock surges more than 16%.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why Rubrik Stock Crushed the Market on Wednesday",
+   "link": "https://www.fool.com/investing/2026/12/30/why-rubrik-stock-crushed-the-market-on-wednesday/?.tsrc=rss",
+   "published": "2026-12-31T00:37:05.000Z",
+   "description": "Following news of hacking attempts on AI models, investors rushed to buy shares of cybersecurity companies.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
    "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
    "link": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
    "published": "2026-12-31T00:40:17.000Z",
@@ -135,6 +153,33 @@
    "source": "CNBC (top news)",
    "sourceId": "cnbc_top",
    "tier": "major"
+  },
+  {
+   "title": "Stock futures are flat as traders limp into final trading day of 2026: Live updates",
+   "link": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+   "published": "2026-12-31T00:44:00.000Z",
+   "description": "The S&P 500 and Nasdaq Composite both dropped 0.8% during the regular session, while the Dow slid nearly 1%.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "Woolworths says recent cyberattacks hit sales by $647 mln",
+   "link": "https://www.investing.com/news/stock-market-news/woolworths-says-recent-cyberattacks-hit-sales-by-647-mln-5108397",
+   "published": "2026-12-31T00:45:27.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Sweetgreen officer Nicolas Jammet sells $521,872 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/sweetgreen-officer-nicolas-jammet-sells-521872-in-stock-93CH-5108398",
+   "published": "2026-12-31T00:45:52.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
   }
  ]
 }
