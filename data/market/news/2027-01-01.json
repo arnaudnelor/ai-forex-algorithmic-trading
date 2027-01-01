@@ -909,6 +909,303 @@
    "source": "Yahoo Finance (headlines)",
    "sourceId": "yahoo",
    "tier": "aggregator"
+  },
+  {
+   "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
+   "link": "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
+   "published": "2027-01-01T16:36:14.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share",
+   "link": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
+   "published": "2027-01-01T16:42:19.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Warren Buffett found 3 &#x2018;magic beans&#x2019; to grow your wealth. I find them invaluable.",
+   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "published": "2027-01-01T17:15:00.000Z",
+   "description": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;I don&#x2019;t want to blow this opportunity&#x2019;: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "published": "2027-01-01T17:22:00.000Z",
+   "description": "&#x201c;This is a luxury problem, I know.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "published": "2027-01-01T17:45:00.000Z",
+   "description": "The National Security Agency warned that AI&#x2019;s ability to improve itself could overwhelm current security defenses.",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+   "link": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708",
+   "published": "2027-01-01T17:54:10.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "&#x2018;It was 8 years of torture&#x2019;: My sister emptied my parents&#x2019; $1.8 million estate. She did it so easily.",
+   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "published": "2027-01-01T18:00:00.000Z",
+   "description": "&#x201c;She had unmonitored access to their entire estate but denied taking anything.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "published": "2027-01-01T18:04:00.000Z",
+   "description": "January can be a good time for investors to get healthy discounts on quality stocks",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "TechCreate Group names Susan Lim as financial controller",
+   "link": "https://www.investing.com/news/company-news/techcreate-group-names-susan-lim-as-financial-controller-93CH-5109710",
+   "published": "2027-01-01T18:04:32.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why Arqit Quantum Stock Surged 21% This Week",
+   "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-arqit-quantum-stock-surged-21-this-week/?.tsrc=rss",
+   "published": "2027-01-01T18:05:01.000Z",
+   "description": "The encryption specialist had no news of its own. Its tiny sales and big losses are the bigger story.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move.",
+   "link": "https://www.fool.com/investing/2027/01/01/worried-that-the-market-is-overvalued-history-says-this-is-the-smartest-long-term-move/?.tsrc=rss",
+   "published": "2027-01-01T18:05:02.000Z",
+   "description": "If you’re investing for the long-term future, “today” is almost always a good day to buy the S&P 500.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows",
+   "link": "https://www.cryptoprowl.com/releases/bitcoin-starts-2027-below-50k-as-etfs-post-record-729b-annual-outflows-8595?.tsrc=rss",
+   "published": "2027-01-01T18:33:00.000Z",
+   "description": "Bitcoin (CRYPTO: $BTC) started 2027 below $50,000 after a failed year-end rally capped a difficult 12 months for th...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
+   "link": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq&.tsrc=rss",
+   "published": "2027-01-01T18:36:24.000Z",
+   "description": "Key TakeawaysBryn Talkington says Broadcom, Micron and Nvidia should do very well in 2027 because that’s where the market’s earnings growth is. Analysts expect Micron’s EPS to more than double in fiscal 2027, and Nvidia’s and Broadcom’s to rise about 70%.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Manufacturing PMI and Fed’s Barr among economic events due Monday",
+   "link": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714",
+   "published": "2027-01-01T19:00:49.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
+   "link": "https://www.investing.com/news/analyst-ratings/goldman-sachs-names-its-top-copper-stock-after-us-announces-15-tariff-5109715",
+   "published": "2027-01-01T19:11:44.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Shiba Inu’s RSI Is Below 35: Here’s What History Suggests Happens Next",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/shiba-inus-rsi-is-below-35-heres-what-history-suggests-happens-next/?.tsrc=rss",
+   "published": "2027-01-01T19:18:12.000Z",
+   "description": "Traders love a low RSI as a buy signal, but Shiba Inu's track record since 2020 tells a messier story. Two 2021 signals sparked huge rallies, while others led buyers into steep losses, and the latest reading may not even count.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Gold Had a Terrible 2026. Can It Rebound in the New Year?",
+   "link": "https://www.fool.com/investing/2027/01/01/gold-had-a-terrible-2026-can-it-rebound-in-the-new-year/?.tsrc=rss",
+   "published": "2027-01-01T19:35:02.000Z",
+   "description": "Gold was down in 2026 for the first time since 2021, but a modest rebound is possible in 2027.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why Rubrik Stock Surged 17.6% This Week",
+   "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-rubrik-stock-surged-17-6-this-week/?.tsrc=rss",
+   "published": "2027-01-01T19:38:13.000Z",
+   "description": "It wasn't only cyber breaches that drew investors to this cybersecurity specialist.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Gemini Predicts Where Solana Could Be by the End of January",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/gemini-predicts-where-solana-could-be-by-the-end-of-january/?.tsrc=rss",
+   "published": "2027-01-01T19:46:16.000Z",
+   "description": "Solana has shed half its value in 90 days, yet Google's AI sees a modest rebound taking shape. A stubborn resistance zone, stalled ETF flows, and a fund closure stand between SOL and that January target.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941",
+   "link": "https://www.fool.com/investing/2027/01/01/the-s-and-p-500-just-fell-4-months-in-a-row-to-end-the-year-that-hasn-t-happened-since-1941/?.tsrc=rss",
+   "published": "2027-01-01T20:12:24.000Z",
+   "description": "Stocks still finished 2026 with a gain, but a rare losing streak has investors wondering what 2027 will bring.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Prediction: Could Cardano Return to 20 Cents Before February?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-cardano-return-to-20-cents-before-february/?.tsrc=rss",
+   "published": "2027-01-01T20:13:52.000Z",
+   "description": "Cardano touched 20 cents just weeks ago, then lost nearly half its value. A Bitcoin rebound, a looming treasury vote, and January's rally history all factor into whether ADA can make another run before the month ends.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "History Says This ETF Could Make You a Millionaire. Here's How.",
+   "link": "https://www.fool.com/investing/2027/01/01/history-says-this-etf-could-make-you-a-millionaire-heres-how/?.tsrc=rss",
+   "published": "2027-01-01T20:20:02.000Z",
+   "description": "This tech-heavy ETF has delivered impressive returns for the past 13 years. But could it keep generating those big gains long enough to give you $1 million?",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+   "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+   "published": "2027-01-01T20:30:00.000Z",
+   "description": "&#x201c;After we married, we both started saving for retirement.&#x201d;",
+   "source": "MarketWatch (top stories)",
+   "sourceId": "mw_top",
+   "tier": "major"
+  },
+  {
+   "title": "Prediction: Could Bitcoin Reclaim Its $2 Trillion Valuation in 2027?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-bitcoin-reclaim-its-2-trillion-valuation-in-2027/?.tsrc=rss",
+   "published": "2027-01-01T20:41:14.000Z",
+   "description": "Bitcoin spent 212 days above a $2 trillion valuation, then a single encryption warning wiped out more than a quarter of its value in three days. Three forces could fuel a comeback, but they would all have to line up.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Gold Just Had Its Worst Year Since 2013. Last Time, It Kept Falling for 2 More Years",
+   "link": "https://www.fool.com/investing/2027/01/01/gold-just-had-its-worst-year-since-2013-last-time-it-kept-falling-for-2-more-years/?.tsrc=rss",
+   "published": "2027-01-01T20:43:06.000Z",
+   "description": "Gold was supposed to protect investors from inflation in 2026. It fell 17% instead, and history shows that a rebound could take time.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+   "published": "2027-01-01T21:01:48.000Z",
+   "description": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
+  },
+  {
+   "title": "What Bharat Petroleum (NSEI:BPCL) Bears Saw Before The Fall",
+   "link": "https://finance.yahoo.com/energy/articles/bharat-petroleum-nsei-bpcl-bears-210709654.html?.tsrc=rss",
+   "published": "2027-01-01T21:07:09.000Z",
+   "description": "OilPrice.com’s coverage of the Hormuz crisis put Bharat Petroleum in the spotlight as India reworked its crude and LPG sourcing and BPCL lined up a huge new refinery and petrochemical project in Andhra Pradesh. Holding Bharat Petroleum over the past year would have meant a 22.1% loss, including dividends. If you had committed fresh capital at the start of 2026, how would that setback change your view of BPCL’s refinery expansion bet now? The easy part of this move is behind Bharat Petroleum...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Which ETFs Give You Hudbay After Copper Tariff News?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-hudbay-copper-tariff-news-210717513.html?.tsrc=rss",
+   "published": "2027-01-01T21:07:17.000Z",
+   "description": "Owning Hudbay Minerals directly ties your money to company specific issues that you carry alone. Simply Wall St flags the risk that a long stretch of higher fuel, power or other input costs without similar moves in copper and gold prices could squeeze Hudbay Minerals’ profit margins and earnings. A fund that holds Hudbay alongside many other businesses can soften how much that single risk, and the upside tied to it, moves your overall portfolio. Right now, the big change is policy. President...",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "XRP Lost Nearly 60% in 2026: What Usually Happens After Such a Loss?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/xrp-lost-nearly-60-in-2026-what-usually-happens-after-such-a-loss/?.tsrc=rss",
+   "published": "2027-01-01T21:08:30.000Z",
+   "description": "XRP has survived brutal years before, and three earlier collapses left wildly different aftermaths. One sent holders soaring, one barely helped, and one kept punishing them. Which path does 2027 look like?",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Binance Wallet suspends crucial service after third-party security incident",
+   "link": "https://www.thestreet.com/crypto/markets/binance-wallet-suspends-crucial-service-after-third-party-security-incident?.tsrc=rss",
+   "published": "2027-01-01T21:18:15.000Z",
+   "description": "Binance Wallet’s cross-chain bridge service suspends the route provided by Relay.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Why Critical Metals Stock Rocketed 27% Higher This Week",
+   "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-critical-metals-stock-rocketed-27-higher-this-week/?.tsrc=rss",
+   "published": "2027-01-01T21:20:02.000Z",
+   "description": "As U.S. trade tensions with China escalate, investors found rare-earth stocks especially alluring.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "You’re About to Pull Out Your W-2s. $1,000 in H&R Block Five Years Ago Has More Than Doubled",
+   "link": "https://247wallst.com/investing/2027/01/01/youre-about-to-pull-out-your-w-2s-1000-in-hr-block-five-years-ago-has-more-than-doubled/?.tsrc=rss",
+   "published": "2027-01-01T21:33:45.000Z",
+   "description": "H&R Block's stock swung from a spring slump driven by AI fears to a November high, yet one window of returns stands out. Can a tax-prep giant trading at a bargain multiple keep outrunning the market while robots eye its simplest returns?",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Moderna Is “Going to Be the Most Valuable Drug Company in the World,” per Steve Weiss. Eli Lilly Stands in the Way",
+   "link": "https://www.tikr.com/blog/moderna-is-going-to-be-the-most-valuable-drug-company-in-the-world-per-steve-weiss-eli-lilly-stands-in-the-way?ref=yahoofinance&tlnk=yf-270101-j26829xc&.tsrc=rss",
+   "published": "2027-01-01T21:35:34.000Z",
+   "description": "Key TakeawaysModerna (MRNA) closed at $255. 01 on December 31 after gaining approximately 765% in 2026.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
   }
  ]
 }

@@ -1,18 +1,4 @@
 {
- "generated_at": "2027-01-01T16:43:48.246Z",
- "alerts": [
-  {
-   "kind": "news",
-   "severity": "critical",
-   "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
-   "detail": "CNBC (top news) · https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
-   "instruments": [
-    "IDX_GSPC",
-    "IDX_NDX",
-    "IDX_DJI",
-    "ES",
-    "NQ"
-   ]
-  }
- ]
+ "generated_at": "2027-01-01T21:51:09.134Z",
+ "alerts": []
 }
