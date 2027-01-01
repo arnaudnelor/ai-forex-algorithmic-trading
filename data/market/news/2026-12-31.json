@@ -2036,6 +2036,15 @@
    "tier": "aggregator"
   },
   {
+   "title": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes-airline-margins/?.tsrc=rss",
+   "published": "2026-12-31T23:19:46.000Z",
+   "description": "On Dec. 31, 2026, JetBlue shares tumbled as jet fuel costs climbed, with heavy short interest adding to the volatility.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
    "title": "Decoy Therapeutics receives Nasdaq delisting notice over minimum bid price",
    "link": "https://www.investing.com/news/sec-filings/decoy-therapeutics-receives-nasdaq-delisting-notice-over-minimum-bid-price-93CH-5109529",
    "published": "2026-12-31T23:24:45.000Z",
@@ -2079,6 +2088,24 @@
    "source": "Investing.com (news)",
    "sourceId": "investing",
    "tier": "aggregator"
+  },
+  {
+   "title": "A 53-Year-Old Bought $80,000 of a Gold Stock in 2013 That Paid Her $1,414 a Year. Now 66, After 13 Raises in a Row, She Collects $3,456 a Year, and Her Shares Are Worth About $503,800",
+   "link": "https://247wallst.com/personal-finance/2026/12/31/a-53-year-old-bought-80000-of-a-gold-stock-in-2013-that-paid-her-1414-a-year-now-66-after-13-raises-in-a-row-she-collects-3456-a-year-and-her-shares-are-worth-about-503800/?.tsrc=rss",
+   "published": "2026-12-31T23:39:00.000Z",
+   "description": "A 53-year-old put $80,000 into Franco-Nevada at the end of 2013. Now 66, she collects about $3,456 a year in dividends, and her shares were worth about $503,800 as of the Dec. 24, 2026 close.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
+   "link": "https://www.cnbc.com/2026/12/31/planning-commission-approves-trumps-dc-golf-course-despite-opposition.html",
+   "published": "2026-12-31T23:47:54.000Z",
+   "description": "The New Year's Eve vote allows Trump's proposal to move forward just before the new Democratic Congress is sworn in",
+   "source": "CNBC (top news)",
+   "sourceId": "cnbc_top",
+   "tier": "major"
   }
  ]
 }
