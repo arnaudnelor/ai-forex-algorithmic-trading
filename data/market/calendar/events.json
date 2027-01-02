@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T23:40:45.154Z",
+ "updated": "2027-01-02T03:43:59.195Z",
  "first_date": "2026-11-29T10:15:00.000Z",
  "sources": [
   {
    "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
    "ok": true,
-   "events": 38
+   "events": 39
   },
   {
    "url": "https://nfs.faireconomy.media/ff_calendar_nextweek.json",
@@ -5058,6 +5058,17 @@
    "country": "United States",
    "title": "Bank Holiday",
    "impact": "holiday",
+   "forecast": null,
+   "previous": null,
+   "actual": null,
+   "source": "Forex Factory weekly calendar (faireconomy.media)"
+  },
+  {
+   "date": "2027-01-02T14:00:00.000Z",
+   "currency": "USD",
+   "country": "United States",
+   "title": "President Trump Speaks",
+   "impact": "medium",
    "forecast": null,
    "previous": null,
    "actual": null,

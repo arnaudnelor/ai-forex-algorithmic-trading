@@ -1323,6 +1323,42 @@
    "source": "CNBC (top news)",
    "sourceId": "cnbc_top",
    "tier": "major"
+  },
+  {
+   "title": "US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery",
+   "link": "https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2027-01-01T23:36:23.000Z",
+   "description": "Bitcoin plunges toward $47,000 as US-Israel strikes on Iran erase New Year gains amid reports of an assassination attempt on Mojtaba Khamenei.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "US and Israel launch major new round of strikes on Iran, raising prospect of renewed market disruption",
+   "link": "https://finance.yahoo.com/economy/article/us-and-israel-launch-major-new-round-of-strikes-on-iran-raising-prospect-of-renewed-market-disruption-234021853.html?.tsrc=rss",
+   "published": "2027-01-01T23:40:21.000Z",
+   "description": "The attacks raise once more the fear of rising oil prices.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "Her Late Brother Paid About $34,000 for a Kilo Gold Bar in 2010 and Kept It in a Bank Box. His 68-Year-Old Sister Now Owns It, It’s Worth About $116,900, and the Gain From His Lifetime Will Never Be Taxed",
+   "link": "https://247wallst.com/personal-finance/2027/01/01/her-late-brother-paid-about-34000-for-a-kilo-gold-bar-in-2010-and-kept-it-in-a-bank-box-his-68-year-old-sister-now-owns-it-its-worth-about-116900-and-the-gain-from-his-lifetime-will-never-be/?.tsrc=rss",
+   "published": "2027-01-01T23:47:00.000Z",
+   "description": "A 68-year-old inherited the one-kilo gold bar her late brother bought in 2010 and kept in a bank box. He paid about $34,015, and it was worth about $116,924 as of the Dec. 24, 2026 close.",
+   "source": "Yahoo Finance (headlines)",
+   "sourceId": "yahoo",
+   "tier": "aggregator"
+  },
+  {
+   "title": "JetBlue flight lands in Florida with nose gear up",
+   "link": "https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
+   "published": "2027-01-01T23:54:05.000Z",
+   "description": "",
+   "source": "Investing.com (news)",
+   "sourceId": "investing",
+   "tier": "aggregator"
   }
  ]
 }
